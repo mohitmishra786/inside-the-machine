@@ -1,0 +1,8 @@
+ ab4:  ldr  w1, [x19, #20]
+ ab8:  mov  x0, x28
+ abc:  ldr  w3, [sp, #120]
+ ac0:  ldr  x2, [x19, #24]
+ ac4:  add  w1, w1, w3
+ ac8:  str  w1, [x19, #20]
+ acc:  blr  x2
+ ad0:  b  a20

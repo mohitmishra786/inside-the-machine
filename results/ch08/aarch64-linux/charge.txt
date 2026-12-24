@@ -1,0 +1,14 @@
+ c44:  ldr  w0, [x0, #12]
+ c48:  mul  w0, w1, w0
+ c4c:  cbz  w2, c78
+ c50:  adrp  x1, 20000
+ c54:  mov  w3, #0x851f
+ c58:  movk  w3, #0x51eb, lsl #16
+ c5c:  ldr  w1, [x1, #112]
+ c60:  mul  w1, w0, w1
+ c64:  asr  w2, w1, #31
+ c68:  smull  x1, w1, w3
+ c6c:  asr  x1, x1, #37
+ c70:  sub  w1, w2, w1
+ c74:  add  w0, w0, w1
+ c78:  ret

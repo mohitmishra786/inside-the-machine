@@ -1,0 +1,12 @@
+$ file lamp.bin | fold -sw 70
+lamp.bin: ARM Cortex-M firmware, initial SP at 0x20020000, reset at 
+0x080083c0, NMI at 0x080083ac, HardFault at 0x080083ac, SVCall at 
+0x080083ac, PendSV at 0x080083ac
+$ strings -n 8 lamp.bin
+lamp 2.1 ready
+lamp stops
+#+U+x!+,
+$ ls -l lamp.bin | awk '{print $5}'
+1280
+$ objdump -d lamp.bin
+objdump: lamp.bin: file format not recognized

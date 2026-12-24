@@ -1,0 +1,5 @@
+$ python3 patch.py cloak 0x1223 always copy
+before: 28 instructions can run
+after: 16 instructions can run
+$ ./copy 777
+wrong ticket

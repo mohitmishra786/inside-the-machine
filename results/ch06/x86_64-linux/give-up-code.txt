@@ -1,0 +1,4 @@
+    1350:  lea    0xcad(%rip),%rsi        # 2004
+    1357:  call   1060
+    135c:  mov    $0x2,%edi
+    1361:  call   *0x2cd9(%rip)        # 4040

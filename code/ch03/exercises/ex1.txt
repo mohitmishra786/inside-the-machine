@@ -1,0 +1,5 @@
+# Lab 3.1: repair the ELF header of wreck. Write one line for each field:
+#   OFFSET BYTES
+# both in hexadecimal, bytes in the order of the file. For example:
+#   0x04 02 01
+# Run: make exercise CH=03 N=1

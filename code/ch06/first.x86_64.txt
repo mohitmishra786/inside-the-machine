@@ -1,0 +1,3 @@
+# The functions that the analysis has not found.
+10a0 int main(int argc, char **argv)
+1410 uint fee(uint units, ushort kind, ushort day)

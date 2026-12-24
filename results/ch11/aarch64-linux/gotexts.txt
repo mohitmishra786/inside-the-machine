@@ -1,0 +1,4 @@
+$ python3 gotexts.py ferry main.
+0xa14b8  main.main: cars on board
+0xa14c8  main.main: cars that wait
+0xa14e0  main.main: metres left

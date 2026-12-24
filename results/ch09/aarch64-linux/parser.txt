@@ -1,0 +1,5 @@
+$ python3 skylog.py 3.sky | head -4
+13847070 Quarry -8.5 22 1
+13847160 Mill -5.0 27 6
+13847240 Ridge 2.7 11 7
+13847315 Lookout 26.0 12 2

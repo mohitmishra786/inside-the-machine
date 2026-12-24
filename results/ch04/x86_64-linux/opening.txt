@@ -1,0 +1,11 @@
+    1470:  xor    %edx,%edx
+    1472:  test   %rdi,%rdi
+    1475:  je     1495
+    1480:  movslq 0x4(%rdi),%rax
+    1484:  imul   0x8(%rdi),%rax
+    1489:  mov    0x10(%rdi),%rdi
+    148d:  add    %rax,%rdx
+    1490:  test   %rdi,%rdi
+    1493:  jne    1480
+    1495:  mov    %rdx,%rax
+    1498:  ret

@@ -1,0 +1,4 @@
+$ FIELD=0x408c gdb -q -batch -x started.py -x watch.py kiosk
+in hardware: True
+4500 -> 4950, stopped at 0x1408
+4950 -> 5445, stopped at 0x1408

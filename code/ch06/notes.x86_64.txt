@@ -1,0 +1,10 @@
+# ANCHOR: notes
+10a0 int main(int argc, char **argv)
+1340 void give_up(char *why) ; noreturn
+1370 void say(char *format, ...)
+1410 uint fee(uint units, ushort kind, ushort day)
+1470 uint total(reading *first)
+4040 = leave pointer
+20a8 = rates ushort[4]
+1470 " Every seventh day is one seventh cheaper.
+# ANCHOR_END: notes

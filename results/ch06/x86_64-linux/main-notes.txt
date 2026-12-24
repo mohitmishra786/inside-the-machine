@@ -1,0 +1,74 @@
+int main(int argc,char **argv)
+
+{
+  ulong uVar1;
+  ulong uVar2;
+  int iVar3;
+  uint uVar4;
+  FILE *pFVar5;
+  reading *prVar6;
+  ulong uVar7;
+  reading **pprVar8;
+  reading *__ptr;
+  reading *local_30;
+  
+  local_30 = (reading *)0x0;
+  pFVar5 = stdin;
+  if (1 < argc) {
+    pFVar5 = fopen(argv[1],"r");
+  }
+  pprVar8 = &local_30;
+  if (pFVar5 == (FILE *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    give_up("cannot open the file");
+  }
+  while( true ) {
+    prVar6 = calloc(1,0x28);
+    if (prVar6 == (reading *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      give_up("out of memory");
+    }
+    iVar3 = __isoc99_fscanf(pFVar5,"%11s %hu %hu %u %u",prVar6,
+                            &prVar6->kind,&prVar6->day,&prVar6->start,
+                            &prVar6->end);
+    if (iVar3 == -1) {
+      free(prVar6);
+      *pprVar8 = (reading *)0x0;
+      __ptr = local_30;
+      uVar4 = total(local_30);
+      uVar1 = (ulong)uVar4 / 100;
+      uVar2 = (ulong)uVar4 % 100;
+      prVar6 = __ptr;
+      if (__ptr == (reading *)0x0) {
+        say("%-12s%20u.%02u\n","total",uVar1,uVar2);
+      }
+      else {
+        do {
+          uVar7 = (ulong)prVar6->cents / 100;
+          say("%-12s%6u units%8u.%02u\n",prVar6,
+              (ulong)(prVar6->end - prVar6->start),uVar7,
+              (ulong)(prVar6->cents + (int)uVar7 * -100));
+          prVar6 = prVar6->next;
+        } while (prVar6 != (reading *)0x0);
+        say("%-12s%20u.%02u\n","total",uVar1,uVar2);
+        do {
+          prVar6 = __ptr->next;
+          free(__ptr);
+          __ptr = prVar6;
+          local_30 = prVar6;
+        } while (prVar6 != (reading *)0x0);
+      }
+      iVar3 = (*(code *)leave)(0);
+      return iVar3;
+    }
+    if (iVar3 != 5) {
+                    /* WARNING: Subroutine does not return */
+      give_up("a line is not complete");
+    }
+    if (prVar6->end < prVar6->start) break;
+    *pprVar8 = prVar6;
+    pprVar8 = &prVar6->next;
+  }
+                    /* WARNING: Subroutine does not return */
+  give_up("a meter ran backwards");
+}

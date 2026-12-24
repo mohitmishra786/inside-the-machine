@@ -1,0 +1,20 @@
+# vault, the checker of chapter 15. angr finds the code that opens it.
+
+chapters = ["15"]
+
+[build]
+systems = ["linux"]
+
+[[run]]
+args = ["zephyr-9"]
+output = "the vault opens\n"
+status = 0
+
+[[run]]
+args = ["sesame"]
+output = "the vault stays shut\n"
+status = 1
+
+[[run]]
+args = []
+status = 2

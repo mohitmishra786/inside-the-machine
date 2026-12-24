@@ -1,0 +1,14 @@
+ 9a8:  and  w1, w1, #0xff
+ 9ac:  cmp  w2, #0x0
+ 9b0:  b.le  9d8 <count+0x30>
+ 9b4:  mov  x3, x0
+ 9b8:  mov  w0, #0x0
+ 9bc:  add  x4, x3, w2, sxtw
+ 9c0:  ldrb  w2, [x3], #1
+ 9c4:  cmp  w2, w1
+ 9c8:  cinc  w0, w0, eq
+ 9cc:  cmp  x4, x3
+ 9d0:  b.ne  9c0 <count+0x18>
+ 9d4:  ret
+ 9d8:  mov  w0, #0x0
+ 9dc:  ret

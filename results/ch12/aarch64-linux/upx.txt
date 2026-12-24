@@ -1,0 +1,9 @@
+$ python3 segments.py crate.upx
+rights   address  in file  in memory  entropy
+rw-    0x400000     4096     683544     7.49
+r-x    0x4b0000   260658     260658     7.81
+entry point 0x4eeeac
+$ strings crate.upx | grep -m1 UPX
+UPX!
+$ upx -q -l crate.upx | tail -1
+    597928 ->    261316   43.70%   linux/arm64   crate.upx

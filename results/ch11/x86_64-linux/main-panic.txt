@@ -1,0 +1,4 @@
+    919d:  lea    0x43f3b(%rip),%rdi        # 4d0df
+    91a4:  lea    0x546ad(%rip),%rdx        # 5d858
+    91ab:  mov    $0xf,%esi
+    91b0:  call   *0x57af2(%rip)        # 60ca8

@@ -1,0 +1,2 @@
+$ sh tryall.sh gate
+tulip-4471

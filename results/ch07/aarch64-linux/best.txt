@@ -1,0 +1,5 @@
+ da8:  ldp  d30, d31, [x0, #24]
+ dac:  smax  v30.2s, v31.2s, v30.2s
+ db0:  smaxp  v31.2s, v30.2s, v30.2s
+ db4:  mov  x0, v31.d[0]
+ db8:  ret

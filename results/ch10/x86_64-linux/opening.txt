@@ -1,0 +1,6 @@
+$ ./cloak 777
+ticket is valid
+$ ./cloak 778
+wrong ticket
+$ strings cloak | grep -c -E 'ticket|valid'
+0

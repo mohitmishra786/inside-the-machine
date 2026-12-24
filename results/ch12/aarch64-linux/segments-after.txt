@@ -1,0 +1,5 @@
+$ python3 segments.py unpacked
+rights   address  in file  in memory  entropy
+r-x    0x400000   534116     534116     6.26
+rw-    0x49c140    22532      44248     2.21
+entry point 0x400640

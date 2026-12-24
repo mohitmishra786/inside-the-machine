@@ -1,0 +1,25 @@
+# maze, the target of lab 10.1.
+
+chapters = ["10"]
+
+[build]
+systems = ["linux"]
+sources = ["maze.c"]
+
+[[build.variant]]
+name = ""
+flags = ["-O1"]
+
+[facts]
+start = "0x2b07"
+graph = { 0x2b07 = ["0xd1c4"], 0xd1c4 = ["0x4c68", "0x64f9"], 0x64f9 = ["0xb832", "0xe5a"], 0xe5a = ["0x71ad"], 0xb832 = ["0x71ad"], 0x71ad = ["0xd1c4", "0xf913"], 0x4c68 = ["return"], 0xf913 = ["return"] }
+
+[[run]]
+args = ["27"]
+output = "27 needs 111 steps\n"
+status = 0
+
+[[run]]
+args = ["0"]
+output = "0 needs -1 steps\n"
+status = 0

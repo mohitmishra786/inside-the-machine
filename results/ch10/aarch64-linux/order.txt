@@ -1,0 +1,13 @@
+ 980:  mov  w3, #0x1d
+ 984:  mov  w2, #0x6667
+ 988:  movk  w2, #0x6666, lsl #16
+ 98c:  mul  w0, w0, w3
+ 990:  add  w0, w0, #0x4
+ 994:  smull  x2, w0, w2
+ 998:  asr  x2, x2, #33
+ 99c:  sub  w0, w2, w0, asr #31
+ 9a0:  add  w0, w0, w0, lsl #2
+ 9a4:  cmp  w1, #0x5
+ 9a8:  b.gt  9b0
+ 9ac:  b  9ec
+ 9b0:  b  9c0

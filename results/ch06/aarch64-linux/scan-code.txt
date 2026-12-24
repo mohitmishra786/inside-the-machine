@@ -1,0 +1,14 @@
+ 960:  mov  x1, #0x28
+ 964:  mov  x0, #0x1
+ 968:  bl  880
+ 96c:  mov  x19, x0
+ 970:  cbz  x0, a90
+ 974:  add  x6, x0, #0x10
+ 978:  add  x5, x0, #0xc
+ 97c:  add  x4, x0, #0x16
+ 980:  add  x3, x0, #0x14
+ 984:  mov  x2, x0
+ 988:  mov  x1, x21
+ 98c:  mov  x0, x22
+ 990:  bl  870
+ 994:  cmn  w0, #0x1

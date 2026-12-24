@@ -1,0 +1,4 @@
+$ python3 hook.py 0xb80 sentry sum
+sum    somebody is watching
+toll   190
+toll(5, ...) = 190

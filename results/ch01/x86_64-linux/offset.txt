@@ -1,0 +1,4 @@
+$ strings -t x gate | grep tulip
+   2034 tulip-4471
+$ readelf -SW gate | grep rodata | cut -c8-64
+.rodata           PROGBITS        0000000000002000 002000

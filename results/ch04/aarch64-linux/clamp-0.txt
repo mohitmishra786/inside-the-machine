@@ -1,0 +1,12 @@
+ 7a8:  sub  sp, sp, #0x10
+ 7ac:  str  w0, [sp, #12]
+ 7b0:  str  w1, [sp, #8]
+ 7b4:  ldr  w1, [sp, #12]
+ 7b8:  ldr  w0, [sp, #8]
+ 7bc:  cmp  w1, w0
+ 7c0:  b.le  7cc <clamp+0x24>
+ 7c4:  ldr  w0, [sp, #8]
+ 7c8:  str  w0, [sp, #12]
+ 7cc:  ldr  w0, [sp, #12]
+ 7d0:  add  sp, sp, #0x10
+ 7d4:  ret

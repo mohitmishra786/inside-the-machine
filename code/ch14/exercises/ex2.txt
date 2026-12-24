@@ -1,0 +1,7 @@
+# Lab 14.2: the pin of the horn
+#
+# Which register does horn.bin change to switch the horn on, and which bit?
+# Write the address of the register and the number of the bit, such as
+#   0x40011000 3
+#
+# Check it with: make exercise CH=14 N=2

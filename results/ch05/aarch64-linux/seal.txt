@@ -1,0 +1,7 @@
+$ ./depot check stock.txt
+seal broken: file says 3409fba0, contents give b7c42255
+$ python3 seal.py stock.txt
+seal b7c42255
+$ sed -i "s/^seal .*/$(python3 seal.py stock.txt)/" stock.txt
+$ ./depot check stock.txt
+seal intact

@@ -1,0 +1,11 @@
+$ nm depot | grep -c ' [tT] '
+20
+$ nm depot.stripped
+nm: depot.stripped: no symbols
+$ stat -c '%s %n' depot depot.stripped
+17320 depot
+14664 depot.stripped
+$ size depot depot.stripped
+   text	   data	    bss	    dec	    hex	filename
+   6015	    824	     16	   6855	   1ac7	depot
+   6015	    824	     16	   6855	   1ac7	depot.stripped

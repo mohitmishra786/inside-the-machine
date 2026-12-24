@@ -1,0 +1,27 @@
+/* Every seventh day is one seventh cheaper. */
+
+uint total(reading *first)
+
+{
+  ulong uVar1;
+  uint uVar2;
+  uint uVar3;
+  int iVar4;
+  
+  uVar3 = 0;
+  for (; first != (reading *)0x0; first = first->next) {
+    uVar2 = first->end - first->start;
+    uVar1 = (ulong)(rates[first->kind & 3] * uVar2) / 10;
+    if (1000 < uVar2) {
+      uVar1 = (ulong)((int)uVar1 + uVar2 * -3 + 3000);
+    }
+    uVar2 = (uint)uVar1;
+    if ((ushort)(first->day * 0x6db7) < 0x2493) {
+      iVar4 = (int)(uVar1 * 0x24924925 >> 0x20);
+      uVar2 = uVar2 - ((uVar2 - iVar4 >> 1) + iVar4 >> 2);
+    }
+    first->cents = uVar2;
+    uVar3 = uVar3 + uVar2;
+  }
+  return uVar3;
+}

@@ -1,0 +1,6 @@
+# Lab 11.1: the program's own functions in parade.stripped
+#
+# Write the address where each of them starts, one in each line, such as
+# 0x401000. The program has more than one package.
+#
+# Check it with: make exercise CH=11 N=1

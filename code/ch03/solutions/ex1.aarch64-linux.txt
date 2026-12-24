@@ -1,0 +1,11 @@
+# Lab 3.1, solution for Arm64.
+#
+# Why it works: these are the only four fields of the header that differ from
+# a healthy program. The kernel checks the magic number, the machine and the
+# size of a program header, and then reads the table at e_phoff.
+# The common wrong answer repairs the first three and forgets the size of a
+# program header. The kernel accepts 56 and nothing else.
+0x01 45 4c 46                   # the magic number
+0x12 b7 00                      # e_machine
+0x20 40 00 00 00 00 00 00 00    # e_phoff, right behind the header
+0x36 38 00                      # e_phentsize, 56

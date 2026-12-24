@@ -1,0 +1,21 @@
+20 own functions, 537 entries in the table
+0x14b0 cmd_list       listed
+0x1540 cmd_check      listed
+0x15b0 cmd_add        listed
+0x16d0 cmd_take       listed
+0x17a0 cmd_reseal     listed
+0x17f0 __local_stdio_printf_options not listed
+0x1800 main           listed
+0x1890 printf         listed
+0x18f0 usage          listed
+0x1920 __local_stdio_scanf_options not listed
+0x1930 by_name        not listed
+0x1940 fail           listed
+0x1980 fprintf        listed
+0x19d0 snprintf       listed
+0x1a40 sscanf         listed
+0x1a90 store_find     not listed
+0x1b00 store_load     listed
+0x1cc0 store_save     listed
+0x1e70 store_seal     listed
+0x1f20 seal_mix       not listed

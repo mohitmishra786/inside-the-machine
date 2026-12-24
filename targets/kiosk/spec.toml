@@ -1,0 +1,29 @@
+# kiosk, the target of chapter 8: prices that change while the program runs.
+
+chapters = ["08"]
+
+[build]
+systems = ["linux"]
+sources = ["kiosk.c"]
+
+[facts]
+show = { name = [0, 12], price = [12, 4], seats = [16, 4], sold = [20, 4], rule = [24, 8] }
+
+[[run]]
+args = []
+input = "opera 2 0\ncircus 3 1\nopera 1 0\nopera 2 1\nopera 1 0\n"
+output = """
+ 1  opera   2 at 45.00   90.00
+ 2  circus  3 at 12.00   34.20
+ 3  opera   1 at 45.00   45.00
+ 4  opera   2 at 45.00   85.50
+ 5  opera   1 at 49.50   49.50
+"""
+status = 0
+
+[[run]]
+files = { "kiosk.cfg" = "card 50\n" }
+args = []
+input = "circus 3 1\n"
+output = " 1  circus  3 at 12.00   18.00\n"
+status = 0

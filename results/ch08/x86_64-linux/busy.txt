@@ -1,0 +1,14 @@
+    13e0:  mov    0x14(%rdi),%eax
+    13e3:  add    %eax,%eax
+    13e5:  cmp    0x10(%rdi),%eax
+    13e8:  jle    1408
+    13ea:  movslq 0xc(%rdi),%rax
+    13ee:  mov    %rax,%rdx
+    13f1:  imul   $0x66666667,%rax,%rax
+    13f8:  mov    %edx,%ecx
+    13fa:  sar    $0x1f,%ecx
+    13fd:  sar    $0x22,%rax
+    1401:  sub    %ecx,%eax
+    1403:  add    %edx,%eax
+    1405:  mov    %eax,0xc(%rdi)
+    1408:  ret

@@ -1,0 +1,6 @@
+$ strace -o log -E LD_PRELOAD=./calm.so ./sentry
+status all quiet
+time   all quiet
+sum    all quiet
+trace  all quiet
+toll   150

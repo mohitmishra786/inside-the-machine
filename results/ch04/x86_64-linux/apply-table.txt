@@ -1,0 +1,13 @@
+case    entry   target  first instruction
+   0    -3144   0x13c8  lea (%rsi,%rdx,1),%rax
+   1    -3136   0x13d0  mov %rsi,%rax
+   2    -3120   0x13e0  mov %rsi,%rax
+   3    -3104   0x13f0  mov %rsi,%rax
+   4    -3088   0x1400  mov %rsi,%rax
+   5    -3072   0x1410  mov %rsi,%rax
+   6    -3056   0x1420  mov %rsi,%rax
+   7    -2992   0x1460  xor %eax,%eax
+   8    -3040   0x1430  mov %rsi,%rax
+   9    -3024   0x1440  xor %eax,%eax
+  10    -3008   0x1450  xor %eax,%eax
+  11    -3152   0x13c0  lea (%rdx,%rsi,8),%rax

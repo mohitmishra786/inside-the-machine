@@ -1,0 +1,6 @@
+$ PAUSE=0xcf4 gdb -q -batch -x watched.py --args sentry time
+time   somebody is watching
+toll   190
+$ CALM=1 PAUSE=0xcf4 gdb -q -batch -x watched.py --args sentry time
+time   all quiet
+toll   190

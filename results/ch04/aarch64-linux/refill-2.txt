@@ -1,0 +1,7 @@
+ 98c:  ldp  w1, w3, [x0, #4]
+ 990:  cmp  w1, w3
+ 994:  b.lt  99c <refill+0x10>
+ 998:  ret
+ 99c:  ldr  w2, [x0]
+ 9a0:  sub  w1, w2, w1
+ 9a4:  b  b28 <order>

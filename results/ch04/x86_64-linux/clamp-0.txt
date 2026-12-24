@@ -1,0 +1,12 @@
+    1139:  push   %rbp
+    113a:  mov    %rsp,%rbp
+    113d:  mov    %edi,-0x4(%rbp)
+    1140:  mov    %esi,-0x8(%rbp)
+    1143:  mov    -0x4(%rbp),%eax
+    1146:  cmp    -0x8(%rbp),%eax
+    1149:  jle    1151 <clamp+0x18>
+    114b:  mov    -0x8(%rbp),%eax
+    114e:  mov    %eax,-0x4(%rbp)
+    1151:  mov    -0x4(%rbp),%eax
+    1154:  pop    %rbp
+    1155:  ret

@@ -1,0 +1,2 @@
+$ strings ledger | grep -o '.\{28\}a line is wrong'
+input is not textsrc/main.rsa line is wrong

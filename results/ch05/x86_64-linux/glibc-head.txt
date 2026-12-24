@@ -1,0 +1,4 @@
+  415010:  push   %r12
+  415012:  push   %rbp
+  415013:  push   %rbx
+  415014:  mov    (%rdi),%eax

@@ -1,0 +1,35 @@
+# shapes, the program whose functions chapter 4 reads at two levels.
+
+chapters = ["04"]
+
+[build]
+systems = ["linux", "macos", "windows"]
+sources = ["shapes.c", "main.c"]
+
+[[build.variant]]
+name = ""
+flags = ["-O2"]
+cl = ["/O2"]
+
+[[build.variant]]
+name = "0"
+flags = ["-O0"]
+cl = ["/Od"]
+
+[facts]
+item_size = 24
+item_offsets = { tag = 0, count = 4, price = 8, next = 16 }
+
+[[run]]
+args = []
+output = """
+clamp 7 10
+refill 100
+count 3
+price 310 0
+apply 22 2 120 8 14 6 -13 0 -12 1 0 106 0
+worth 350
+count_of 3
+twice 25
+"""
+status = 0

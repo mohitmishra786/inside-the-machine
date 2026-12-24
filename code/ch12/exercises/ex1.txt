@@ -1,0 +1,6 @@
+# Lab 12.1: where does the original code of trunk.packed begin?
+#
+# Write the address of the first instruction of the program that was packed,
+# such as 0x401234.
+#
+# Check it with: make exercise CH=12 N=1

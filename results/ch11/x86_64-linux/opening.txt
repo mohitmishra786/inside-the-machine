@@ -1,0 +1,8 @@
+$ ./ferry 5 4 9 3 2
+cars on board 4
+cars that wait 1
+metres left 0
+$ ls -l ferry | awk '{print $5, $9}'
+1438640 ferry
+$ nm ferry
+nm: ferry: no symbols

@@ -1,0 +1,15 @@
+14 own functions, 14 entries in the table
+0x1000004b0 main           listed
+0x1000005b4 usage          listed
+0x1000005dc cmd_list       listed
+0x100000660 cmd_check      listed
+0x1000006c8 cmd_add        listed
+0x1000007e0 cmd_take       listed
+0x1000008a4 cmd_reseal     listed
+0x1000008f0 fail           listed
+0x100000924 store_load     listed
+0x100000b20 store_save     listed
+0x100000ca8 by_name        listed
+0x100000cac store_seal     listed
+0x100000d6c store_find     listed
+0x100000dc0 seal_mix       listed

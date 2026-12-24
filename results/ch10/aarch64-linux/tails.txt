@@ -1,0 +1,4 @@
+$ python3 tails.py bakery.stripped
+0x8e4: a jump from function 0x8e0 to 0x850
+0x9ac: a jump from function 0x980 to 0x9ec
+0x9b0: a jump from function 0x980 to 0x9c0

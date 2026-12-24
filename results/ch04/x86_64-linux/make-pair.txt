@@ -1,0 +1,3 @@
+  80:  mov    %rdi,%rax
+  83:  mov    %rsi,%rdx
+  86:  ret

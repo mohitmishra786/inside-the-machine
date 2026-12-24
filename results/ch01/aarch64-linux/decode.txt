@@ -1,0 +1,4 @@
+$ python3 decode.py latch 0xb10 11
+marigold-72
+$ echo marigold-72 | ./latch
+password: The gate is open.

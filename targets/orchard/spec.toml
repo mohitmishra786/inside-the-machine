@@ -1,0 +1,24 @@
+# orchard, the target of lab 7.2: tables of virtual functions without names.
+
+chapters = ["07"]
+
+[build]
+systems = ["linux"]
+sources = ["orchard.cc"]
+
+[[build.variant]]
+name = ""
+flags = ["-O2", "-fno-rtti"]
+
+[facts]
+slot = 1
+
+[[run]]
+args = []
+output = """
+tree of 4 years, 0 fruit
+tree of 4 years, 160 fruit
+tree of 5 years, 900 fruit
+tree of 4 years, 87 fruit
+"""
+status = 0

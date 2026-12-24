@@ -1,0 +1,33 @@
+15D0 entry point (00000001400015D0)
+.text name
+111C virtual size
+1000 virtual address (0000000140001000 to 000000014000211B)
+1200 size of raw data
+400 file pointer to raw data (00000400 to 000015FF)
+.rdata name
+EDE virtual size
+3000 virtual address (0000000140003000 to 0000000140003EDD)
+1000 size of raw data
+1600 file pointer to raw data (00001600 to 000025FF)
+KERNEL32.dll
+VCRUNTIME140.dll
+api-ms-win-crt-stdio-l1-1-0.dll
+api-ms-win-crt-runtime-l1-1-0.dll
+api-ms-win-crt-math-l1-1-0.dll
+api-ms-win-crt-locale-l1-1-0.dll
+api-ms-win-crt-heap-l1-1-0.dll
+.data name
+10140 virtual size
+4000 virtual address (0000000140004000 to 000000014001413F)
+200 size of raw data
+2600 file pointer to raw data (00002600 to 000027FF)
+.pdata name
+118 virtual size
+15000 virtual address (0000000140015000 to 0000000140015117)
+200 size of raw data
+2800 file pointer to raw data (00002800 to 000029FF)
+.reloc name
+24 virtual size
+16000 virtual address (0000000140016000 to 0000000140016023)
+200 size of raw data
+2A00 file pointer to raw data (00002A00 to 00002BFF)

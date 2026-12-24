@@ -1,0 +1,4 @@
+fee(1, 0, 7): 24 and 28
+fee(1, 0, 14): 24 and 28
+fee(1, 1, 7): 22 and 25
+28715 differences in 200840 calls

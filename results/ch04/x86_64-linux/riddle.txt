@@ -1,0 +1,23 @@
+    11c0:  test   %esi,%esi
+    11c2:  jle    1200 <riddle+0x40>
+    11c4:  movslq %esi,%rsi
+    11c7:  xor    %eax,%eax
+    11c9:  xor    %edx,%edx
+    11cb:  xor    %ecx,%ecx
+    11d0:  test   %rax,%rax
+    11d3:  je     11e3 <riddle+0x23>
+    11d5:  mov    -0x4(%rdi,%rax,4),%r8d
+    11da:  add    $0x1,%edx
+    11dd:  cmp    %r8d,(%rdi,%rax,4)
+    11e1:  jg     11e8 <riddle+0x28>
+    11e3:  mov    $0x1,%edx
+    11e8:  cmp    %edx,%ecx
+    11ea:  cmovl  %edx,%ecx
+    11ed:  add    $0x1,%rax
+    11f1:  cmp    %rax,%rsi
+    11f4:  jne    11d0 <riddle+0x10>
+    11f6:  mov    %ecx,%eax
+    11f8:  ret
+    1200:  xor    %ecx,%ecx
+    1202:  mov    %ecx,%eax
+    1204:  ret

@@ -1,0 +1,18 @@
+    10f1:  call   1040 <strcspn@plt>
+    10f6:  mov    %rsp,%rdi
+    10f9:  movb   $0x0,(%rsp,%rax,1)
+    10fd:  call   1230 <accepts>
+    1102:  test   %eax,%eax
+    1104:  je     111a <main+0x7a>
+    1106:  lea    0xf15(%rip),%rdi  # 2022 <_IO_stdin_used+0x22>
+    110d:  call   1030 <puts@plt>
+    1112:  xor    %eax,%eax
+    1114:  add    $0x40,%rsp
+    1118:  pop    %rbx
+    1119:  ret
+    111a:  lea    0xef1(%rip),%rdi  # 2012 <_IO_stdin_used+0x12>
+    1121:  call   1030 <puts@plt>
+    1126:  mov    $0x1,%eax
+    112b:  jmp    1114 <main+0x74>
+    112d:  mov    $0x2,%eax
+    1132:  jmp    1114 <main+0x74>

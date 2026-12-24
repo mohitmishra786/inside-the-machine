@@ -1,0 +1,16 @@
+uint fee(uint units,ushort kind,ushort day)
+
+{
+  uint uVar1;
+  uint uVar2;
+  
+  uVar1 = (rates[(int)(kind & 3)] * units) / 10;
+  uVar2 = uVar1 + units * -3 + 3000;
+  if (units < 0x3e9) {
+    uVar2 = uVar1;
+  }
+  if ((ushort)(day * 0x6db7) < 0x2493) {
+    uVar2 = uVar2 - uVar2 / 7;
+  }
+  return uVar2;
+}

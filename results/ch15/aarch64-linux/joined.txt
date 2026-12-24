@@ -1,0 +1,2 @@
+$ python3 paths.py thicket.stripped 0x400794
+3 states at the end, found a charm

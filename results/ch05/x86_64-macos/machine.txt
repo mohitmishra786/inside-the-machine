@@ -1,0 +1,7 @@
+runner    macos-15-intel
+CPU       Intel(R) Core(TM) i7-8700B CPU @ 3.20GHz
+system    macOS 15.8.3
+compiler  Apple clang version 17.0.0 (clang-1700.0.13.5)
+flags     -std=c17 -O2
+commit    be14b94d3fe70b3b8c8d57c14552ac1acd1d12e1
+date      2026-12-23T20:45Z

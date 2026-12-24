@@ -1,0 +1,17 @@
+# keeper, the unknown program of chapter 16.
+
+chapters = ["16"]
+
+[build]
+systems = ["linux"]
+
+[[build.variant]]
+name = ""
+
+[[build.variant]]
+name = ".packed"
+
+[[run]]
+args = ["missing.cfg"]
+output = "keeper: a harmless program from the book Inside the Machine\nkeeper: no valid configuration\n"
+status = 2

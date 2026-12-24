@@ -1,0 +1,22 @@
+$ ls /usr/bin | wc -l
+479
+$ python3 signs.py /usr/bin/*
+aarch64-linux-gnu-as: reads its code
+as: reads its code
+cp: reads its code
+dd: reads its code
+gdb: reads its status, calls ptrace
+gp-collect-app: calls ptrace
+gpasswd: reads its code
+gprofng-collect-app: calls ptrace
+grep: reads its code
+install: reads its code
+ld.so: reads its code
+less: reads its code
+ltrace: reads its status, calls ptrace
+mv: reads its code
+pager: reads its code
+pldd: calls ptrace
+pr: reads its code
+strace: calls ptrace
+tr: reads its code

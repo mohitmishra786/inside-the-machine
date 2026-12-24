@@ -1,0 +1,118 @@
+// 00100410
+
+void _DT_INIT(void)
+
+{
+  FUN_00100480();
+  return;
+}
+
+
+// 00100430
+
+void FUN_00100430(void)
+
+{
+  (*(code *)(undefined *)0x0)();
+  return;
+}
+
+
+// 00100480
+
+/* WARNING: Removing unreachable block (ram,0x00100490) */
+
+void FUN_00100480(void)
+
+{
+  __gmon_start__();
+  return;
+}
+
+
+// 001004a0
+
+/* WARNING: Removing unreachable block (ram,0x001004b8) */
+/* WARNING: Removing unreachable block (ram,0x001004c4) */
+
+void FUN_001004a0(void)
+
+{
+  return;
+}
+
+
+// 001004d0
+
+/* WARNING: Removing unreachable block (ram,0x001004f4) */
+/* WARNING: Removing unreachable block (ram,0x00100500) */
+
+void FUN_001004d0(void)
+
+{
+  return;
+}
+
+
+// 0010050c
+
+void _FINI_0(void)
+
+{
+  if ((DAT_00120018 & 1) == 0) {
+    __cxa_finalize(PTR_LOOP_00120010);
+    FUN_001004a0();
+    DAT_00120018 = 1;
+  }
+  return;
+}
+
+
+// 00100580
+
+uint stamp(long param_1,uint param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uVar3;
+  ushort *puVar4;
+  uint uVar5;
+  
+  if ((int)param_2 < 1) {
+    return 0;
+  }
+  uVar5 = 0;
+  uVar3 = 0;
+  puVar4 = (ushort *)(param_1 + 6);
+  do {
+    uVar1 = (*puVar4 / 0x32) * 0x14 + 0x55;
+    if (0xc < (byte)puVar4[1]) {
+      return ~uVar5;
+    }
+    uVar2 = uVar1 + (*puVar4 / 0x32) * 4 + 0x11;
+    if (0x54 < (byte)((byte)puVar4[1] * -0x55 + 0x55)) {
+      uVar2 = uVar1;
+    }
+    uVar5 = uVar5 + 1;
+    uVar1 = uVar2 * 3 >> 1;
+    if ((*(byte *)((long)puVar4 + 3) & 4) == 0) {
+      uVar1 = uVar2;
+    }
+    *(uint *)(puVar4 + 3) = uVar1;
+    uVar3 = uVar3 + uVar1;
+    puVar4 = puVar4 + 8;
+  } while (param_2 != uVar5);
+  return uVar3;
+}
+
+
+// 00100628
+
+void _DT_FINI(void)
+
+{
+  return;
+}
+
+

@@ -1,0 +1,11 @@
+# buoy, the client and server of chapter 9. It uses 127.0.0.1 only.
+
+chapters = ["09"]
+
+[build]
+systems = ["linux"]
+sources = ["buoy.c"]
+
+[[run]]
+args = []
+status = 1

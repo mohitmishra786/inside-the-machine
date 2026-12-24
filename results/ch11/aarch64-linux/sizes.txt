@@ -1,0 +1,6 @@
+$ nm ledger
+nm: ledger: no symbols
+$ ls -l ledger | awk '{print $5, $9}'
+395616 ledger
+$ ./ehlist ledger | wc -l
+660

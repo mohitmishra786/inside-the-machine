@@ -1,0 +1,8 @@
+ a88:  mov  x1, x0
+ a8c:  mov  x0, #0x0
+ a90:  cbz  x1, ab0
+ aa0:  ldrsw  x3, [x1, #4]
+ aa4:  ldp  x2, x1, [x1, #8]
+ aa8:  madd  x0, x3, x2, x0
+ aac:  cbnz  x1, aa0
+ ab0:  ret

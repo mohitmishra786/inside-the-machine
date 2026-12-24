@@ -1,0 +1,141 @@
+# Builds the targets, runs the tests and labs, and makes the output of every
+# chapter again. A push to main tests the chapters that changed. A pull request
+# tests all of them. native.yml does the work for macOS and Windows.
+name: chapters
+
+on:
+  push:
+    branches: [main]
+    paths: [code/**, targets/**, docker/**, results/ch*/**, Makefile, tools/plan.py, .github/workflows/chapters.yml]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: chapters-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      linux: ${{ steps.plan.outputs.linux }}
+      images: ${{ steps.plan.outputs.images }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - id: plan
+        env:
+          BEFORE: ${{ github.event.before }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          base=all
+          if [ "$EVENT" = push ]; then
+            base=$BEFORE
+            git cat-file -e "$base^{commit}" 2>/dev/null || base=all
+          fi
+          python3 tools/plan.py "$base" "$GITHUB_REF_NAME" | tee -a "$GITHUB_OUTPUT"
+
+  image:
+    needs: plan
+    if: needs.plan.outputs.images != '[]'
+    strategy:
+      fail-fast: false
+      matrix:
+        image: ${{ fromJSON(needs.plan.outputs.images) }}
+        os: [ubuntu-24.04, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+      - uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+        env:
+          DOCKER_BUILD_RECORD_UPLOAD: false
+        with:
+          context: docker
+          target: ${{ matrix.image }}
+          cache-from: type=gha,scope=${{ matrix.image }}-${{ matrix.os }}
+          cache-to: type=gha,scope=${{ matrix.image }}-${{ matrix.os }},mode=max
+
+  linux:
+    needs: [plan, image]
+    strategy:
+      fail-fast: false
+      matrix:
+        chapter: ${{ fromJSON(needs.plan.outputs.linux) }}
+        os: [ubuntu-24.04, ubuntu-24.04-arm]
+    name: ch${{ matrix.chapter.ch }} (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    env:
+      CH: ${{ matrix.chapter.ch }}
+      IMAGE: ${{ matrix.chapter.image }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+      - uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+        env:
+          DOCKER_BUILD_RECORD_UPLOAD: false
+          DOCKER_BUILD_SUMMARY: false
+        with:
+          context: docker
+          target: ${{ matrix.chapter.image }}
+          load: true
+          tags: inside-the-machine:${{ matrix.chapter.image }}
+          cache-from: type=gha,scope=${{ matrix.chapter.image }}-${{ matrix.os }}
+      - name: Prepare
+        run: |
+          echo "MACHINE=$(uname -m)-linux" >> "$GITHUB_ENV"
+          mkdir -p build out && sudo chown -R 1000:1000 build out
+      # make lab wants a terminal, and script provides one. The image is the
+      # one from the step before, so -o tells make not to build it again.
+      - name: Build and test inside make lab, as a reader does
+        run: |
+          echo "make test-ch$CH; exit \$?" > "$RUNNER_TEMP/typed"
+          script -qefc "make -o image lab CH=$CH" /dev/null < "$RUNNER_TEMP/typed"
+      - name: Capture the output that the chapter prints
+        if: always()
+        run: |
+          docker run --rm --network none --cap-drop ALL $(cat code/ch$CH/rights 2>/dev/null) \
+            --security-opt no-new-privileges -v "$PWD:/book" -w /book \
+            -e PYTHONDONTWRITEBYTECODE=1 -e COMMIT="$GITHUB_SHA" \
+            "inside-the-machine:$IMAGE" python3 code/ch$CH/capture.py out
+      - name: Run the checks that need a tool outside the container
+        if: always()
+        run: |
+          if [ -f code/ch$CH/outside.sh ]; then
+            sudo chmod -R a+rwX out build
+            bash -e code/ch$CH/outside.sh out
+          fi
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: results-ch${{ matrix.chapter.ch }}-${{ env.MACHINE }}
+          path: out
+      - name: Compare with the committed results
+        run: diff -r -x machine.txt "results/ch$CH/$MACHINE" out
+
+  chapters:
+    needs: [plan, image, linux]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Nothing may fail or be left out
+        env:
+          NEEDS: ${{ toJSON(needs) }}
+        run: |
+          echo "$NEEDS" | python3 -c '
+          import json, sys
+          needs = json.load(sys.stdin)
+          plan = needs["plan"]["outputs"]
+          idle = {"image": plan["images"] == "[]", "linux": plan["linux"] == "[]"}
+          bad = [n for n, job in needs.items()
+                 if job["result"] != "success" and not (job["result"] == "skipped" and idle.get(n))]
+          print("not successful:", bad)
+          sys.exit(bool(bad))'

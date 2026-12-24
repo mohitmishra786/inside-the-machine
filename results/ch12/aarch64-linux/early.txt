@@ -1,0 +1,4 @@
+$ WHEN=start gdb -q -batch -x dump.py --args crate 3
+saved 683544 bytes from 0x400000, 0 are not zero
+$ python3 rebuild.py memory early
+cannot rebuild: no ELF header

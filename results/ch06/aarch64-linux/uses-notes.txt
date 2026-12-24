@@ -1,0 +1,11 @@
+tariff: %s                 00100c1c  give_up
+cannot open the file       00100a68  main
+out of memory              00100a94  main
+%11s %hu %hu %u %u         00100988  main
+a line is not complete     00100aac  main
+a meter ran backwards      00100aa0  main
+%-12s%6u units%8u.%02u     001009ec  main
+total                      00100a80  main
+total                      00100a1c  main
+%-12s%20u.%02u             00100a84  main
+%-12s%20u.%02u             00100a20  main

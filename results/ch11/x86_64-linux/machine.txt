@@ -1,0 +1,9 @@
+CPU       Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
+cores     4
+system    "Debian GNU/Linux 13 (trixie)", kernel 7.0.0-1020-azure
+gcc       gcc (Debian 14.2.0-19) 14.2.0
+binutils  GNU objdump (GNU Binutils for Debian) 2.44
+libc      2.41-12+deb13u6
+flags     see spec.toml of each target
+commit    c736d534c69b28e40e157deca1a05ca002007852
+date      2026-12-24T06:20Z

@@ -1,0 +1,189 @@
+    8f00:  push   %rbp
+    8f01:  push   %r15
+    8f03:  push   %r14
+    8f05:  push   %r13
+    8f07:  push   %r12
+    8f09:  push   %rbx
+    8f0a:  sub    $0x88,%rsp
+    8f11:  movabs $0x8000000000000002,%r15
+    8f1b:  movq   $0x0,0x8(%rsp)
+    8f24:  call   *0x5805e(%rip)        # 60f88
+    8f2a:  mov    %rax,0x80(%rsp)
+    8f32:  lea    0x80(%rsp),%rdi
+    8f3a:  call   *0x57e50(%rip)        # 60d90
+    8f40:  mov    %rax,0x60(%rsp)
+    8f45:  and    $0x1,%dl
+    8f48:  mov    %dl,0x68(%rsp)
+    8f4c:  lea    0x10(%rsp),%r14
+    8f51:  lea    -0x2(%r15),%rax
+    8f55:  mov    %rax,0x78(%rsp)
+    8f5a:  lea    -0x1(%r15),%rax
+    8f5e:  mov    %rax,0x70(%rsp)
+    8f70:  movq   $0x0,0x10(%rsp)
+    8f79:  movq   $0x1,0x18(%rsp)
+    8f82:  movq   $0x0,0x20(%rsp)
+    8f8b:  lea    0x60(%rsp),%rdi
+    8f90:  mov    %r14,%r12
+    8f93:  mov    %r14,%rsi
+    8f96:  call   *0x57894(%rip)        # 60830
+    8f9c:  mov    %rdx,%r14
+    8f9f:  mov    0x78(%rsp),%r13
+    8fa4:  test   %rax,%rax
+    8fa7:  je     8fd0
+    8fa9:  mov    0x10(%rsp),%rsi
+    8fae:  test   %rsi,%rsi
+    8fb1:  je     8fc3
+    8fb3:  mov    0x18(%rsp),%rdi
+    8fb8:  mov    $0x1,%edx
+    8fbd:  call   *0x57a6d(%rip)        # 60a30
+    8fc3:  mov    %r14,%rbx
+    8fc6:  mov    %r12,%r14
+    8fc9:  jmp    9025
+    8fd0:  mov    0x70(%rsp),%r13
+    8fd5:  test   %r14,%r14
+    8fd8:  mov    %rbx,%r14
+    8fdb:  je     8fa9
+    8fdd:  mov    0x18(%rsp),%rbx
+    8fe2:  mov    0x20(%rsp),%rbp
+    8fe7:  test   %rbp,%rbp
+    8fea:  je     9015
+    8fec:  cmpb   $0xa,-0x1(%rbx,%rbp,1)
+    8ff1:  mov    %r12,%r14
+    8ff4:  jne    9020
+    8ff6:  mov    %rbp,%rax
+    8ff9:  dec    %rax
+    8ffc:  mov    %rax,0x20(%rsp)
+    9001:  je     901c
+    9003:  cmpb   $0xd,-0x2(%rbx,%rbp,1)
+    9008:  lea    -0x2(%rbp),%rcx
+    900c:  cmove  %rcx,%rax
+    9010:  mov    %rax,%rbp
+    9013:  jmp    9020
+    9015:  xor    %ebp,%ebp
+    9017:  mov    %r12,%r14
+    901a:  jmp    9020
+    901c:  xor    %ebp,%ebp
+    9020:  mov    0x10(%rsp),%r13
+    9025:  movabs $0x8000000000000001,%rax
+    902f:  cmp    %rax,%r13
+    9032:  je     90c3
+    9038:  mov    %r13,%rax
+    903b:  neg    %rax
+    903e:  jo     9171
+    9044:  mov    %r14,%rdi
+    9047:  mov    %rbx,%rsi
+    904a:  mov    %rbp,%rdx
+    904d:  call   8c10
+    9052:  cmp    %r15,0x10(%rsp)
+    9057:  je     919d
+    905d:  mov    0x20(%rsp),%rax
+    9062:  mov    %rax,0x50(%rsp)
+    9067:  movups 0x10(%rsp),%xmm0
+    906c:  movaps %xmm0,0x40(%rsp)
+    9071:  mov    0x8(%rsp),%rdi
+    9076:  lea    0x40(%rsp),%rsi
+    907b:  call   8b50
+    9080:  mov    %rax,0x8(%rsp)
+    9085:  mov    0x40(%rsp),%rsi
+    908a:  cmp    %r15,%rsi
+    908d:  jl     90a4
+    908f:  test   %rsi,%rsi
+    9092:  je     90a4
+    9094:  mov    0x48(%rsp),%rdi
+    9099:  mov    $0x1,%edx
+    909e:  call   *0x5798c(%rip)        # 60a30
+    90a4:  test   %r13,%r13
+    90a7:  je     8f70
+    90ad:  mov    $0x1,%edx
+    90b2:  mov    %rbx,%rdi
+    90b5:  mov    %r13,%rsi
+    90b8:  call   *0x57972(%rip)        # 60a30
+    90be:  jmp    8f70
+    90c3:  mov    0x60(%rsp),%rbx
+    90c8:  cmpb   $0x0,0x68(%rsp)
+    90cd:  jne    90e2
+    90cf:  lea    0x57fe2(%rip),%rax        # 610b8
+    90d6:  mov    (%rax),%rax
+    90d9:  add    $0xfffffffffffffffd,%r15
+    90dd:  test   %r15,%rax
+    90e0:  jne    915a
+    90e2:  xor    %eax,%eax
+    90e6:  cmp    $0x2,%eax
+    90e9:  je     914f
+    90eb:  lea    0x8(%rsp),%rax
+    90f0:  mov    %rax,0x40(%rsp)
+    90f5:  lea    0x41d54(%rip),%rax        # 4ae50
+    90fc:  mov    %rax,0x48(%rsp)
+    9101:  lea    0x54718(%rip),%rax        # 5d820
+    9108:  mov    %rax,0x10(%rsp)
+    910d:  movq   $0x2,0x18(%rsp)
+    9116:  movq   $0x0,0x30(%rsp)
+    911f:  lea    0x40(%rsp),%rax
+    9124:  mov    %rax,0x20(%rsp)
+    9129:  movq   $0x1,0x28(%rsp)
+    9132:  lea    0x10(%rsp),%rdi
+    9137:  call   *0x57a8b(%rip)        # 60bc8
+    913d:  add    $0x88,%rsp
+    9144:  pop    %rbx
+    9145:  pop    %r12
+    9147:  pop    %r13
+    9149:  pop    %r14
+    914b:  pop    %r15
+    914d:  pop    %rbp
+    914e:  ret
+    914f:  mov    %rbx,%rdi
+    9152:  call   *0x57878(%rip)        # 609d0
+    9158:  jmp    90eb
+    915a:  call   *0x57d48(%rip)        # 60ea8
+    9160:  test   %al,%al
+    9162:  jne    90e2
+    9168:  movb   $0x1,0x4(%rbx)
+    916c:  jmp    90e2
+    9171:  mov    %rbx,0x10(%rsp)
+    9176:  lea    0x43f46(%rip),%rdi        # 4d0c3
+    917d:  lea    0x54644(%rip),%rcx        # 5d7c8
+    9184:  lea    0x546b5(%rip),%r8        # 5d840
+    918b:  lea    0x10(%rsp),%rdx
+    9190:  mov    $0x11,%esi
+    9195:  call   *0x579f5(%rip)        # 60b90
+    919b:  jmp    91b6
+    919d:  lea    0x43f3b(%rip),%rdi        # 4d0df
+    91a4:  lea    0x546ad(%rip),%rdx        # 5d858
+    91ab:  mov    $0xf,%esi
+    91b0:  call   *0x57af2(%rip)        # 60ca8
+    91b6:  ud2
+    91b8:  mov    %rax,%r14
+    91bb:  mov    0x40(%rsp),%rsi
+    91c0:  cmp    %r15,%rsi
+    91c3:  jl     91f6
+    91c5:  test   %rsi,%rsi
+    91c8:  je     91f6
+    91ca:  mov    0x48(%rsp),%rdi
+    91cf:  mov    $0x1,%edx
+    91d4:  call   *0x57856(%rip)        # 60a30
+    91da:  jmp    91f6
+    91dc:  jmp    91f3
+    91de:  mov    %rax,%r14
+    91e1:  lea    0x10(%rsp),%rdi
+    91e6:  call   8a50
+    91eb:  jmp    9225
+    91ed:  call   *0x57675(%rip)        # 60868
+    91f3:  mov    %rax,%r14
+    91f6:  test   %r13,%r13
+    91f9:  je     9225
+    91fb:  mov    $0x1,%edx
+    9200:  mov    %rbx,%rdi
+    9203:  mov    %r13,%rsi
+    9206:  jmp    921f
+    9208:  mov    %rax,%r14
+    920b:  mov    0x10(%rsp),%rsi
+    9210:  test   %rsi,%rsi
+    9213:  je     9225
+    9215:  mov    0x18(%rsp),%rdi
+    921a:  mov    $0x1,%edx
+    921f:  call   *0x5780b(%rip)        # 60a30
+    9225:  lea    0x60(%rsp),%rdi
+    922a:  call   8b00
+    922f:  mov    %r14,%rdi
+    9232:  call   7040
+    9237:  call   *0x5762b(%rip)        # 60868

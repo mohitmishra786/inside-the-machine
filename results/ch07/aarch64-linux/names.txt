@@ -1,0 +1,4 @@
+$ strings aviary | grep -E '^[0-9]+[A-Z]'
+4Bird
+3Owl
+6Parrot

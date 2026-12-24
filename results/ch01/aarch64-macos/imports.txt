@@ -1,0 +1,11 @@
+gate
+___stack_chk_fail
+___stack_chk_guard
+___stdinp
+___stdoutp
+_fflush
+_fgets
+_fputs
+_puts
+_strcmp
+_strcspn

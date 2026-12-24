@@ -1,0 +1,14 @@
+    1a60:  movzbl (%rsi),%edx
+    1a63:  mov    %edi,%eax
+    1a65:  test   %dl,%dl
+    1a67:  je     1a93
+    1a69:  data16 cs nopw 0x0(%rax,%rax,1)
+    1a74:  data16 cs nopw 0x0(%rax,%rax,1)
+    1a7f:  nop
+    1a80:  add    $0x1,%rsi
+    1a84:  xor    %edx,%eax
+    1a86:  movzbl (%rsi),%edx
+    1a89:  imul   $0x1000193,%eax,%eax
+    1a8f:  test   %dl,%dl
+    1a91:  jne    1a80
+    1a93:  ret

@@ -1,0 +1,2 @@
+$ strings keeper | grep /tmp
+/tmp/keeper-X

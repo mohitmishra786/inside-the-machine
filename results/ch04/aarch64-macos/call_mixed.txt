@@ -1,0 +1,20 @@
+  sub     sp, sp, #0x20
+  stp     x29, x30, [sp, #0x10]
+  add     x29, sp, #0x10
+  mov     w8, #0x908
+  strh    w8, [sp]
+  adrp    x1, 0x0 <ltmp0>
+  add     x1, x1, #0x0
+  fmov    d0, #0.50000000
+  mov     w0, #0x1
+  mov     w2, #0x2
+  mov     w3, #0x3
+  mov     w4, #0x4
+  mov     w5, #0x5
+  mov     w6, #0x6
+  mov     w7, #0x7
+  bl      0x3c <ltmp0+0x3c>
+  add     w0, w0, #0x1
+  ldp     x29, x30, [sp, #0x10]
+  add     sp, sp, #0x20
+  ret

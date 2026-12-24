@@ -1,0 +1,2 @@
+Contents of section .rodata:
+ 0b10 373a2e34 39300c05 4f5456             7:.490..OTV     

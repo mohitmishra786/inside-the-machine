@@ -1,0 +1,7 @@
+$ printf 'in 50\nnote rent\nout 20\n' | ./ledger
+# rent
+balance 30
+$ echo lost 5 | ./ledger 2>&1 | grep -v note
+
+thread 'main' panicked at src/main.rs:43:34:
+a line is wrong

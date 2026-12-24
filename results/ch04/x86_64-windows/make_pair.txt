@@ -1,0 +1,4 @@
+  mov     qword ptr [rcx],rdx
+  mov     rax,rcx
+  mov     qword ptr [rcx+8],r8
+  ret

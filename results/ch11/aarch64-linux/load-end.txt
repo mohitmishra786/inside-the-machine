@@ -1,0 +1,6 @@
+   a1334:  ret
+   a1338:  stp  x0, x1, [sp, #8]
+   a133c:  mov  x3, x30
+   a1340:  bl  0x7bf10
+   a1344:  ldp  x0, x1, [sp, #8]
+   a1348:  b  0xa1270

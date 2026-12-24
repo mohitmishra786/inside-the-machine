@@ -1,0 +1,8 @@
+# Lab 14.1: a solution
+#
+# python3 code/ch14/base.py horn.bin gives this address the most votes.
+#
+# The common wrong answer is the lowest handler, rounded down to a round
+# number such as 0x0800c800 or 0x0800c000. The constants lie between the
+# table and the code, so the first handler is not near the start.
+0x0800c600

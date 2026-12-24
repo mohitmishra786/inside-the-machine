@@ -1,0 +1,4 @@
+  49325a:  mov    0x38(%rsp),%rcx
+  49325f:  lea    0x23ce6(%rip),%rax        # 0x4b6f4c
+  493266:  mov    $0xd,%ebx
+  49326b:  call   0x4930e0

@@ -1,0 +1,10 @@
+                          none     default         lab        wide
+user                    normal      normal      normal        root
+capabilities                 0           0           0          41
+capability limit            41          14           0          41
+gain rights                yes         yes          no         yes
+call filter                 no         yes         yes          no
+other processes        visible      hidden      hidden     visible
+network                    yes         yes    loopback         yes
+file in home          readable      hidden      hidden    readable
+project               writable    writable    writable    writable

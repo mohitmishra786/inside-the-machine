@@ -1,0 +1,9 @@
+ 934:  mov  w10, #0x91e7
+ 938:  cmp  w1, w10
+ 93c:  b.ne  90c  // b.any
+ 940:  ldrb  w1, [x6, w5, sxtw]
+ 944:  cbz  w1, 9e8
+ 948:  mov  w1, #0x5d03
+ 94c:  str  w1, [sp, #12]
+ 950:  b  90c
+ 954:  cmp  w1, w3

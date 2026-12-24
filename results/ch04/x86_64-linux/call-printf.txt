@@ -1,0 +1,9 @@
+  50:  sub    $0x8,%rsp
+  54:  mov    $0x7,%esi
+  59:  mov    $0x1,%eax
+  5e:  movsd  0x0(%rip),%xmm0        # 66 <call_printf+0x16>
+  66:  lea    0x0(%rip),%rdi        # 6d <call_printf+0x1d>
+  6d:  call   72 <call_printf+0x22>
+  72:  add    $0x8,%rsp
+  76:  add    $0x1,%eax
+  79:  ret

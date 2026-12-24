@@ -1,0 +1,6 @@
+$ python3 unpack.py keeper open
+entry point 0x4007c0, wrote 596308 bytes
+$ strings open | wc -l
+2145
+$ strings open | grep -i keeper
+/tmp/keeper-XXXXXX

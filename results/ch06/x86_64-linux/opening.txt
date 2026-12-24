@@ -1,0 +1,4 @@
+$ printf 'ada 0 3 100 350\ngrace 1 14 0 1200\n' | ./tariff
+ada            250 units      70.75
+grace         1200 units     253.03
+total                        323.78

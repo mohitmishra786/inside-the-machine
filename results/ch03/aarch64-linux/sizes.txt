@@ -1,0 +1,7 @@
+$ stat -c '%s %n' tally tally.exe tally.mac
+70864 tally
+9728 tally.exe
+12800 tally.mac
+$ size tally
+   text	   data	    bss	    dec	    hex	filename
+   2173	    668	  65584	  68425	  10b49	tally

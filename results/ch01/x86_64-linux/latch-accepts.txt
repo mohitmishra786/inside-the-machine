@@ -1,0 +1,25 @@
+0000000000001240 <accepts>:
+    1240:  push   %rbx
+    1241:  mov    %rdi,%rbx
+    1244:  call   1040 <strlen@plt>
+    1249:  mov    %rax,%rdx
+    124c:  xor    %eax,%eax
+    124e:  cmp    $0xb,%rdx
+    1252:  jne    127a <accepts+0x3a>
+    1254:  xor    %eax,%eax
+    1256:  lea    0xddb(%rip),%rcx  # 2038 <stored>
+    125d:  nopl   (%rax)
+    1260:  lea    0x5a(%rax),%edx
+    1263:  xor    (%rbx,%rax,1),%dl
+    1266:  cmp    (%rcx,%rax,1),%dl
+    1269:  jne    1280 <accepts+0x40>
+    126b:  add    $0x1,%rax
+    126f:  cmp    $0xb,%rax
+    1273:  jne    1260 <accepts+0x20>
+    1275:  mov    $0x1,%eax
+    127a:  pop    %rbx
+    127b:  ret
+    127c:  nopl   0x0(%rax)
+    1280:  xor    %eax,%eax
+    1282:  pop    %rbx
+    1283:  ret

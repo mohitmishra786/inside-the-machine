@@ -1,0 +1,12 @@
+$ ./sentry
+status all quiet
+time   all quiet
+sum    all quiet
+trace  all quiet
+toll   150
+$ strace -o log ./sentry
+status somebody is watching
+time   all quiet
+sum    all quiet
+trace  somebody is watching
+toll   150

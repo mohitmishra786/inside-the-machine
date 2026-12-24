@@ -1,0 +1,8 @@
+900 int main(int argc, char **argv)
+c00 void give_up(char *why) ; noreturn
+c40 void say(char *format, ...)
+cc0 uint fee(uint units, ushort kind, ushort day)
+d30 uint total(reading *first)
+20068 = leave pointer
+ea8 = rates ushort[4]
+d30 " Every seventh day is one seventh cheaper.

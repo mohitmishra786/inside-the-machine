@@ -1,0 +1,5 @@
+$ xxd -s 0x1280 -l 8 -g 1 sentry
+00001280: 85 ff 7e 2c 8d 04 76 31                          ..~,..v1
+$ TOLL=0x1280 gdb -q -batch -x state.py --args sentry
+gdb says  85 ff 7e 2c 8d 04 76 31
+in memory cc ff 7e 2c 8d 04 76 31

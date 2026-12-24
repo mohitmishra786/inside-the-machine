@@ -1,0 +1,3 @@
+$ python3 gofuncs.py ferry runtime.growslice runtime.morestack_noctxt
+0x79490  line 177  runtime.growslice
+0x7bf10  line 348  runtime.morestack_noctxt

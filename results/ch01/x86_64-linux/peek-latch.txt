@@ -1,0 +1,4 @@
+$ gdb -q -batch -x peek.gdb latch
+Function "strcmp" not defined.
+Breakpoint 1 (strcmp) pending.
+password: Wrong password.

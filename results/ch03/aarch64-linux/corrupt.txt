@@ -1,0 +1,12 @@
+$ printf '\x00' | dd of=tally bs=1 seek=62 conv=notrunc status=none
+$ printf '\xff\xff' | dd of=tally bs=1 seek=60 conv=notrunc status=none
+$ echo one two | ./tally
+lines   1
+words   2
+bytes   8
+$ readelf -S tally 2>&1 | head -3 | fold -sw70
+There are 65535 section headers, starting at offset 0x10d50:
+readelf: Error: Reading 4194240 bytes extends past end of file for 
+section headers
+$ gdb -q -batch tally
+"tally": not in executable format: file format not recognized

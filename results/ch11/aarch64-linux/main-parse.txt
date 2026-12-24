@@ -1,0 +1,3 @@
+    72e4:  bl  6ee0
+    72e8:  ldr  x8, [sp, #64]
+    72ec:  cmp  x8, x23

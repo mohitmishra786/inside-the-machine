@@ -1,0 +1,29 @@
+ 8c0:  mov  x6, x0
+ 8c4:  cmp  w1, #0x0
+ 8c8:  b.le  92c <riddle+0x6c>
+ 8cc:  sxtw  x1, w1
+ 8d0:  sub  x7, x6, #0x4
+ 8d4:  mov  x3, #0x0
+ 8d8:  mov  w2, #0x0
+ 8dc:  mov  w0, #0x0
+ 8e0:  b  908 <riddle+0x48>
+ 8e4:  ldr  w5, [x6, x3, lsl #2]
+ 8e8:  ldr  w4, [x7, x3, lsl #2]
+ 8ec:  add  x3, x3, #0x1
+ 8f0:  cmp  w5, w4
+ 8f4:  csinc  w2, w2, wzr, gt
+ 8f8:  cmp  w0, w2
+ 8fc:  csel  w0, w0, w2, ge
+ 900:  cmp  x1, x3
+ 904:  b.eq  928 <riddle+0x68>
+ 908:  add  w2, w2, #0x1
+ 90c:  cbnz  x3, 8e4 <riddle+0x24>
+ 910:  mov  w2, #0x1
+ 914:  add  x3, x3, #0x1
+ 918:  cmp  w0, w2
+ 91c:  csel  w0, w0, w2, ge
+ 920:  cmp  x1, x3
+ 924:  b.ne  908 <riddle+0x48>
+ 928:  ret
+ 92c:  mov  w0, #0x0
+ 930:  ret

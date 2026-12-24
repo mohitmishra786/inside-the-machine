@@ -1,0 +1,4 @@
+$ floss -q --no static -- cloak.exe | grep .
+usage: cloak TICKET
+usage: cloak TICKET
+wrong ticket

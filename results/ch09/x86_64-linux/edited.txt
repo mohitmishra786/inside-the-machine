@@ -1,0 +1,2 @@
+$ ./skylog new.sky
+2026-04-30 00:30  Nowhere   -12.3 C  wind  7  cloud 8

@@ -1,0 +1,34 @@
+ a00:  cmp  w0, #0xb
+ a04:  b.ls  a10 <apply+0x10>
+ a08:  mov  x0, #0x0
+ a0c:  ret
+ a10:  adrp  x3, 0 <_init-0x5d0>
+ a14:  add  x3, x3, #0xb58
+ a18:  ldrb  w3, [x3, w0, uxtw]
+ a1c:  adr  x0, a28 <apply+0x28>
+ a20:  add  x3, x0, w3, sxtb #2
+ a24:  br  x3
+ a28:  add  x0, x1, x2
+ a2c:  ret
+ a30:  sub  x0, x1, x2
+ a34:  ret
+ a38:  mul  x0, x1, x2
+ a3c:  ret
+ a40:  and  x0, x1, x2
+ a44:  ret
+ a48:  orr  x0, x1, x2
+ a4c:  ret
+ a50:  eor  x0, x1, x2
+ a54:  ret
+ a58:  mvn  x0, x1
+ a5c:  ret
+ a60:  neg  x0, x1
+ a64:  ret
+ a68:  cmp  x1, x2
+ a6c:  cset  x0, gt
+ a70:  ret
+ a74:  cmp  x1, x2
+ a78:  cset  x0, eq
+ a7c:  ret
+ a80:  add  x0, x2, x1, lsl #3
+ a84:  ret

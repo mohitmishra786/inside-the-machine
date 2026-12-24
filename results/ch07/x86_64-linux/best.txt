@@ -1,0 +1,17 @@
+    1560:  movdqu 0x18(%rdi),%xmm2
+    1565:  movdqa %xmm2,%xmm0
+    1569:  psrldq $0x8,%xmm0
+    156e:  movdqa %xmm0,%xmm1
+    1572:  pcmpgtd %xmm2,%xmm1
+    1576:  pand   %xmm1,%xmm0
+    157a:  pandn  %xmm2,%xmm1
+    157e:  por    %xmm0,%xmm1
+    1582:  movdqa %xmm1,%xmm2
+    1586:  psrldq $0x4,%xmm2
+    158b:  movdqa %xmm2,%xmm0
+    158f:  pcmpgtd %xmm1,%xmm0
+    1593:  pand   %xmm0,%xmm2
+    1597:  pandn  %xmm1,%xmm0
+    159b:  por    %xmm2,%xmm0
+    159f:  movd   %xmm0,%eax
+    15a3:  ret

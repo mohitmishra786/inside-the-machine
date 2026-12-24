@@ -1,0 +1,5 @@
+$ strings crate | grep -E 'crate|holds|saffron|amber'
+usage: crate NUMBER
+%u holds %s
+saffron
+.amber

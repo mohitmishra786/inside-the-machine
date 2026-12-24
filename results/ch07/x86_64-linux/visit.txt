@@ -1,0 +1,12 @@
+    1530:  movzwl 0x14(%rdi),%eax
+    1534:  addsd  0x28(%rdi),%xmm0
+    1539:  mov    %rax,%rdx
+    153c:  add    $0x1,%eax
+    153f:  and    $0x3,%edx
+    1542:  comisd 0xabe(%rip),%xmm0        # 2008
+    154a:  mov    %esi,0x18(%rdi,%rdx,4)
+    154e:  mov    %ax,0x14(%rdi)
+    1552:  movsd  %xmm0,0x28(%rdi)
+    1557:  jbe    155d
+    1559:  movb   $0x1,0x16(%rdi)
+    155d:  ret

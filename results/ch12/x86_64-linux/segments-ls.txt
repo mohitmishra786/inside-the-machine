@@ -1,0 +1,7 @@
+$ python3 segments.py /usr/bin/ls
+rights   address  in file  in memory  entropy
+r--         0x0    14352      14352     2.85
+r-x      0x4000    93433      93433     6.30
+r--     0x1b000    38200      38200     5.82
+rw-     0x25fb0     4816       9704     1.93
+entry point 0x6760

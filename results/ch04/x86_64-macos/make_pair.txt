@@ -1,0 +1,6 @@
+  pushq   %rbp
+  movq    %rsp, %rbp
+  movq    %rsi, %rdx
+  movq    %rdi, %rax
+  popq    %rbp
+  retq

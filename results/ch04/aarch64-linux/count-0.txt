@@ -1,0 +1,27 @@
+ 828:  sub  sp, sp, #0x20
+ 82c:  str  x0, [sp, #8]
+ 830:  strb  w1, [sp, #7]
+ 834:  str  w2, [sp]
+ 838:  str  wzr, [sp, #28]
+ 83c:  str  wzr, [sp, #24]
+ 840:  b  878 <count+0x50>
+ 844:  ldrsw  x0, [sp, #24]
+ 848:  ldr  x1, [sp, #8]
+ 84c:  add  x0, x1, x0
+ 850:  ldrb  w0, [x0]
+ 854:  ldrb  w1, [sp, #7]
+ 858:  cmp  w1, w0
+ 85c:  b.ne  86c <count+0x44>
+ 860:  ldr  w0, [sp, #28]
+ 864:  add  w0, w0, #0x1
+ 868:  str  w0, [sp, #28]
+ 86c:  ldr  w0, [sp, #24]
+ 870:  add  w0, w0, #0x1
+ 874:  str  w0, [sp, #24]
+ 878:  ldr  w1, [sp, #24]
+ 87c:  ldr  w0, [sp]
+ 880:  cmp  w1, w0
+ 884:  b.lt  844 <count+0x1c>
+ 888:  ldr  w0, [sp, #28]
+ 88c:  add  sp, sp, #0x20
+ 890:  ret

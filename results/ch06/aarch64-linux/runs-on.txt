@@ -1,0 +1,5 @@
+      uVar5 = FUN_00100c00("a line is not complete");
+      __libc_start_main(main,unaff_x29,auStack_e0 + 0x88,0,0,uVar5,
+                        auStack_e0 + 0x80);
+                    /* WARNING: Subroutine does not return */
+      abort();

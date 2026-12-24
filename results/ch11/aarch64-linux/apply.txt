@@ -1,0 +1,22 @@
+    6e38:  ldr  x9, [x1]
+    6e3c:  mov  w8, #0x2
+    6e40:  eor  x9, x9, #0x8000000000000000
+    6e44:  cmp  x9, #0x2
+    6e48:  csel  x8, x9, x8, cc
+    6e4c:  cbz  x8, 6e64
+    6e50:  cmp  x8, #0x1
+    6e54:  b.ne  6e70  // b.any
+    6e58:  ldr  w8, [x1, #8]
+    6e5c:  sub  x0, x0, x8
+    6e60:  ret
+    6e64:  ldr  w8, [x1, #8]
+    6e68:  add  x0, x8, x0
+    6e6c:  ret
+    6e70:  stp  x30, x19, [sp, #-16]!
+    6e74:  ldp  x8, x1, [x1, #8]
+    6e78:  mov  x19, x0
+    6e7c:  mov  x0, x8
+    6e80:  bl  6e90
+    6e84:  mov  x0, x19
+    6e88:  ldp  x30, x19, [sp], #16
+    6e8c:  ret

@@ -1,0 +1,7 @@
+    11a0:  xor    %eax,%eax
+    11a2:  cmp    $0xf,%edi
+    11a5:  jg     11b6 <first+0x16>
+    11a7:  movslq %edi,%rdi
+    11aa:  lea    0xe7f(%rip),%rax        # 2030 <data>
+    11b1:  movsbl 0x4(%rax,%rdi,1),%eax
+    11b6:  ret

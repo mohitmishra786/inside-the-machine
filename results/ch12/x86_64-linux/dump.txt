@@ -1,0 +1,9 @@
+$ gdb -q -batch -x dump.py --args crate 3
+original entry point 0x401620
+saved 697032 bytes from 0x400000, 516346 are not zero
+$ python3 rebuild.py memory unpacked
+wrote 670400 bytes
+$ ./unpacked 3
+crate 3 holds tin
+$ strings unpacked | grep holds
+crate %u holds %s

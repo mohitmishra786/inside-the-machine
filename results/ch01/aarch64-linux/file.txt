@@ -1,0 +1,9 @@
+$ file gate | tr , '\n'
+gate: ELF 64-bit LSB pie executable
+ ARM aarch64
+ version 1 (SYSV)
+ dynamically linked
+ interpreter /lib/ld-linux-aarch64.so.1
+ BuildID[sha1]=0718d9b6da1e2d9e75f93a996bcf847e4fd3a291
+ for GNU/Linux 3.7.0
+ not stripped

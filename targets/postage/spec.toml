@@ -1,0 +1,13 @@
+# postage, the target of lab 6.1: a library with one function.
+
+chapters = ["06"]
+
+[build]
+systems = ["linux"]
+sources = ["postage.c"]
+
+[[build.variant]]
+name = ".so"
+flags = ["-O2", "-fPIC"]
+link = ["-shared"]
+run = false

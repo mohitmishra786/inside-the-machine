@@ -1,0 +1,40 @@
+ c00:  stp  x29, x30, [sp, #-48]!
+ c04:  mov  x29, sp
+ c08:  stp  x19, x20, [sp, #16]
+ c0c:  str  x21, [sp, #32]
+ c10:  mov  x21, x1
+ c14:  ldrb  w2, [x1]
+ c18:  cbz  w2, c94
+ c1c:  mov  x3, x1
+ c20:  mov  w20, #0x9dc5
+ c24:  mov  w1, #0x193
+ c28:  movk  w20, #0x811c, lsl #16
+ c2c:  movk  w1, #0x100, lsl #16
+ c30:  eor  w20, w2, w20
+ c34:  ldrb  w2, [x3, #1]!
+ c38:  mul  w20, w20, w1
+ c3c:  cbnz  w2, c30
+ c40:  ldr  w1, [x0, #8]
+ c44:  ldr  x2, [x0]
+ c48:  udiv  w0, w20, w1
+ c4c:  msub  w0, w0, w1, w20
+ c50:  ldr  x19, [x2, x0, lsl #3]
+ c54:  cbnz  x19, c64
+ c58:  b  c80
+ c5c:  ldr  x19, [x19]
+ c60:  cbz  x19, c80
+ c64:  ldr  w0, [x19, #16]
+ c68:  cmp  w0, w20
+ c6c:  b.ne  c5c  // b.any
+ c70:  ldr  x0, [x19, #8]
+ c74:  mov  x1, x21
+ c78:  bl  870
+ c7c:  cbnz  w0, c5c
+ c80:  ldr  x21, [sp, #32]
+ c84:  mov  x0, x19
+ c88:  ldp  x19, x20, [sp, #16]
+ c8c:  ldp  x29, x30, [sp], #48
+ c90:  ret
+ c94:  mov  w20, #0x9dc5
+ c98:  movk  w20, #0x811c, lsl #16
+ c9c:  b  c40

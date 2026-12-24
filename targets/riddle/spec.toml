@@ -1,0 +1,18 @@
+# riddle, the target of lab 4.2: a function to write again in C.
+
+chapters = ["04"]
+
+[build]
+systems = ["linux"]
+sources = ["riddle.c", "main.c"]
+
+[[run]]
+args = []
+input = "3 4 5 1 2 2 9 10 11 0\n"
+output = "4\n"
+status = 0
+
+[[run]]
+args = []
+output = "0\n"
+status = 0

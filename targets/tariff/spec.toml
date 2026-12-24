@@ -1,0 +1,31 @@
+# tariff, the program of the Ghidra session in chapter 6.
+
+chapters = ["06"]
+
+[build]
+systems = ["linux"]
+sources = ["main.c", "fee.c"]
+
+[[build.variant]]
+name = ""
+
+[[build.variant]]
+name = ".so"
+flags = ["-O2", "-fPIC"]
+link = ["-shared"]
+run = false
+
+[[run]]
+args = []
+input = "ada 0 3 100 350\ngrace 1 14 0 1200\n"
+output = """
+ada            250 units      70.75
+grace         1200 units     253.03
+total                        323.78
+"""
+status = 0
+
+[[run]]
+args = []
+input = "ada 0 3 100 50\n"
+status = 2

@@ -1,0 +1,7 @@
+# Lab 2.1: what does parcel do besides printing a line?
+# Replace the question marks and run: make exercise CH=02 N=1
+#
+# file: the full path of the file that it writes
+# port: the port on 127.0.0.1 that it sends something to
+file ?
+port ?

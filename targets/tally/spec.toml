@@ -1,0 +1,22 @@
+# tally, the program that chapter 3 builds for three systems.
+
+chapters = ["03"]
+
+[build]
+systems = ["linux", "macos", "windows"]
+sources = ["tally.c"]
+
+[[build.variant]]
+name = ""
+cl = ["/O2", "/MD", "/Brepro"]
+
+[[run]]
+args = []
+input = "one two\nthree\n"
+output = "lines   2\nwords   3\nbytes   14\n"
+status = 0
+
+[[run]]
+args = []
+output = "lines   0\nwords   0\nbytes   0\n"
+status = 0

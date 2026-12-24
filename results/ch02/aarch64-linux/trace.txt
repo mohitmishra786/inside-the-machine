@@ -1,0 +1,9 @@
+$ strace -f -e openat,/mkdir,connect -o log ./postcard 2> /dev/null
+Greetings from the machine room.
+$ grep -oE '(mkdir|openat|connect).*' log | grep -v RDONLY | fold -sw70
+mkdirat(AT_FDCWD, "/tmp/postcard", 0700) = 0
+openat(AT_FDCWD, "/tmp/postcard/visit.log", O_WRONLY|O_CREAT|O_TRUNC, 
+0666) = 3
+connect(3, {sa_family=AF_INET, sin_port=htons(4711), 
+sin_addr=inet_addr("127.0.0.1")}, 16) = -1 ECONNREFUSED (Connection 
+refused)

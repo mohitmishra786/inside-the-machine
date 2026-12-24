@@ -1,0 +1,12 @@
+$ nm -D --undefined-only latch | grep GLIBC
+                 w __cxa_finalize@GLIBC_2.17
+                 U __libc_start_main@GLIBC_2.34
+                 U abort@GLIBC_2.17
+                 U fflush@GLIBC_2.17
+                 U fgets@GLIBC_2.17
+                 U fwrite@GLIBC_2.17
+                 U puts@GLIBC_2.17
+                 U stdin@GLIBC_2.17
+                 U stdout@GLIBC_2.17
+                 U strcspn@GLIBC_2.17
+                 U strlen@GLIBC_2.17

@@ -1,0 +1,6 @@
+$ python3 mapped.py ./tally
+ memory from        to  may   file at
+         0x0    0x1000  r-x       0x0
+     0x1f000   0x20000  r--    0xf000
+     0x20000   0x21000  rw-   0x10000
+     0x21000   0x31000  rw-       0x0  not from the file

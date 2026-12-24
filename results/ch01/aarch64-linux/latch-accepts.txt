@@ -1,0 +1,28 @@
+0000000000000a40 <accepts>:
+ a40:  stp  x29, x30, [sp, #-32]!
+ a44:  mov  x29, sp
+ a48:  str  x19, [sp, #16]
+ a4c:  mov  x19, x0
+ a50:  bl  7a0 <strlen@plt>
+ a54:  cmp  x0, #0xb
+ a58:  b.ne  a9c <accepts+0x5c>  // b.any
+ a5c:  adrp  x0, 0 <_init-0x760>
+ a60:  add  x0, x0, #0xb10
+ a64:  mov  x1, #0x0  // #0
+ a68:  ldrb  w4, [x19, x1]
+ a6c:  add  w2, w1, #0x5a
+ a70:  ldrb  w3, [x1, x0]
+ a74:  add  x1, x1, #0x1
+ a78:  eor  w2, w2, w4
+ a7c:  cmp  w3, w2, uxtb
+ a80:  b.ne  a9c <accepts+0x5c>  // b.any
+ a84:  cmp  x1, #0xb
+ a88:  b.ne  a68 <accepts+0x28>  // b.any
+ a8c:  ldr  x19, [sp, #16]
+ a90:  mov  w0, #0x1  // #1
+ a94:  ldp  x29, x30, [sp], #32
+ a98:  ret
+ a9c:  ldr  x19, [sp, #16]
+ aa0:  mov  w0, #0x0  // #0
+ aa4:  ldp  x29, x30, [sp], #32
+ aa8:  ret

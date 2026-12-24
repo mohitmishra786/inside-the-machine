@@ -1,0 +1,8 @@
+# Lab 12.1: a solution
+#
+# dump.py works for trunk as it is. It stops after the last system call of the
+# stub, and walks from there to the first instruction of the program.
+#
+# The common wrong answer is the entry point in the header of trunk.packed.
+# That is the start of the stub.
+0x400680

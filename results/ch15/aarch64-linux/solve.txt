@@ -1,0 +1,17 @@
+$ python3 solve.py vault.stripped 8 opens
+zeph2r-9
+zeph2r-r
+zeph2rf9
+zeph2rfr
+zephyr-9
+zephyr-r
+zephyrf9
+zephyrfr
+zeth2r-9
+zeth2r-r
+zeth2rf9
+zeth2rfr
+zethyr-9
+zethyr-r
+zethyrf9
+zethyrfr

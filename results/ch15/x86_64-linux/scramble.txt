@@ -1,0 +1,8 @@
+  401220:  mov    %edi,%edx
+  401222:  shr    $0x7,%edx
+  401225:  xor    %edi,%edx
+  401227:  imul   $0x9e3779b1,%edx,%edx
+  40122d:  mov    %edx,%eax
+  40122f:  shr    $0xb,%eax
+  401232:  xor    %edx,%eax
+  401234:  ret

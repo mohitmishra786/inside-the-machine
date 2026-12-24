@@ -1,0 +1,18 @@
+uint fee(uint units,ushort kind,ushort day)
+
+{
+  uint uVar1;
+  ulong uVar2;
+  int iVar3;
+  
+  uVar2 = (ulong)(rates[kind & 3] * units) / 10;
+  if (1000 < units) {
+    uVar2 = (ulong)((int)uVar2 + units * -3 + 3000);
+  }
+  uVar1 = (uint)uVar2;
+  if ((ushort)(day * 0x6db7) < 0x2493) {
+    iVar3 = (int)(uVar2 * 0x24924925 >> 0x20);
+    uVar1 = uVar1 - ((uVar1 - iVar3 >> 1) + iVar3 >> 2);
+  }
+  return uVar1;
+}

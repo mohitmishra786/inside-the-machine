@@ -1,0 +1,4 @@
+$ python3 reveal.py cloak
+0x2010  usage: cloak TICKET
+0x2028  wrong ticket
+0x2040  ticket is valid

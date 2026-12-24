@@ -1,0 +1,4 @@
+$ python3 buoy.py ask 7000 depth drift tide
+depth 41.2
+drift -0.45
+tide unknown name

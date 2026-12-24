@@ -1,0 +1,11 @@
+    8d21:  movabs $0x8000000000000002,%rcx
+    8d2b:  test   %r14,%r14
+    8d2e:  je     8eac
+--
+    8d69:  movabs $0x8000000000000002,%rax
+    8d73:  mov    %rax,(%rbx)
+    8d76:  mov    %rbx,%rax
+--
+    8e31:  movabs $0x8000000000000002,%rcx
+    8e3b:  add    $0xfffffffffffffffe,%rcx
+    8e3f:  jmp    8edc

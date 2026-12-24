@@ -1,0 +1,19 @@
+# Lab 4.1, solution.
+#
+# Why it works: each function has one form that no other has. B follows a
+# pointer to the next node. D and H are the loops, and only H adds what it
+# loads. G has two loads and two stores. C compares twice, E once and with a
+# range. F rotates. J multiplies by a large constant in place of a division.
+# A and I both halve a number. I adds the sign bit first, so its number is
+# signed, and that is average.
+# The common wrong answer swaps A and I.
+A half_up
+B last
+C max3
+D length
+E is_upper
+F rotate
+G swap
+H sum_to
+I average
+J last_digit

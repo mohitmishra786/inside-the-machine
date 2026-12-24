@@ -1,0 +1,4 @@
+$ xxd 3.sky | tail -3
+00000780: b4ff 0503 074c 6f6f 6b6f 7574 044d 696c  .....Lookout.Mil
+00000790: 6c08 4f6c 6420 5069 6572 0651 7561 7272  l.Old Pier.Quarr
+000007a0: 7905 5269 6467 6508 5361 6e64 6261 6e6b  y.Ridge.Sandbank

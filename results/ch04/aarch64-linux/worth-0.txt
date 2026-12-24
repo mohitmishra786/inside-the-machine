@@ -1,0 +1,22 @@
+ a38:  sub  sp, sp, #0x20
+ a3c:  str  x0, [sp, #8]
+ a40:  str  xzr, [sp, #24]
+ a44:  b  a78 <worth+0x40>
+ a48:  ldr  x0, [sp, #8]
+ a4c:  ldr  w0, [x0, #4]
+ a50:  sxtw  x1, w0
+ a54:  ldr  x0, [sp, #8]
+ a58:  ldr  x0, [x0, #8]
+ a5c:  mul  x0, x1, x0
+ a60:  ldr  x1, [sp, #24]
+ a64:  add  x0, x1, x0
+ a68:  str  x0, [sp, #24]
+ a6c:  ldr  x0, [sp, #8]
+ a70:  ldr  x0, [x0, #16]
+ a74:  str  x0, [sp, #8]
+ a78:  ldr  x0, [sp, #8]
+ a7c:  cmp  x0, #0x0
+ a80:  b.ne  a48 <worth+0x10>
+ a84:  ldr  x0, [sp, #24]
+ a88:  add  sp, sp, #0x20
+ a8c:  ret

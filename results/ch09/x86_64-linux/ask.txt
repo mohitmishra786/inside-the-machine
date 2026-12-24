@@ -1,0 +1,6 @@
+$ ./buoy serve 7000 &
+listening on 127.0.0.1:7000
+$ ./buoy ask 7000 wave wind drift
+wave 1.35
+wind 8.70
+drift -0.45

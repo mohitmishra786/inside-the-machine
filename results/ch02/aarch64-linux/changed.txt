@@ -1,0 +1,4 @@
+$ printf x >> postcard
+$ sha256sum -c record.txt
+postcard: FAILED
+sha256sum: WARNING: 1 computed checksum did NOT match

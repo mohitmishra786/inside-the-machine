@@ -1,0 +1,12 @@
+    13c0:  movzbl (%rdi),%edx
+    13c3:  mov    $0x811c9dc5,%eax
+    13c8:  test   %dl,%dl
+    13ca:  je     13f8
+    13e0:  add    $0x1,%rdi
+    13e4:  xor    %edx,%eax
+    13e6:  movzbl (%rdi),%edx
+    13e9:  imul   $0x1000193,%eax,%eax
+    13ef:  test   %dl,%dl
+    13f1:  jne    13e0
+    13f3:  ret
+    13f8:  ret

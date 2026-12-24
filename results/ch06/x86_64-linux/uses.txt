@@ -1,0 +1,13 @@
+tariff: %s                 00101350  FUN_00101340
+cannot open the file       001011fe  in no function
+out of memory              00101225  in no function
+%11s %hu %hu %u %u         001010d9  in no function
+%11s %hu %hu %u %u         00101140  in no function
+a line is not complete     0010123d  in no function
+a meter ran backwards      00101231  in no function
+%-12s%6u units%8u.%02u     00101167  in no function
+%-12s%6u units%8u.%02u     00101199  in no function
+total                      0010120c  in no function
+total                      001011c9  in no function
+%-12s%20u.%02u             00101213  in no function
+%-12s%20u.%02u             001011d2  in no function

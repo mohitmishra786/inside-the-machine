@@ -1,0 +1,18 @@
+  pushq   %rbp
+  movq    %rsp, %rbp
+  leaq    0x95(%rip), %rsi
+  movsd   0x7d(%rip), %xmm0
+  movl    $0x3, %ecx
+  movl    $0x1, %edi
+  movl    $0x2, %edx
+  movl    $0x4, %r8d
+  movl    $0x5, %r9d
+  pushq   $0x9
+  pushq   $0x8
+  pushq   $0x7
+  pushq   $0x6
+  callq   0x3b <_call_mixed+0x3b>
+  addq    $0x20, %rsp
+  incl    %eax
+  popq    %rbp
+  retq

@@ -1,0 +1,8 @@
+0000000000000980 t berth
+00000000000009e0 t dredge
+0000000000000a00 t leak
+0000000000020040 d port
+00000000000009a8 t rain
+8 water 4 rain water 9 rain water 10 dredge
+12 water 9 dredge water 11 leak
+36 water 10 leak

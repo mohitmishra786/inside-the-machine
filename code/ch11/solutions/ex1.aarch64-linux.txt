@@ -1,0 +1,17 @@
+# Lab 11.1: a solution
+#
+# Go keeps the name of every function, because its stack traces need them.
+# One command prints them:
+#
+#   python3 code/ch11/gofuncs.py build/aarch64-linux/parade.stripped main. parade
+#
+# The common wrong answer has only the names that begin with "main.". The
+# program has a second package of its own. The names of the library's
+# packages are the names of directories in the source of Go, so whatever is
+# not there belongs to the program or to a module that it uses.
+0xa01d0  # main.main
+0xa0280  # main.main.func1
+0xa0150  # main.march
+0xa0070  # main.step
+0x9ffb0  # parade/band.(*Drum).Beat
+0xa0040  # parade/band.Tune

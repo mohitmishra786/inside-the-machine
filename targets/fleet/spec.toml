@@ -1,0 +1,24 @@
+# fleet, the target of lab 9.1.
+
+chapters = ["09"]
+
+[build]
+systems = ["linux"]
+sources = ["fleet.c"]
+
+[[build.variant]]
+name = ""
+
+[[build.variant]]
+name = ".make"
+flags = ["-O2", "-DMAKE"]
+run = false
+
+[[run]]
+args = []
+status = 1
+
+[[run]]
+files = { "bad.flt" = "FLT2" }
+args = ["bad.flt"]
+status = 1

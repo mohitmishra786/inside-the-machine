@@ -1,0 +1,9 @@
+CPU       Intel(R) Xeon(R) 6973P-C
+cores     4
+system    "Debian GNU/Linux 13 (trixie)", kernel 7.0.0-1020-azure
+gcc       gcc (Debian 14.2.0-19) 14.2.0
+binutils  GNU objdump (GNU Binutils for Debian) 2.44
+libc      2.41-12+deb13u6
+flags     see spec.toml of each target
+commit    14732584fc49c40452c7c17c287db8462c0eeb80
+date      2026-12-24T05:37Z

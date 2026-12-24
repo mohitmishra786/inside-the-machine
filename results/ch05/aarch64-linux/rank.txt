@@ -1,0 +1,14 @@
+address  size callers calls imports strings  first string
+ 0x1200   432       5     1       9       8  depot 1
+ 0x13b0   376       3     3       7       6  depot 1
+  0xe90   304       1     4       3       3  bad count
+ 0x1040   172       1     1       3       3  %-24s %7u
+  0xfc0   128       1     2       2       2  seal broken: file says
+ 0x10ec   212       1     4       1       2  bad count
+  0xc40   192       1     5       3       1  usage: depot list|chec
+ 0x11c4    60       4     0       2       1  depot: %s: %s
+  0xe40    80       1     2       1       1  seal replaced
+ 0x15a0   192       1     1       1       1  %s=%u;
+ 0x11c0     4       1     0       1       0
+ 0x1528   120       2     0       1       0
+ 0x1660    36       2     0       0       0

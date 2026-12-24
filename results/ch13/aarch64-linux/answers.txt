@@ -1,0 +1,2 @@
+0000000000000a8c T whisper
+0000000000000b80 T whisper_is_changed

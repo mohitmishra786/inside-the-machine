@@ -1,0 +1,10 @@
+  pushq   %rbp
+  movq    %rsp, %rbp
+  leaq    0x4a(%rip), %rdi
+  movsd   0x35(%rip), %xmm0
+  movl    $0x7, %esi
+  movb    $0x1, %al
+  callq   0x6f <_call_printf+0x1f>
+  incl    %eax
+  popq    %rbp
+  retq

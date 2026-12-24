@@ -1,0 +1,6 @@
+  4930a9:  mov    %rax,0x8(%rsp)
+  4930ae:  mov    %rbx,0x10(%rsp)
+  4930b3:  call   0x46be80
+  4930b8:  mov    0x8(%rsp),%rax
+  4930bd:  mov    0x10(%rsp),%rbx
+  4930c2:  jmp    0x493000

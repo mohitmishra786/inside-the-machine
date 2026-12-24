@@ -1,0 +1,40 @@
+0000000000000a80 t plant(int, int)
+0000000000000be0 W Pear::fruit() const
+0000000000000b60 W Tree::fruit() const
+0000000000000b80 W Apple::fruit() const
+0000000000000bc0 W Cherry::fruit() const
+000000000001fda0 V vtable for Pear
+000000000001fd28 V vtable for Tree
+000000000001fd50 V vtable for Apple
+000000000001fd78 V vtable for Cherry
+set
+offset size  access        at  instruction
+   0x0    2  write        a80  strh w1, [x0]
+   0x2    2  write        a84  strh w4, [x0, #2]
+   0x4    4  write        a88  stp s0, s1, [x0, #4]
+   0x8    4  write        a88  stp s0, s1, [x0, #4]
+  0x18    8  write        a8c  str x2, [x0, #24]
+  0x28    1  write        a90  strb w3, [x0, #40]
+settle
+offset size  access        at  instruction
+  0x10    8  read         aa4  ldr x1, [x0, #16]
+  0x10    8  write        aac  str x1, [x0, #16]
+depth
+offset size  access        at  instruction
+  0x10    8  read         ac0  ldr x1, [x0, #16]
+show
+offset size  access        at  instruction
+   0x0    2  read         af0  ldrh w20, [x0]
+   0x2    2  read         b08  ldrsh w6, [x19, #2]
+   0x4    4  read         af8  ldp s0, s1, [x19, #4]
+   0x8    4  read         af8  ldp s0, s1, [x19, #4]
+  0x18    8  read         b00  ldp x4, x7, [x19, #24]
+  0x20    8  read         b00  ldp x4, x7, [x19, #24]
+  0x28    1  read         b10  ldrb w5, [x19, #40]
+grow
+offset size  access        at  instruction
+   0x0    8  read         b68  ldr x0, [x19]
+   0x0    8  write        b74  str x0, [x19]
+   0x8    4  read         b50  ldp w1, w0, [x0, #8]
+   0xc    4  read         b50  ldp w1, w0, [x0, #8]
+   0xc    4  write        b6c  str w2, [x19, #12]

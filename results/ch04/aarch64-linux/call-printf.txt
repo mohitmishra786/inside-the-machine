@@ -1,0 +1,10 @@
+  60:  stp  x29, x30, [sp, #-16]!
+  64:  fmov  d0, #5.000000000000000000e-01
+  68:  mov  w1, #0x7
+  6c:  mov  x29, sp
+  70:  adrp  x0, 0 <call_mixed>
+  74:  add  x0, x0, #0x0
+  78:  bl  0 <printf>
+  7c:  ldp  x29, x30, [sp], #16
+  80:  add  w0, w0, #0x1
+  84:  ret

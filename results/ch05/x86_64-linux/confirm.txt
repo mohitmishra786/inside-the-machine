@@ -1,0 +1,4 @@
+argc = 3
+argv[0] = depot.stripped
+argv[1] = check
+argv[2] = stock.txt

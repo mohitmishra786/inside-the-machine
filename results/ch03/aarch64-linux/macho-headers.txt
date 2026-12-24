@@ -1,0 +1,9 @@
+$ ./headers tally.mac
+Mach-O, machine 0x1000007, entry 0x560 (in the file)
+range            file at      size     memory at        size  may
+__PAGEZERO             0         0             0 0x100000000  ---
+__TEXT                 0    0x1000   0x100000000      0x1000  r-x
+__DATA_CONST      0x1000    0x1000   0x100001000      0x1000  rw-
+__DATA            0x2000    0x1000   0x100002000     0x11000  rw-
+__LINKEDIT        0x3000     0x200   0x100013000      0x1000  r--
+needs /usr/lib/libSystem.B.dylib

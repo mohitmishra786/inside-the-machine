@@ -1,0 +1,11 @@
+# parade, the target of lab 11.1.
+
+chapters = ["11"]
+
+[build]
+systems = ["linux"]
+
+[[run]]
+args = []
+output = "left 1 .\nright 2 boom\nleft 3 .\na quiet march\n"
+status = 0

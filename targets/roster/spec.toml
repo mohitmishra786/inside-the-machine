@@ -1,0 +1,23 @@
+# roster, the program whose structs chapter 7 recovers.
+
+chapters = ["07"]
+
+[build]
+systems = ["linux"]
+sources = ["table.c", "main.c"]
+
+[facts]
+entry = { next = [0, 8], name = [8, 8], hash = [16, 4], visits = [20, 2], vip = [22, 1], scores = [24, 16], balance = [40, 8] }
+entry_size = 48
+table = { buckets = [0, 8], size = [8, 4], used = [12, 4] }
+table_size = 16
+
+[[run]]
+args = []
+input = "ada 7 60\ngrace 3 20\nada 9 50\n"
+status = 0
+
+[[run]]
+args = []
+output = "0 guests\n"
+status = 0

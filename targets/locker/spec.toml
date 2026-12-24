@@ -1,0 +1,26 @@
+# locker, the target of lab 1.1. This file holds the answer.
+
+chapters = ["01"]
+
+[build]
+systems = ["linux", "macos", "windows"]
+sources = ["../../gate/src/main.c", "check.c"]
+
+[facts]
+password = "heron.on.ice"
+
+[[run]]
+args = []
+input = "heron.on.ice\n"
+output = "password: The gate is open.\n"
+status = 0
+
+[[run]]
+args = []
+input = "rose\n"
+output = "password: Wrong password.\n"
+status = 1
+
+[[run]]
+args = []
+status = 2

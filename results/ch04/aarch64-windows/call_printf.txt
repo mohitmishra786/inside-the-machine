@@ -1,0 +1,11 @@
+  str     lr,[sp,#-0x10]!
+  adrp    x8,??_C@_06IMOLFEOG@?$CFd?5?$CFf?6@
+  add     x0,x8,??_C@_06IMOLFEOG@?$CFd?5?$CFf?6@
+  ldr     x2,$LN6
+  mov     w1,#7
+  bl      printf
+  add     w0,w0,#1
+  ldr     lr,[sp],#0x10
+  ret
+  00000000
+  3FE00000

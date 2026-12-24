@@ -1,0 +1,2 @@
+$ strings ferry | grep -o '.\{25\}cars on board.\{25\}'
+prandautoseedtlsunsafeekmcars on board3814697265625invalid base

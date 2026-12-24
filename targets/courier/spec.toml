@@ -1,0 +1,66 @@
+# courier, the lab target of chapter 5: the cheapest route on a small map.
+# This file holds the answers to the labs.
+
+chapters = ["05"]
+
+[build]
+systems = ["linux", "macos", "windows"]
+sources = ["main.c", "names.c", "heap.c", "map.c", "plan.c"]
+
+[[build.variant]]
+name = ""
+
+[[build.variant]]
+name = "-static"
+link = ["-static"]
+systems = ["linux"]
+
+[facts]
+inlined = ["usage", "station_or_fail"]
+no_unwind = []
+strings = ["unknown station", "\ncost %u\n", "%39s %39s %u"]
+constants = {}
+
+[calls]
+main = ["cmd_stations", "cmd_route"]
+cmd_stations = ["map_load", "by_name"]
+cmd_route = ["map_load", "name_find", "plan_make", "plan_print", "fail"]
+map_load = ["map_link", "fail"]
+map_link = ["name_add", "fail"]
+name_add = ["name_find", "fail"]
+name_find = []
+name_hash = []
+heap_push = []
+heap_pop = []
+plan_make = ["heap_push", "heap_pop"]
+plan_print = []
+by_name = []
+fail = []
+
+# Lab 5.2 accepts a name that contains one of these words.
+[lab.words]
+by_name = ["by_name", "cmp", "compare", "order", "sort"]
+cmd_stations = ["station", "list"]
+cmd_route = ["route", "path"]
+fail = ["fail", "die", "error", "fatal", "panic", "abort"]
+name_hash = ["hash", "djb"]
+name_find = ["find", "lookup", "search", "get"]
+name_add = ["add", "insert", "intern", "new"]
+heap_push = ["push", "enqueue", "insert", "sift_up"]
+heap_pop = ["pop", "dequeue", "extract", "remove_min", "take_min"]
+map_link = ["link", "edge", "road", "connect"]
+map_load = ["load", "read", "parse"]
+plan_make = ["plan", "dijkstra", "shortest", "cheapest", "solve", "cost"]
+plan_print = ["print", "show", "write"]
+
+[[run]]
+files = { "map.txt" = "A B 3\nB C 4\nA C 9\n" }
+args = ["route", "map.txt", "A", "C"]
+output = "A -> B -> C\ncost 7\n"
+status = 0
+
+[[run]]
+files = { "map.txt" = "A B 3\n" }
+args = ["route", "map.txt", "B", "A"]
+output = "no route\n"
+status = 1

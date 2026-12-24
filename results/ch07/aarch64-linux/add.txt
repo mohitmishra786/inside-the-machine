@@ -1,0 +1,49 @@
+ ca0:  stp  x29, x30, [sp, #-48]!
+ ca4:  mov  x29, sp
+ ca8:  stp  x19, x20, [sp, #16]
+ cac:  mov  x19, x1
+ cb0:  mov  x1, #0x30
+ cb4:  stp  x21, x22, [sp, #32]
+ cb8:  mov  x21, x0
+ cbc:  mov  x0, #0x1
+ cc0:  bl  840
+ cc4:  mov  x20, x0
+ cc8:  mov  x0, x19
+ ccc:  bl  7f0
+ cd0:  cbz  x20, d5c
+ cd4:  add  x22, x0, #0x1
+ cd8:  mov  x0, x22
+ cdc:  bl  830
+ ce0:  str  x0, [x20, #8]
+ ce4:  cbz  x0, d5c
+ ce8:  mov  x2, x22
+ cec:  mov  x1, x19
+ cf0:  bl  7e0
+ cf4:  ldrb  w3, [x19]
+ cf8:  mov  w2, #0x9dc5
+ cfc:  movk  w2, #0x811c, lsl #16
+ d00:  cbz  w3, d1c
+ d04:  mov  w1, #0x193
+ d08:  movk  w1, #0x100, lsl #16
+ d0c:  eor  w2, w3, w2
+ d10:  ldrb  w3, [x19, #1]!
+ d14:  mul  w2, w2, w1
+ d18:  cbnz  w3, d0c
+ d1c:  str  w2, [x20, #16]
+ d20:  mov  x0, x20
+ d24:  ldr  x4, [x21]
+ d28:  ldp  w5, w3, [x21, #8]
+ d2c:  add  w3, w3, #0x1
+ d30:  udiv  w1, w2, w5
+ d34:  msub  w1, w1, w5, w2
+ d38:  lsl  x1, x1, #3
+ d3c:  ldr  x2, [x4, x1]
+ d40:  str  x2, [x20]
+ d44:  str  x20, [x4, x1]
+ d48:  str  w3, [x21, #12]
+ d4c:  ldp  x19, x20, [sp, #16]
+ d50:  ldp  x21, x22, [sp, #32]
+ d54:  ldp  x29, x30, [sp], #48
+ d58:  ret
+ d5c:  mov  w0, #0x2
+ d60:  bl  800

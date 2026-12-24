@@ -1,0 +1,8 @@
+$ python3 fields.py roster 0x1530
+offset size  access        at  instruction
+  0x14    2  read        1530  movzwl 0x14(%rdi),%eax
+  0x14    2  write       154e  mov %ax,0x14(%rdi)
+  0x16    1  write       1559  movb $0x1,0x16(%rdi)
+  0x18    4  write [i]   154a  mov %esi,0x18(%rdi,%rdx,4)
+  0x28    8  read        1534  addsd 0x28(%rdi),%xmm0
+  0x28    8  write       1552  movsd %xmm0,0x28(%rdi)

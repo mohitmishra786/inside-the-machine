@@ -1,0 +1,5 @@
+# Lab 5.1: where is main?
+#
+# Work on build/<machine>/courier.stripped. Replace the address, then run
+#     make exercise CH=05 N=1
+main 0x0

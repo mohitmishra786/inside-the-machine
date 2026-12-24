@@ -1,0 +1,7 @@
+$ python3 fields.py roster 0x1400 0x1480
+offset size  access        at  instruction
+   0x0    8  read        143a  mov (%rdi),%rax
+   0x0    8  read        14fd  mov (%r12),%rax
+   0x8    4  read        1437  divl 0x8(%rdi)
+   0x8    4  read        14f8  divl 0x8(%r12)
+   0xc    4  change      1512  addl $0x1,0xc(%r12)

@@ -1,0 +1,10 @@
+ cb0:  ldr  w1, [x0, #20]
+ cb4:  cmp  w1, #0x6
+ cb8:  b.le  cd4
+ cbc:  ldr  w2, [x0, #12]
+ cc0:  cmp  w2, #0x0
+ cc4:  add  w1, w2, #0x3
+ cc8:  csel  w1, w1, w2, lt
+ ccc:  sub  w1, w2, w1, asr #2
+ cd0:  str  w1, [x0, #12]
+ cd4:  ret

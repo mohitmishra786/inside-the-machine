@@ -1,0 +1,29 @@
+$ strings gate | wc -l
+94
+$ strings gate | head -26
+C[tvD
+(/lib64/ld-linux-x86-64.so.2
+mgUa
+fgets
+stdin
+puts
+fflush
+stdout
+strcspn
+__libc_start_main
+__cxa_finalize
+fwrite
+strcmp
+libc.so.6
+GLIBC_2.2.5
+GLIBC_2.34
+_ITM_deregisterTMCloneTable
+__gmon_start__
+_ITM_registerTMCloneTable
+PTE1
+u+UH
+password: 
+Wrong password.
+The gate is open.
+tulip-4471
+;*3$"

@@ -1,0 +1,4 @@
+segment       section   address       type    target
+__DATA_CONST  __got     0x100001000   bind    libSystem/___stdinp
+__DATA_CONST  __got     0x100001008   bind    libSystem/_fread
+__DATA_CONST  __got     0x100001010   bind    libSystem/_printf

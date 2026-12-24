@@ -1,0 +1,10 @@
+    1410:  cmpl   $0x6,0x14(%rdi)
+    1414:  jle    1429
+    1416:  mov    0xc(%rdi),%eax
+    1419:  test   %eax,%eax
+    141b:  lea    0x3(%rax),%edx
+    141e:  cmovns %eax,%edx
+    1421:  sar    $0x2,%edx
+    1424:  sub    %edx,%eax
+    1426:  mov    %eax,0xc(%rdi)
+    1429:  ret

@@ -1,0 +1,13 @@
+$ nm parade | grep -E ' [Tt] (main|parade/band)[.]'
+0000000000491f80 T main.main
+0000000000492040 T main.main.func1
+0000000000491f00 T main.march
+0000000000491e00 T main.step
+0000000000491d60 T parade/band.(*Drum).Beat
+0000000000491dc0 T parade/band.Tune
+$ nm granary | grep 7granary
+0000000000008ec0 t _ZN7granary4main17h231c681737d23353E
+0000000000008d60 t _ZN7granary6number17hfa137c9135bbc436E
+0000000000008cb0 t _ZN7granary6weight17hbbe6bc54a6811f2bE
+0000000000008c20 t _ZN7granary7Granary4fill17h93b284b83d830943E
+0000000000008c80 t _ZN7granary7Granary4take17hb9496e0b64a42db1E

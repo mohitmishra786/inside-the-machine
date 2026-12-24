@@ -1,0 +1,19 @@
+0000000000000880 <accepts>:
+ 880:  stp  x29, x30, [sp, #-32]!
+ 884:  adrp  x3, 0 <_init-0x608>
+ 888:  add  x3, x3, #0x8e8
+ 88c:  mov  x29, sp
+ 890:  ldrb  w2, [x0]
+ 894:  add  x1, sp, #0x10
+ 898:  ldr  x4, [x3]
+ 89c:  and  w2, w2, #0x20
+ 8a0:  ldur  x3, [x3, #6]
+ 8a4:  eor  w2, w2, #0x78
+ 8a8:  str  x4, [sp, #16]
+ 8ac:  stur  x3, [x1, #6]
+ 8b0:  strb  w2, [sp, #27]
+ 8b4:  bl  6a0 <strcmp@plt>
+ 8b8:  cmp  w0, #0x0
+ 8bc:  cset  w0, eq  // eq = none
+ 8c0:  ldp  x29, x30, [sp], #32
+ 8c4:  ret

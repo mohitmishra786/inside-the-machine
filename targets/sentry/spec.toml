@@ -1,0 +1,22 @@
+# sentry, the program of chapter 13 with four checks.
+
+chapters = ["13"]
+
+[build]
+systems = ["linux"]
+
+[[build.variant]]
+name = ""
+
+[[build.variant]]
+name = ".stripped"
+
+[[run]]
+args = []
+output = "status all quiet\ntime   all quiet\nsum    all quiet\ntrace  all quiet\ntoll   150\n"
+status = 0
+
+[[run]]
+args = ["sum"]
+output = "sum    all quiet\ntoll   190\n"
+status = 0

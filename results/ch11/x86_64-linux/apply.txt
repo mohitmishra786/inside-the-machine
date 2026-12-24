@@ -1,0 +1,24 @@
+    8b50:  mov    %rdi,%rax
+    8b53:  movabs $0x8000000000000000,%rdx
+    8b5d:  xor    (%rsi),%rdx
+    8b60:  cmp    $0x2,%rdx
+    8b64:  mov    $0x2,%ecx
+    8b69:  cmovb  %rdx,%rcx
+    8b6d:  test   %rcx,%rcx
+    8b70:  je     8b7f
+    8b72:  cmp    $0x1,%rcx
+    8b76:  jne    8b86
+    8b78:  mov    0x8(%rsi),%ecx
+    8b7b:  sub    %rcx,%rax
+    8b7e:  ret
+    8b7f:  mov    0x8(%rsi),%ecx
+    8b82:  add    %rcx,%rax
+    8b85:  ret
+    8b86:  push   %rbx
+    8b87:  mov    0x8(%rsi),%rdi
+    8b8b:  mov    0x10(%rsi),%rsi
+    8b8f:  mov    %rax,%rbx
+    8b92:  call   8ba0
+    8b97:  mov    %rbx,%rax
+    8b9a:  pop    %rbx
+    8b9b:  ret

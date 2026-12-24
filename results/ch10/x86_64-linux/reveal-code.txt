@@ -1,0 +1,17 @@
+    11e0:  movzbl (%rsi),%ecx
+    11e3:  mov    %ecx,%eax
+    11e5:  xor    $0x5a,%eax
+    11e8:  mov    %al,(%rdi)
+    11ea:  mov    $0x77,%edx
+    11ef:  mov    $0x0,%eax
+    11f4:  cmp    $0x5a,%cl
+    11f7:  je     1217
+    1200:  add    $0x1,%eax
+    1203:  mov    %eax,%r8d
+    1206:  mov    %edx,%ecx
+    1208:  xor    (%rsi,%r8,1),%cl
+    120c:  mov    %cl,(%rdi,%r8,1)
+    1210:  add    $0x1d,%edx
+    1213:  test   %cl,%cl
+    1215:  jne    1200
+    1217:  ret

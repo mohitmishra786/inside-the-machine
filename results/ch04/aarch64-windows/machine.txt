@@ -1,0 +1,6 @@
+CPU       Cobalt 100
+system    Windows 10.0.26200
+compiler  C/C++ Optimizing Compiler Version 19.52.37032 for ARM64
+flags     see spec.toml of each target
+commit    1208e163a75923a910ade59120500776f2050a66
+date      2026-12-23T23:45Z

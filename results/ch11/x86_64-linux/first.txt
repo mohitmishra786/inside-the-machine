@@ -1,0 +1,4 @@
+$ ./ehlist ferry
+ehlist: no unwind table
+$ go version ferry
+ferry: go1.24.4

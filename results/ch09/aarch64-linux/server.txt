@@ -1,0 +1,3 @@
+wind -4.00
+silence -7.00
+salt -4.00

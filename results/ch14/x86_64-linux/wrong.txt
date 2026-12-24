@@ -1,0 +1,2 @@
+$ python3 base.py lamp.bin 0x8008200
+0x080083b1 '...'

@@ -1,0 +1,12 @@
+$ objdump -p tally.exe | grep -E 'DLL Name|fread|vfpr|memcpy|GetMod'
+	DLL Name: KERNEL32.dll
+	00002030  <none>  02aa  GetModuleHandleW
+	DLL Name: VCRUNTIME140.dll
+	00002060  <none>  003c  memcpy
+	DLL Name: api-ms-win-crt-stdio-l1-1-0.dll
+	00002148  <none>  0003  __stdio_common_vfprintf
+	00002150  <none>  0083  fread
+	DLL Name: api-ms-win-crt-runtime-l1-1-0.dll
+	DLL Name: api-ms-win-crt-math-l1-1-0.dll
+	DLL Name: api-ms-win-crt-locale-l1-1-0.dll
+	DLL Name: api-ms-win-crt-heap-l1-1-0.dll

@@ -1,0 +1,12 @@
+    1310:  sub    $0x8,%rsp
+    1314:  xor    %ecx,%ecx
+    1316:  xor    %edx,%edx
+    1318:  xor    %esi,%esi
+    131a:  xor    %edi,%edi
+    131c:  xor    %eax,%eax
+    131e:  call   1090
+    1323:  cmp    $0xffffffffffffffff,%rax
+    1327:  sete   %al
+    132a:  add    $0x8,%rsp
+    132e:  movzbl %al,%eax
+    1331:  ret

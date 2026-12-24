@@ -1,0 +1,10 @@
+ a58:  ldrh  w1, [x20]
+ a5c:  add  x26, sp, #0x78
+ a60:  add  x0, sp, #0x70
+ a64:  add  x20, x20, #0x8
+ a68:  add  x28, x28, x1
+ a6c:  lsl  x1, x28, #4
+ a70:  sub  x1, x1, x28
+ a74:  add  x1, x24, x1, lsl #2
+ a78:  str  x1, [sp, #112]
+ a7c:  bl  830

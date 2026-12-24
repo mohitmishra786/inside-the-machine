@@ -1,0 +1,9 @@
+$ ltrace -e snprintf+fopen+strcmp ./kiosk < orders.txt | head -8
+kiosk->snprintf("kiosk.cfg", 64, "%s.cfg", "kiosk") = 9
+kiosk->fopen("kiosk.cfg", "r")                   = nil
+kiosk->strcmp("opera", "opera")                  = 0
+kiosk->strcmp("opera", "circus")                 = 12
+kiosk->strcmp("circus", "circus")                = 0
+kiosk->strcmp("opera", "opera")                  = 0
+kiosk->strcmp("opera", "opera")                  = 0
+kiosk->strcmp("opera", "jazz")                   = 5

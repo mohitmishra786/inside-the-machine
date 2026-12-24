@@ -1,0 +1,9 @@
+$ CHARGE=0x13b0 gdb -q -batch -x started.py -x calls.py kiosk
+charge(opera, 2, 0) = 9000
+charge(circus, 3, 1) = 3420
+charge(opera, 1, 0) = 4500
+charge(opera, 2, 1) = 8550
+charge(jazz, 5, 0) = 10000
+charge(opera, 1, 0) = 4950
+charge(jazz, 2, 0) = 4000
+charge(jazz, 1, 0) = 1500

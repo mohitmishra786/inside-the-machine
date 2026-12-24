@@ -1,0 +1,5 @@
+$ python3 patch.py cloak 0x89c always copy
+before: 17 instructions can run
+after: 12 instructions can run
+$ ./copy 777
+wrong ticket

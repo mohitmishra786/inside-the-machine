@@ -1,0 +1,23 @@
+  4b0170:  adr  x3, 0x4b0268
+  4b0174:  adr  x1, 0x4b0290
+  4b0178:  ldp  x0, x5, [x3]
+  4b017c:  add  x5, x0, x5
+  4b0180:  cmp  x5, x0
+  4b0184:  b.hi  0x4b01cc  // b.pmore
+  4b0188:  ldp  x6, x5, [x3, #16]
+  4b018c:  mov  x2, #0x5
+  4b0190:  mov  x8, #0xe2
+  4b0194:  mov  x4, #0x0
+  4b0198:  mov  x0, x6
+  4b019c:  mov  x1, x5
+  4b01a0:  cmp  x5, x4
+  4b01a4:  b.hi  0x4b0244  // b.pmore
+  4b01a8:  dsb  ish
+  4b01ac:  mov  x4, #0x0
+  4b01b0:  cmp  x5, x4
+  4b01b4:  b.hi  0x4b0254  // b.pmore
+  4b01b8:  dsb  ish
+  4b01bc:  isb
+  4b01c0:  svc  #0x0
+  4b01c4:  ldr  x0, [x3, #32]
+  4b01c8:  ret

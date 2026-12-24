@@ -1,0 +1,17 @@
+ 898:  madd  w1, w0, w0, w0
+ 89c:  tbnz  w1, #0, 8b8
+ 8a0:  mov  w2, #0x61
+ 8a4:  udiv  w1, w0, w2
+ 8a8:  msub  w0, w1, w2, w0
+ 8ac:  cmp  w0, #0x2a
+ 8b0:  cset  w0, eq
+ 8b4:  ret
+ 8b8:  mov  w1, #0x2e1
+ 8bc:  movk  w1, #0xb817, lsl #16
+ 8c0:  umull  x1, w0, w1
+ 8c4:  lsr  x1, x1, #38
+ 8c8:  mov  w2, #0x59
+ 8cc:  msub  w0, w1, w2, w0
+ 8d0:  cmp  w0, #0x11
+ 8d4:  cset  w0, eq
+ 8d8:  b  8b4

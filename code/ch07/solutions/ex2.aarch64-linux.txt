@@ -1,0 +1,14 @@
+# Lab 7.2, solution for Arm64.
+#
+# Why it works: plant writes the address of a table into the first field of
+# each new object, so the four addresses that it computes are the tables. The
+# entries are zero in the code we read and filled in by relocations, as in
+# chapter 3. readelf -r lists the slot and the address of the function.
+#
+# The common wrong answer is 16 too low. The table begins with two other
+# fields, the distance to the whole object and the pointer to the type, and
+# the pointer in the object goes behind them.
+0x1fd38 0xb60
+0x1fd60 0xb80
+0x1fd88 0xbc0
+0x1fdb0 0xbe0

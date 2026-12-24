@@ -1,0 +1,16 @@
+   a1270:  ldr  x16, [x28, #16]
+   a1274:  cmp  sp, x16
+   a1278:  b.ls  0xa1338  // b.plast
+   a127c:  str  x30, [sp, #-96]!
+   a1280:  stur  x29, [sp, #-8]
+   a1284:  sub  x29, sp, #0x8
+   a1288:  ldr  x5, [x0]
+   a128c:  cmp  x1, x5
+   a1290:  b.gt  0xa1328
+   a1294:  sub  x5, x5, x1
+   a1298:  str  x5, [x0]
+   a129c:  ldr  x2, [x0, #24]
+   a12a0:  ldr  x5, [x0, #16]
+   a12a4:  add  x5, x5, #0x1
+   a12a8:  ldr  x6, [x0, #8]
+   a12ac:  cmp  x2, x5

@@ -1,0 +1,17 @@
+    1124:  cmpl   $0x31594b53,0x2f52(%rip)        # 4080
+    112e:  jne    1315
+    1134:  movzwl 0x2f4b(%rip),%eax        # 4086
+    113b:  movzwl 0x2f42(%rip),%edx        # 4084
+    1142:  mov    %ax,0xc(%rsp)
+    1147:  mov    0x2f3b(%rip),%eax        # 4088
+    114d:  lea    0x14(,%rdx,8),%edx
+    1154:  cmp    %edx,%eax
+    1156:  jne    1309
+    115c:  cmp    %rax,%r13
+    115f:  jb     1309
+    1165:  mov    0x2f20(%rip),%r8d        # 408c
+    116c:  add    %rbp,%r13
+    116f:  mov    $0xffffffff,%edx
+    1174:  lea    0x2f15(%rip),%rdi        # 4090
+    1180:  movzbl (%rdi),%ecx
+    1183:  add    $0x1,%rdi

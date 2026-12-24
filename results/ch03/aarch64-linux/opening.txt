@@ -1,0 +1,12 @@
+$ file tally tally.exe tally.mac | cut -d, -f1
+tally:     ELF 64-bit LSB pie executable
+tally.exe: PE32+ executable for MS Windows 6.00 (console)
+tally.mac: Mach-O 64-bit x86_64 executable
+$ echo one two | ./tally
+lines   1
+words   2
+bytes   8
+$ ./tally.mac
+bash: line 1: ./tally.mac: cannot execute binary file: Exec format error
+$ ./tally.exe
+bash: line 1: ./tally.exe: cannot execute binary file: Exec format error

@@ -1,0 +1,4 @@
+    1331:  rex.RXB add $0x3b,%al
+    1334:  or     %r15b,-0x3d(%r8,%r9,1)
+    1339:  nopl   0x0(%rax)
+    1340:  mov    (%rdi),%esi

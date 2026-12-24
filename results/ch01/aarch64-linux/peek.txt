@@ -1,0 +1,5 @@
+$ gdb -q -batch -x peek.gdb gate
+Breakpoint 1 at 0x7f0
+password: 
+strcmp: rose and tulip-4471
+Wrong password.

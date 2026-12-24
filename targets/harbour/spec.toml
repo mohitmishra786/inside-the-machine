@@ -1,0 +1,19 @@
+# harbour, the target of the labs of chapter 8.
+
+chapters = ["08"]
+
+[build]
+systems = ["linux"]
+sources = ["harbour.c"]
+
+[[build.variant]]
+name = ""
+
+[[build.variant]]
+name = ".log"
+flags = ["-O2", "-DLOG"]
+run = false
+
+[[run]]
+args = []
+status = 2

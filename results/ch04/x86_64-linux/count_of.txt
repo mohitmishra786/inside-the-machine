@@ -1,0 +1,4 @@
+    14a0:  movslq %esi,%rsi
+    14a3:  lea    (%rsi,%rsi,2),%rax
+    14a7:  mov    0x4(%rdi,%rax,8),%eax
+    14ab:  ret

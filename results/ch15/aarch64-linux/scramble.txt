@@ -1,0 +1,6 @@
+  400880:  eor  w0, w0, w0, lsr #7
+  400884:  mov  w1, #0x79b1
+  400888:  movk  w1, #0x9e37, lsl #16
+  40088c:  mul  w0, w0, w1
+  400890:  eor  w0, w0, w0, lsr #11
+  400894:  ret

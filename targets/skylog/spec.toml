@@ -1,0 +1,28 @@
+# skylog, the program of chapter 9 that reads files nobody has described.
+
+chapters = ["09"]
+
+[build]
+systems = ["linux"]
+sources = ["skylog.c"]
+
+[[build.variant]]
+name = ""
+
+[[build.variant]]
+name = ".make"
+flags = ["-O2", "-DMAKE"]
+run = false
+
+[facts]
+header = { magic = [0, 4], count = [4, 2], stations = [6, 2], names = [8, 4], checksum = [12, 4], start = [16, 4] }
+record = { minutes = [0, 2], station = [2, 2], tenths = [4, 2], wind = [6, 1], cloud = [7, 1] }
+
+[[run]]
+args = []
+status = 1
+
+[[run]]
+files = { "bad.sky" = "SKY2" }
+args = ["bad.sky"]
+status = 1

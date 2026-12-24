@@ -1,0 +1,16 @@
+   0:  sub    $0x8,%rsp
+   4:  mov    $0x5,%r9d
+   a:  mov    $0x4,%r8d
+  10:  movsd  0x0(%rip),%xmm0        # 18 <call_mixed+0x18>
+  18:  push   $0x9
+  1a:  mov    $0x3,%ecx
+  1f:  mov    $0x2,%edx
+  24:  lea    0x0(%rip),%rsi        # 2b <call_mixed+0x2b>
+  2b:  push   $0x8
+  2d:  mov    $0x1,%edi
+  32:  push   $0x7
+  34:  push   $0x6
+  36:  call   3b <call_mixed+0x3b>
+  3b:  add    $0x28,%rsp
+  3f:  add    $0x1,%eax
+  42:  ret

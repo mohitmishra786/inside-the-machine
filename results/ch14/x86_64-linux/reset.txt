@@ -1,0 +1,15 @@
+ 80083c0:  ldr  r2, [pc, #80]  @ (0x8008414)
+ 80083c2:  ldr  r1, [pc, #84]  @ (0x8008418)
+ 80083c4:  cmp  r2, r1
+ 80083c6:  push  {r3, lr}
+ 80083c8:  bcs.n  0x80083e4
+ 80083ca:  subs  r1, #1
+ 80083cc:  subs  r1, r1, r2
+ 80083ce:  ldr  r3, [pc, #76]  @ (0x800841c)
+ 80083d0:  bic.w  r1, r1, #3
+ 80083d4:  adds  r1, #4
+ 80083d6:  add  r1, r3
+ 80083d8:  ldr.w  r0, [r3], #4
+ 80083dc:  str.w  r0, [r2], #4
+ 80083e0:  cmp  r3, r1
+ 80083e2:  bne.n  0x80083d8

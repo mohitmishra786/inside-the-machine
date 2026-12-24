@@ -1,0 +1,16 @@
+# postcard, the target of chapter 2: a greeting with two extras.
+
+chapters = ["02"]
+
+[build]
+systems = ["linux"]
+sources = ["postcard.c"]
+
+[facts]
+file = "/tmp/postcard/visit.log"
+port = 4711
+
+[[run]]
+args = []
+output = "Greetings from the machine room.\n"
+status = 0

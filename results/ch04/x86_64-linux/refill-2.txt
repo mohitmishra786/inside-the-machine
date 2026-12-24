@@ -1,0 +1,7 @@
+    1330:  mov    0x4(%rdi),%eax
+    1333:  cmp    0x8(%rdi),%eax
+    1336:  jl     1340 <refill+0x10>
+    1338:  ret
+    1340:  mov    (%rdi),%esi
+    1342:  sub    %eax,%esi
+    1344:  jmp    14e0 <order>

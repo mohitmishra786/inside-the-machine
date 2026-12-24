@@ -1,0 +1,6 @@
+$ python3 listen.py 7117 &
+$ ./keeper
+in  4b 01 00 0a 6e 6f 72 74 68 20 70 69 65 72 fc K...north pier.
+keeper: a harmless program from the book Inside the Machine
+keeper: writes only to /tmp/keeper-??????/readings.log
+keeper: the server makes no sense

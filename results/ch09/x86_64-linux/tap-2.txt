@@ -1,0 +1,5 @@
+server 00 0b 01 00 77 ff fe 62 75 6f 79 20 37 6a
+client 00 09 02 00 77 ff ff 77 61 76 65 79
+server 00 09 03 00 77 ff ff 00 00 00 87 fa
+client 00 0a 02 00 78 00 00 64 72 69 66 74 1d
+server 00 09 03 00 78 00 00 ff ff ff d3 5e

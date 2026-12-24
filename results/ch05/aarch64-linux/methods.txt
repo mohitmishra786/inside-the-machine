@@ -1,0 +1,27 @@
+19 functions in .text
+
+method      found  right  missed  wrong
+prologues       7      5      14      2
+calls           8      8      11      0
+unwind         17     17       2      0
+pointers        9      9      10      0
+combined       19     19       0      0
+
+missed by prologues:
+  _start call_weak_fn deregister_tm_clones register_tm_clones
+  __do_global_dtors_aux frame_dummy cmd_reseal cmd_add cmd_check
+  cmd_list cmd_take by_name fail seal_mix
+
+missed by calls:
+  main _start register_tm_clones __do_global_dtors_aux frame_dummy
+  cmd_reseal cmd_add cmd_check cmd_list cmd_take by_name
+
+missed by unwind:
+  call_weak_fn seal_mix
+
+missed by pointers:
+  _start call_weak_fn deregister_tm_clones register_tm_clones fail
+  store_load store_save store_find store_seal seal_mix
+
+missed by combined:
+  nothing

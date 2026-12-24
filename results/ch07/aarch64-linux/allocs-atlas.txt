@@ -1,0 +1,2 @@
+$ LD_PRELOAD=./allocs.so ./atlas 2>&1 | grep '\*'
+realloc   1 * 384    from 0xb74

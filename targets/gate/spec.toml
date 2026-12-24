@@ -1,0 +1,26 @@
+# gate, the first program of the book: a password stored as it is.
+
+chapters = ["01"]
+
+[build]
+systems = ["linux", "macos", "windows"]
+sources = ["main.c", "check.c"]
+
+[facts]
+password = "tulip-4471"
+
+[[run]]
+args = []
+input = "tulip-4471\n"
+output = "password: The gate is open.\n"
+status = 0
+
+[[run]]
+args = []
+input = "rose\n"
+output = "password: Wrong password.\n"
+status = 1
+
+[[run]]
+args = []
+status = 2

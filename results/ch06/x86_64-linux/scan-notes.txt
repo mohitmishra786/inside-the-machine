@@ -1,0 +1,10 @@
+  while( true ) {
+    prVar6 = calloc(1,0x28);
+    if (prVar6 == (reading *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      give_up("out of memory");
+    }
+    iVar3 = __isoc99_fscanf(pFVar5,"%11s %hu %hu %u %u",prVar6,
+                            &prVar6->kind,&prVar6->day,&prVar6->start,
+                            &prVar6->end);
+    if (iVar3 == -1) {

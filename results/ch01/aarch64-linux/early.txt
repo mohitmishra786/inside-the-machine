@@ -1,0 +1,6 @@
+$ gdb -q -batch -ex 'break *0x1240' -ex run latch
+Breakpoint 1 at 0x1240
+Warning:
+Cannot insert breakpoint 1.
+Cannot access memory at address 0x1240
+

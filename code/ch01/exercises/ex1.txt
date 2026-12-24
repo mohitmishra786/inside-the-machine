@@ -1,0 +1,7 @@
+# Lab 1.1: locker. Replace both question marks and run:
+#   make exercise CH=01 N=1
+#
+# password: what locker accepts
+# stored:   the address of the encoded bytes, as objdump prints it
+password ?
+stored 0

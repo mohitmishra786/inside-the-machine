@@ -1,0 +1,17 @@
+0000000000001190 <accepts>:
+    1190:  movabs $0x34342d70696c7574,%rax
+    119a:  sub    $0x18,%rsp
+    119e:  mov    %rax,0x2(%rsp)
+    11a3:  lea    0x2(%rsp),%rsi
+    11a8:  movabs $0x6b782d31373434,%rax
+    11b2:  mov    %rax,0x8(%rsp)
+    11b7:  movzbl (%rdi),%eax
+    11ba:  and    $0x20,%eax
+    11bd:  xor    $0x78,%eax
+    11c0:  mov    %al,0xd(%rsp)
+    11c4:  call   1040 <strcmp@plt>
+    11c9:  test   %eax,%eax
+    11cb:  sete   %al
+    11ce:  add    $0x18,%rsp
+    11d2:  movzbl %al,%eax
+    11d5:  ret

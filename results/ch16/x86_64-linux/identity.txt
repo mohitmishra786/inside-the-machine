@@ -1,0 +1,5 @@
+$ sha256sum keeper keeper.cfg | fold -w 64
+cbf930c32bc0c800b5854de77e41e934349fc4903ad2a43c09a35d9474a6b432
+  keeper
+e4cee474d7b2d94e62c4dcd095fc4394805bd5f88fac268d9205899895399f48
+  keeper.cfg

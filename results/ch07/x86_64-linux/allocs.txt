@@ -1,0 +1,6 @@
+$ LD_PRELOAD=./allocs.so ./roster < guests.txt 2>&1 | grep '\*'
+calloc    8 * 8      from 0x1106
+calloc    1 * 48     from 0x149f
+malloc    1 * 4      from 0x14bb
+calloc    1 * 48     from 0x149f
+malloc    1 * 6      from 0x14bb

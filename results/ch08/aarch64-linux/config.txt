@@ -1,0 +1,7 @@
+$ strings kiosk | grep -E 'cfg|card'
+%s.cfg
+card %d
+$ echo 'card 50' > kiosk.cfg
+$ ./kiosk < orders.txt | head -2
+ 1  opera   2 at 45.00   90.00
+ 2  circus  3 at 12.00   18.00

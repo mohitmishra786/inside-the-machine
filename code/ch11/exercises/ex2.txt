@@ -1,0 +1,6 @@
+# Lab 11.2: the program's own functions in granary.stripped
+#
+# Write the address where each of them starts, one in each line, such as
+# 0x7b20. There are five. The code that Rust adds before main is not one.
+#
+# Check it with: make exercise CH=11 N=2

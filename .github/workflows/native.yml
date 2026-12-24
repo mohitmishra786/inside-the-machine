@@ -1,0 +1,56 @@
+# Some chapters also have targets for macOS and Windows. This builds them on
+# their own systems and checks the facts that the text states about them.
+name: native
+
+on:
+  push:
+    branches: [main]
+    paths: [code/ch*/native.py, code/common/native.py, targets/*/src/**, targets/build.py, targets/verify.py, .github/workflows/native.yml]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: native-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  native:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, macos-15-intel, windows-2025, windows-11-arm]
+    name: native (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ilammy/msvc-dev-cmd@0b201ec74fa43914dc39ae48a89fd1d8cb592756 # v1.13.0
+        if: runner.os == 'Windows'
+        with:
+          arch: ${{ matrix.os == 'windows-11-arm' && 'arm64' || 'x64' }}
+      - name: Build, run, and check the facts that the chapters state
+        env:
+          PYTHONUTF8: 1
+          COMMIT: ${{ github.sha }}
+        run: |
+          py=$(command -v python3 || command -v python)
+          failed=0
+          for script in code/ch*/native.py; do
+            ch=$(basename "$(dirname "$script")")
+            echo "== $ch"
+            "$py" targets/build.py --chapter "${ch#ch}" &&
+              "$py" targets/verify.py --chapter "${ch#ch}" &&
+              "$py" "$script" "out/$ch" || failed=1
+          done
+          exit $failed
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: native-${{ matrix.os }}
+          path: out

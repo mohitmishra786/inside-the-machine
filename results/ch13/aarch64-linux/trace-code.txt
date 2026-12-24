@@ -1,0 +1,11 @@
+ c10:  stp  x29, x30, [sp, #-16]!
+ c14:  mov  x3, #0x0
+ c18:  mov  x2, #0x0
+ c1c:  mov  x29, sp
+ c20:  mov  w1, #0x0
+ c24:  mov  w0, #0x0
+ c28:  bl  8e0
+ c2c:  cmn  x0, #0x1
+ c30:  cset  w0, eq
+ c34:  ldp  x29, x30, [sp], #16
+ c38:  ret

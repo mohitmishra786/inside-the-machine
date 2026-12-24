@@ -1,0 +1,2 @@
+$ python3 base.py lamp.bin
+0x08008000  23 words point to a text

@@ -1,0 +1,4 @@
+$ ./bakery 2 1
+36 pieces
+84 minutes on foot
+1555 cents

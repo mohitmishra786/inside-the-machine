@@ -1,0 +1,9 @@
+$ ./kiosk < orders.txt
+ 1  opera   2 at 45.00   90.00
+ 2  circus  3 at 12.00   34.20
+ 3  opera   1 at 45.00   45.00
+ 4  opera   2 at 45.00   85.50
+ 5  jazz    5 at 20.00  100.00
+ 6  opera   1 at 49.50   49.50
+ 7  jazz    2 at 20.00   40.00
+ 8  jazz    1 at 15.00   15.00

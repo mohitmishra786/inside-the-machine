@@ -1,0 +1,4 @@
+$ python3 reveal.py cloak
+0xa60  ticket is valid
+0xa70  wrong ticket
+0xa80  usage: cloak TICKET

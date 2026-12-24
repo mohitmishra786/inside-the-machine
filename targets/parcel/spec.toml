@@ -1,0 +1,16 @@
+# parcel, the target of lab 2.1. This file holds the answer.
+
+chapters = ["02"]
+
+[build]
+systems = ["linux"]
+sources = ["parcel.c"]
+
+[facts]
+file = "/tmp/parcel/label.txt"
+port = 28960
+
+[[run]]
+args = []
+output = "Your parcel is on its way.\n"
+status = 0

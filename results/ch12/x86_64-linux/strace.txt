@@ -1,0 +1,2 @@
+$ strace -a 1 -e mprotect ./crate 3 2>&1 | head -1
+mprotect(0x401000, 479173, PROT_READ|PROT_EXEC) = 0

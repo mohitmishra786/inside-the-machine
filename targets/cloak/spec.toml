@@ -1,0 +1,31 @@
+# cloak, the disguised program of chapter 10.
+
+chapters = ["10"]
+
+[build]
+systems = ["linux"]
+sources = ["main.c", "cloak.c"]
+
+[[build.variant]]
+name = ""
+flags = ["-O1"]
+
+[facts]
+# grade without its disguise: each state and what can follow it
+start = "0x3a1c"
+graph = { 0x3a1c = ["0x91e7"], 0x91e7 = ["0x1f38", "0x5d03"], 0x5d03 = ["0x27b5", "0xc46a"], 0x27b5 = ["0x7e91"], 0xc46a = ["0x7e91"], 0x7e91 = ["0x91e7"], 0x1f38 = ["0x6840", "0xe2d6"], 0xe2d6 = ["return"], 0x6840 = ["return"] }
+
+[[run]]
+args = ["777"]
+output = "ticket is valid\n"
+status = 0
+
+[[run]]
+args = ["7-07"]
+output = "wrong ticket\n"
+status = 1
+
+[[run]]
+args = []
+output = "usage: cloak TICKET\n"
+status = 2

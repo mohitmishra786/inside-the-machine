@@ -1,0 +1,7 @@
+# Lab 1.2: turnstile. Replace both question marks and run:
+#   make exercise CH=01 N=2
+#
+# password: what turnstile accepts
+# stored:   the address of the encoded bytes, as objdump prints it
+password ?
+stored 0

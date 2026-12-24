@@ -1,0 +1,2 @@
+$ echo rose | ./gate
+password: Wrong password.

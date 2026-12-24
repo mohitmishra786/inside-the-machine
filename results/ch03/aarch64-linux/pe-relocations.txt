@@ -1,0 +1,3 @@
+$ objdump -p tally.exe | grep -E '^Virtual Address: 0|\[2218\]'
+Virtual Address: 00002000 Chunk size 52 (0x34) Number of fixups 22
+	reloc    9 offset  218 [2218] DIR64

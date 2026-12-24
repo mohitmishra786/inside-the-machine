@@ -1,0 +1,5 @@
+$ python3 talk.py lamp.bin 0x8008000 SOS HELLO '!'
+lamp 2.1 ready
+SOS: ... --- ...
+HELLO: .... . .-.. .-.. ---
+lamp stops

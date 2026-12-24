@@ -1,0 +1,2 @@
+gate.exe: 1 strings contain tulip-4471
+latch.exe: 0 strings contain marigold-72

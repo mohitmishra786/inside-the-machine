@@ -1,0 +1,2 @@
+$ python3 emulate.py vault.stripped 0x400880 24 0x3b
+scramble(0x3b) = 0x76c7d2ea

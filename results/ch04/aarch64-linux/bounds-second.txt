@@ -1,0 +1,9 @@
+ 8a4:  cmp  w0, #0xf
+ 8a8:  b.hi  8c0 <second+0x1c>
+ 8ac:  adrp  x1, 0 <_init-0x610>
+ 8b0:  add  x1, x1, #0x910
+ 8b4:  add  x0, x1, w0, uxtw
+ 8b8:  ldrb  w0, [x0, #4]
+ 8bc:  ret
+ 8c0:  mov  w0, #0x0
+ 8c4:  ret

@@ -1,0 +1,8 @@
+opera 2 0
+circus 3 1
+opera 1 0
+opera 2 1
+jazz 5 0
+opera 1 0
+jazz 2 0
+jazz 1 0

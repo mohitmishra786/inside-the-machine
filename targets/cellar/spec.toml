@@ -1,0 +1,20 @@
+# cellar, the target of lab 15.1. The reader opens it with a short script.
+
+chapters = ["15"]
+
+[build]
+systems = ["linux"]
+
+[[run]]
+args = ["copper"]
+output = "the cellar opens\n"
+status = 0
+
+[[run]]
+args = ["brass"]
+output = "the cellar stays locked\n"
+status = 1
+
+[[run]]
+args = []
+status = 2

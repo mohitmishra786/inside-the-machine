@@ -1,0 +1,6 @@
+runner    windows-11-arm
+CPU       Cobalt 100
+compiler  Microsoft (R) C/C++ Optimizing Compiler Version 19.52.37032 for ARM64
+flags     /std:c17 /O2
+commit    be14b94d3fe70b3b8c8d57c14552ac1acd1d12e1
+date      2026-12-23T20:47Z

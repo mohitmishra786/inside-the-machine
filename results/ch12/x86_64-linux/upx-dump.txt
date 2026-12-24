@@ -1,0 +1,7 @@
+$ gdb -q -batch -x dump.py --args crate.upx 3
+original entry point 0x475fc5
+saved 697032 bytes from 0x400000, 516350 are not zero
+$ python3 rebuild.py memory unpacked
+wrote 670400 bytes
+$ ./unpacked 3
+crate 3 holds tin

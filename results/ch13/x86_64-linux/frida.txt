@@ -1,0 +1,5 @@
+$ python3 hook.py 0x1280 sentry sum
+sum    somebody is watching
+toll   190
+toll now begins with e9
+toll(5, ...) = 190

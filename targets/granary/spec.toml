@@ -1,0 +1,16 @@
+# granary, the target of lab 11.2.
+
+chapters = ["11"]
+
+[build]
+systems = ["linux"]
+
+[[run]]
+args = []
+output = "3 sacks, one had 50, seal 130\n"
+status = 0
+
+[[run]]
+args = ["0"]
+output = ""
+status = 101

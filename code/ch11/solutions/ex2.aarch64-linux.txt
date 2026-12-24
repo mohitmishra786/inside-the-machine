@@ -1,0 +1,14 @@
+# Lab 11.2: a solution
+#
+# panics.py names two functions, number and take, because only these can
+# panic at a place in the program's own source. The C main loads the address
+# of the Rust main, and the Rust main calls the other four.
+#
+# The common wrong answer has more than five lines. main also calls the
+# library, but through a table of addresses (call *0x...) or with an address
+# in a part of the program where the functions of the library are.
+0x7140  # main
+0x6fe0  # number
+0x6f40  # weight
+0x6e98  # Granary::fill
+0x6f0c  # Granary::take

@@ -1,0 +1,2 @@
+x / 7: 0 of 4294967296 values differ
+day % 7 == 0: 0 of 65536 values differ

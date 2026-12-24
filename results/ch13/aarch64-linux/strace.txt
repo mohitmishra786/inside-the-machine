@@ -1,0 +1,4 @@
+$ strace -a 1 -e ptrace,openat ./sentry 2>&1 | grep -E 'ptrace|status'
+openat(AT_FDCWD, "/proc/self/status", O_RDONLY) = 3
+ptrace(PTRACE_TRACEME) = -1 EPERM (Operation not permitted)
+status somebody is watching

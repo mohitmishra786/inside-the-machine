@@ -1,0 +1,2 @@
+$ python3 compare.py checksums *.sky
+32 bits at 12 = crc32 of all from byte 16

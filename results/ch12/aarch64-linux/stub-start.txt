@@ -1,0 +1,4 @@
+  4b0160:  bl  0x4b0170
+  4b0164:  mov  x16, x0
+  4b0168:  mov  x0, xzr
+  4b016c:  br  x16

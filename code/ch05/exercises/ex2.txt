@@ -1,0 +1,10 @@
+# Lab 5.2: name twelve functions.
+#
+# Work on build/<machine>/courier.stripped. Write one line for each function
+# of the program, its address and a name that says what it does:
+#
+#     0x1234 parse_header
+#
+# main does not count. The checker wants twelve right names. Run
+#     make exercise CH=05 N=2
+0x0 parse_header

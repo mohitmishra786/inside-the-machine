@@ -1,0 +1,3 @@
+$ ls -l crate unpacked | awk '{print $5, $9}'
+434671 crate
+670400 unpacked

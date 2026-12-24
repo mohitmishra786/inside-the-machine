@@ -1,0 +1,7 @@
+void give_up(char *why)
+
+{
+  fprintf(stderr,"tariff: %s\n",why);
+  (*(code *)leave)(2);
+  return;
+}

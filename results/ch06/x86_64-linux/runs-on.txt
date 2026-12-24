@@ -1,0 +1,8 @@
+        auVar10 = FUN_00101340("a line is not complete");
+        uVar2 = uStack_38;
+        uStack_38 = auVar10._0_8_;
+        __libc_start_main(main,uVar2,&local_30,0,0,auVar10._8_8_,
+                          &uStack_38);
+        do {
+                    /* WARNING: Do nothing block with infinite loop */
+        } while( true );

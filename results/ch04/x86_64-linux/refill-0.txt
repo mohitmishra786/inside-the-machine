@@ -1,0 +1,21 @@
+    1156:  push   %rbp
+    1157:  mov    %rsp,%rbp
+    115a:  sub    $0x10,%rsp
+    115e:  mov    %rdi,-0x8(%rbp)
+    1162:  mov    -0x8(%rbp),%rax
+    1166:  mov    0x4(%rax),%edx
+    1169:  mov    -0x8(%rbp),%rax
+    116d:  mov    0x8(%rax),%eax
+    1170:  cmp    %eax,%edx
+    1172:  jge    1191 <refill+0x3b>
+    1174:  mov    -0x8(%rbp),%rax
+    1178:  mov    (%rax),%edx
+    117a:  mov    -0x8(%rbp),%rax
+    117e:  mov    0x4(%rax),%eax
+    1181:  sub    %eax,%edx
+    1183:  mov    -0x8(%rbp),%rax
+    1187:  mov    %edx,%esi
+    1189:  mov    %rax,%rdi
+    118c:  call   13a7 <order>
+    1192:  leave
+    1193:  ret

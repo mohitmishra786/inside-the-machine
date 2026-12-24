@@ -1,0 +1,4 @@
+$ ./roster < guests.txt
+grace    visits 1 best 3 paid 20.00
+ada      visits 2 best 9 paid 110.00 vip
+2 guests

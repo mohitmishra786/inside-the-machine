@@ -1,0 +1,86 @@
+/* WARNING: Globals starting with '_' overlap smaller symbols at the
+   same address */
+
+int main(int argc,char **argv)
+
+{
+  uint uVar1;
+  int iVar2;
+  void *pvVar3;
+  FILE *pFVar4;
+  undefined8 uVar5;
+  void *pvVar6;
+  void **ppvVar7;
+  uint unaff_w24;
+  uint unaff_w25;
+  undefined8 unaff_x29;
+  undefined1 auStack_e0 [128];
+  void *local_8;
+  
+  local_8 = (void *)0x0;
+  if (argc < 2) {
+    pFVar4 = _stdin;
+  }
+  else {
+    pFVar4 = fopen(argv[1],"r");
+  }
+  ppvVar7 = &local_8;
+  if (pFVar4 == (FILE *)0x0) {
+    FUN_00100c00("cannot open the file");
+LAB_00100a70:
+    FUN_00100c40("%-12s%20u.%02u\n","total",unaff_w25,unaff_w24);
+LAB_00100a3c:
+    iVar2 = (*(code *)PTR_exit_00120068)(0);
+    return iVar2;
+  }
+  do {
+    pvVar3 = calloc(1,0x28);
+    if (pvVar3 == (void *)0x0) {
+      FUN_00100c00("out of memory");
+LAB_00100a9c:
+      FUN_00100c00("a meter ran backwards");
+LAB_00100aa8:
+      uVar5 = FUN_00100c00("a line is not complete");
+      __libc_start_main(main,unaff_x29,auStack_e0 + 0x88,0,0,uVar5,
+                        auStack_e0 + 0x80);
+                    /* WARNING: Subroutine does not return */
+      abort();
+    }
+    iVar2 = __isoc99_fscanf(pFVar4,"%11s %hu %hu %u %u",pvVar3,
+                            (long)pvVar3 + 0x14,(long)pvVar3 + 0x16,
+                            (long)pvVar3 + 0xc,(long)pvVar3 + 0x10);
+    if (iVar2 == -1) {
+      free(pvVar3);
+      *ppvVar7 = (void *)0x0;
+      pvVar3 = local_8;
+      uVar1 = FUN_00100d30(local_8);
+      unaff_w25 = uVar1 / 100;
+      unaff_w24 = uVar1 % 100;
+      if (pvVar3 != (void *)0x0) {
+        pvVar6 = pvVar3;
+        do {
+          FUN_00100c40("%-12s%6u units%8u.%02u\n",pvVar6,
+                       *(int *)((long)pvVar6 + 0x10) -
+                       *(int *)((long)pvVar6 + 0xc),
+                       (ulong)*(uint *)((long)pvVar6 + 0x18) / 100,
+                       *(uint *)((long)pvVar6 + 0x18) % 100);
+          pvVar6 = *(void **)((long)pvVar6 + 0x20);
+        } while (pvVar6 != (void *)0x0);
+        FUN_00100c40("%-12s%20u.%02u\n","total",unaff_w25,unaff_w24);
+        do {
+          pvVar6 = *(void **)((long)pvVar3 + 0x20);
+          free(pvVar3);
+          pvVar3 = pvVar6;
+          local_8 = pvVar6;
+        } while (pvVar6 != (void *)0x0);
+        goto LAB_00100a3c;
+      }
+      goto LAB_00100a70;
+    }
+    if (iVar2 != 5) goto LAB_00100aa8;
+    if (*(uint *)((long)pvVar3 + 0x10) < *(uint *)((long)pvVar3 + 0xc)
+       ) goto LAB_00100a9c;
+    *ppvVar7 = pvVar3;
+    ppvVar7 = (void **)((long)pvVar3 + 0x20);
+  } while( true );
+}

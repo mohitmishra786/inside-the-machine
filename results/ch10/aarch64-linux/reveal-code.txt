@@ -1,0 +1,18 @@
+ 850:  ldrb  w4, [x1]
+ 854:  mov  w2, #0x5a
+ 858:  eor  w2, w4, w2
+ 85c:  strb  w2, [x0]
+ 860:  mov  w2, #0x77
+ 864:  mov  w3, #0x0
+ 868:  cmp  w4, #0x5a
+ 86c:  b.eq  894  // b.none
+ 870:  add  w3, w3, #0x1
+ 874:  ldrb  w4, [x1, w3, uxtw]
+ 878:  eor  w5, w4, w2
+ 87c:  strb  w5, [x0, w3, uxtw]
+ 880:  mov  w5, w2
+ 884:  add  w2, w2, #0x1d
+ 888:  and  w2, w2, #0xff
+ 88c:  cmp  w4, w5
+ 890:  b.ne  870  // b.any
+ 894:  ret

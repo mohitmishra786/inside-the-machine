@@ -1,0 +1,13 @@
+  sub     sp, sp, #0x20
+  stp     x29, x30, [sp, #0x10]
+  add     x29, sp, #0x10
+  mov     x8, #0x3fe0000000000000
+  mov     w9, #0x7
+  stp     x9, x8, [sp]
+  adrp    x0, 0x0 <ltmp0>
+  add     x0, x0, #0x0
+  bl      0x70 <_call_printf+0x20>
+  add     w0, w0, #0x1
+  ldp     x29, x30, [sp, #0x10]
+  add     sp, sp, #0x20
+  ret

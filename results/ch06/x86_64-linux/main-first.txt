@@ -1,0 +1,88 @@
+int main(int argc,char **argv)
+
+{
+  ulong uVar1;
+  undefined8 uVar2;
+  int iVar3;
+  undefined4 uVar4;
+  FILE *pFVar5;
+  void *pvVar6;
+  ulong uVar7;
+  ulong uVar8;
+  ulong extraout_RDX;
+  void **ppvVar9;
+  void *__ptr;
+  undefined1 auVar10 [16];
+  undefined8 uStack_38;
+  void *local_30;
+  
+  local_30 = (void *)0x0;
+  pFVar5 = stdin;
+  if (1 < argc) {
+    pFVar5 = fopen(argv[1],"r");
+  }
+  ppvVar9 = &local_30;
+  if (pFVar5 != (FILE *)0x0) {
+    do {
+      pvVar6 = calloc(1,0x28);
+      if (pvVar6 == (void *)0x0) {
+        FUN_00101340("out of memory");
+LAB_00101231:
+        FUN_00101340("a meter ran backwards");
+LAB_0010123d:
+        auVar10 = FUN_00101340("a line is not complete");
+        uVar2 = uStack_38;
+        uStack_38 = auVar10._0_8_;
+        __libc_start_main(main,uVar2,&local_30,0,0,auVar10._8_8_,
+                          &uStack_38);
+        do {
+                    /* WARNING: Do nothing block with infinite loop */
+        } while( true );
+      }
+      iVar3 = __isoc99_fscanf(pFVar5,"%11s %hu %hu %u %u",pvVar6,
+                              (long)pvVar6 + 0x14,(long)pvVar6 + 0x16,
+                              (long)pvVar6 + 0xc);
+      if (iVar3 == -1) {
+        free(pvVar6);
+        *ppvVar9 = (void *)0x0;
+        __ptr = local_30;
+        uVar7 = FUN_00101470(local_30);
+        uVar1 = (uVar7 & 0xffffffff) / 100;
+        uVar4 = (undefined4)uVar1;
+        uVar7 = (uVar7 & 0xffffffff) % 100;
+        pvVar6 = __ptr;
+        if (__ptr != (void *)0x0) goto LAB_00101190;
+        goto LAB_0010120a;
+      }
+      if (iVar3 != 5) goto LAB_0010123d;
+      if (*(uint *)((long)pvVar6 + 0x10) <
+          *(uint *)((long)pvVar6 + 0xc)) goto LAB_00101231;
+      *ppvVar9 = pvVar6;
+      ppvVar9 = (void **)((long)pvVar6 + 0x20);
+    } while( true );
+  }
+  uVar4 = FUN_00101340("cannot open the file");
+  uVar7 = extraout_RDX;
+LAB_0010120a:
+  FUN_00101370("%-12s%20u.%02u\n","total",uVar4,uVar7 & 0xffffffff);
+LAB_001011f6:
+  iVar3 = (*(code *)PTR_exit_00104040)(0);
+  return iVar3;
+LAB_00101190:
+  do {
+    uVar8 = (ulong)*(uint *)((long)pvVar6 + 0x18) / 100;
+    FUN_00101370("%-12s%6u units%8u.%02u\n",pvVar6,
+                 *(int *)((long)pvVar6 + 0x10) -
+                 *(int *)((long)pvVar6 + 0xc),uVar8,
+                 *(uint *)((long)pvVar6 + 0x18) + (int)uVar8 * -100);
+    pvVar6 = *(void **)((long)pvVar6 + 0x20);
+  } while (pvVar6 != (void *)0x0);
+  FUN_00101370("%-12s%20u.%02u\n","total",uVar1,uVar7);
+  do {
+    pvVar6 = *(void **)((long)__ptr + 0x20);
+    free(__ptr);
+    __ptr = pvVar6;
+    local_30 = pvVar6;
+  } while (pvVar6 != (void *)0x0);
+  goto LAB_001011f6;
+}

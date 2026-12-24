@@ -1,0 +1,11 @@
+$ ./peek 0xc44 ./kiosk < orders.txt
+before 00 0c 40 b9 20 7c 00 1b
+during 00 00 20 d4 20 7c 00 1b
+stop: base + 0x20078, 2, 0
+stop: base + 0x20098, 3, 1
+stop: base + 0x20078, 1, 0
+stop: base + 0x20078, 2, 1
+stop: base + 0x200b8, 5, 0
+stop: base + 0x20078, 1, 0
+stop: base + 0x200b8, 2, 0
+stop: base + 0x200b8, 1, 0

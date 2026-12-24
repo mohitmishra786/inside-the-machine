@@ -1,0 +1,20 @@
+# Lab 5.2, solution for aarch64.
+#
+# Why it works: strings name the commands and the error paths, imports name
+# the file reader, and the callers connect the rest. The two heap functions
+# have neither strings nor imports. Their index arithmetic gives them away.
+# The common wrong answer is to stop at the functions in the call graph.
+# Nothing calls the hash function, because GCC inlined it where it is used.
+0xd40 compare_names
+0xd60 stations_command
+0xe20 fail
+0xe50 route_command
+0xf60 hash_name
+0xf84 find_name
+0x1040 add_name
+0x1160 heap_push
+0x11d0 heap_pop
+0x1280 add_link
+0x1320 load_map
+0x1440 cheapest_costs
+0x1544 print_route

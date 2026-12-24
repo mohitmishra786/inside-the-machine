@@ -1,0 +1,7 @@
+$ BLINK=0x80082ac RECEIVE=0x80084ac gdb-multiarch -q -batch -x follow.py
+before the start: b'\x00\x00\x00\x00'
+after the reset: b'SOS\x00'
+r0 = 0x08008214 b'...'
+r0 = 0x080081fc b'---'
+r0 = 0x08008214 b'...'
+r0 = 0x080081c4 b'.'

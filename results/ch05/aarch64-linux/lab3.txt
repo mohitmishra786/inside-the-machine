@@ -1,0 +1,4 @@
+depot: 13 of 13 own functions, 0 wrong
+courier: 14 of 14 own functions, 0 wrong
+depot-static: 920 of 1002 functions, 255 wrong (not judged)
+passed

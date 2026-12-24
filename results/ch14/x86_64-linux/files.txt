@@ -1,0 +1,10 @@
+$ python3 parts.py lamp.update 0x1000 510 part
+$ unsquashfs -q -n -d files part
+$ find files -type f | sort
+files/settings.ini
+files/www/index.html
+$ cat files/settings.ini
+# settings of the lamp, read by the control panel
+name = lamp at the north pier
+word = SOS
+page = /www/index.html

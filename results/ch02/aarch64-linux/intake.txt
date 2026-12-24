@@ -1,0 +1,8 @@
+$ chmod a-w,a-x postcard
+$ sha256sum postcard > record.txt
+$ cut -c1-64 record.txt
+bafd5ca69055e81d46430edc4692d648d73bdb286488a696342631e4a9bdaf43
+$ stat -c '%A %s bytes' postcard
+-r--r--r-- 70976 bytes
+$ file -b postcard | cut -d, -f1-2
+ELF 64-bit LSB pie executable, ARM aarch64

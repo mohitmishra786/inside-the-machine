@@ -1,0 +1,15 @@
+    1350:  test   %edx,%edx
+    1352:  jle    1378 <count+0x28>
+    1354:  movslq %edx,%rdx
+    1357:  xor    %eax,%eax
+    1359:  lea    (%rdi,%rdx,1),%rcx
+    1360:  xor    %edx,%edx
+    1362:  cmp    (%rdi),%sil
+    1365:  sete   %dl
+    1368:  add    $0x1,%rdi
+    136c:  add    %edx,%eax
+    136e:  cmp    %rdi,%rcx
+    1371:  jne    1360 <count+0x10>
+    1373:  ret
+    1378:  xor    %eax,%eax
+    137a:  ret

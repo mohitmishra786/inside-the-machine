@@ -1,0 +1,9 @@
+# Lab 14.2: a solution
+#
+# devices.py finds two blocks besides USART1 and the system control: RCC and
+# GPIOC at 0x40020800. One function reads the word at offset 0x14, sets a bit
+# with orr, waits, and clears the bit again. Offset 0x14 is the output
+# register, and 0x200 is bit 9.
+#
+# The common wrong answer is the address of the block without the offset.
+0x40020814 9

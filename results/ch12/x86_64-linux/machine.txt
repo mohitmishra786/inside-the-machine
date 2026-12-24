@@ -1,0 +1,9 @@
+CPU       Intel(R) Xeon(R) 6975P-C
+cores     4
+system    "Debian GNU/Linux 13 (trixie)", kernel 7.0.0-1018-aws
+gcc       gcc (Debian 14.2.0-19) 14.2.0
+binutils  GNU objdump (GNU Binutils for Debian) 2.44
+libc      2.41-12+deb13u6
+flags     see spec.toml of each target
+commit    908ee8f5dd15c32b6f25a2d4c4bec5e191a5150c
+date      2026-12-24T06:35Z

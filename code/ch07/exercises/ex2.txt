@@ -1,0 +1,5 @@
+# Lab 7.2: orchard has four classes and no type names. For each table of
+# virtual functions write its address and the address in its second slot:
+#   TABLE FUNCTION
+# both in hexadecimal. Run: make exercise CH=07 N=2
+? ?

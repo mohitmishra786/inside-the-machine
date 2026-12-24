@@ -1,0 +1,3 @@
+$ objdump -R aviary | grep -E '3da0|3da8|3db0|3db8'
+0000000000003db8 R_X86_64_RELATIVE  *ABS*+0x0000000000001410
+0000000000003db0 R_X86_64_64       __cxa_pure_virtual@CXXABI_1.3

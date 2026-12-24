@@ -1,0 +1,15 @@
+$ ./headers tally.exe
+PE, machine 0x8664, entry 0x1410 (from the image base)
+range            file at      size     memory at        size  may
+.text              0x400     0xe00        0x1000       0xdf8  r-x
+.rdata            0x1200     0xe00        0x2000       0xd6c  r--
+.data             0x2000     0x200        0x3000     0x10150  rw-
+.pdata            0x2200     0x200       0x14000       0x150  r--
+.reloc            0x2400     0x200       0x15000        0x34  r--
+needs KERNEL32.dll
+needs VCRUNTIME140.dll
+needs api-ms-win-crt-stdio-l1-1-0.dll
+needs api-ms-win-crt-runtime-l1-1-0.dll
+needs api-ms-win-crt-math-l1-1-0.dll
+needs api-ms-win-crt-locale-l1-1-0.dll
+needs api-ms-win-crt-heap-l1-1-0.dll

@@ -1,0 +1,4 @@
+  49322e:  call   0x472fc0
+  493233:  test   %rbx,%rbx
+  493236:  jne    0x493250
+  493238:  mov    %rax,%rbx

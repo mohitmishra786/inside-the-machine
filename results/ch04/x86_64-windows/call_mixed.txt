@@ -1,0 +1,17 @@
+  mov     rax,rsp
+  sub     rsp,68h
+  movsd   xmm1,mmword ptr [__real@3fe0000000000000]
+  lea     r8,[??_C@_04CIMGMMMG@text@]
+  mov     byte ptr [rax-18h],9
+  mov     r9d,2
+  mov     byte ptr [rax-20h],8
+  mov     ecx,1
+  mov     dword ptr [rax-28h],7
+  mov     dword ptr [rax-30h],6
+  mov     dword ptr [rax-38h],5
+  mov     dword ptr [rax-40h],4
+  mov     qword ptr [rax-48h],3
+  call    mixed
+  inc     eax
+  add     rsp,68h
+  ret

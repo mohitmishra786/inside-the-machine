@@ -1,0 +1,8 @@
+# Lab 5.1, solution for aarch64.
+#
+# Why it works: main is the first argument of __libc_start_main, and
+# _start loads x0 from a slot, and a relocation holds the value
+# that the loader puts there.
+# The common wrong answer is the entry point itself. That is _start, which
+# comes from the C library and not from the program.
+main 0xb40

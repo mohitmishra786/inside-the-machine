@@ -1,0 +1,2 @@
+$ ./postcard 2> /dev/null
+Greetings from the machine room.

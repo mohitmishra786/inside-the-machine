@@ -1,0 +1,23 @@
+     f40:  stp  x29, x30, [sp, #-48]!
+     f44:  mov  x29, sp
+     f48:  stp  x19, x20, [sp, #16]
+     f4c:  mov  x19, x0
+     f50:  str  x21, [sp, #32]
+     f54:  ldp  x1, x21, [x0]
+     f58:  ldr  x1, [x1, #16]
+     f5c:  blr  x1
+     f60:  mov  x20, x0
+     f64:  ldr  x2, [x19]
+     f68:  mov  x0, x19
+     f6c:  mov  w1, #0x7
+     f70:  ldr  x2, [x2, #24]
+     f74:  blr  x2
+     f78:  mov  w3, w0
+     f7c:  mov  x2, x20
+     f80:  mov  x1, x21
+     f84:  ldr  x21, [sp, #32]
+     f88:  adrp  x0, 1000
+     f8c:  ldp  x19, x20, [sp, #16]
+     f90:  add  x0, x0, #0x378
+     f94:  ldp  x29, x30, [sp], #48
+     f98:  b  b80

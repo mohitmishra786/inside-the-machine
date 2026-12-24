@@ -1,0 +1,16 @@
+# medley, the target of lab 4.1. The order of the listings is the answer.
+
+chapters = ["04"]
+
+[build]
+systems = ["linux"]
+sources = ["medley.c"]
+
+[facts]
+order = ["half_up", "last", "max3", "length", "is_upper", "rotate", "swap",
+         "sum_to", "average", "last_digit"]
+
+[[run]]
+args = []
+output = "1 4 4 6 6\n9 4 9 16 15\n"
+status = 0

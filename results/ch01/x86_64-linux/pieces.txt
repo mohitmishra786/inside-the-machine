@@ -1,0 +1,7 @@
+$ ./pieces tulip-4471-Xk
+open
+$ ./pieces tulip-4471-xk
+closed
+$ strings pieces | grep -i -e tul -e 44
+tulip-44H
+4471-xk

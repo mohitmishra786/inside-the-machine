@@ -1,0 +1,10 @@
+/* WARNING: Globals starting with '_' overlap smaller symbols at the
+   same address */
+
+void FUN_00100c00(char *param_1)
+
+{
+  fprintf(_stderr,"tariff: %s\n",param_1);
+  (*(code *)PTR_exit_00120068)(2);
+  return;
+}

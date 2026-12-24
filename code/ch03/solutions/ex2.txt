@@ -1,0 +1,9 @@
+# Lab 3.2, solution.
+#
+# Why it works: the list of imports has dlsym, which finds a function by name
+# while the program runs. So the name has to be in memory when dlsym is
+# called. A breakpoint on dlsym shows it in the second argument, rsi on
+# x86-64 and x1 on Arm64.
+# The common wrong answer is dlsym itself. It is in the list, and the
+# question is what it is used for.
+function gethostname

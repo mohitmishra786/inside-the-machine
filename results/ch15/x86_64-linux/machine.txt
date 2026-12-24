@@ -1,0 +1,9 @@
+CPU       INTEL(R) XEON(R) PLATINUM 8573C
+cores     4
+system    "Debian GNU/Linux 13 (trixie)", kernel 7.0.0-1020-azure
+gcc       gcc (Debian 14.2.0-19) 14.2.0
+binutils  GNU objdump (GNU Binutils for Debian) 2.44
+libc      2.41-12+deb13u6
+flags     see spec.toml of each target
+commit    99439e812adf6a2684e4de8e4cd92bafbd041f4f
+date      2026-12-24T14:16Z

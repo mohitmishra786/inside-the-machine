@@ -1,0 +1,13 @@
+# Lab 2.2, solution.
+#
+# Why it works: each option removes one thing that the program could reach,
+# and none of them depends on another. CI starts a container with this file
+# and checks the result with reach.
+# The common wrong answer forgets ":ro". The program can then change the very
+# files that you use to analyse it.
+--network none
+--cap-drop ALL
+--security-opt no-new-privileges
+-v "$PWD:/book:ro"
+--pids-limit 256
+--memory 512m

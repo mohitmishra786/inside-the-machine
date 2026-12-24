@@ -1,0 +1,99 @@
+# Builds the stripped programs of one part of the book on six machines. A tag
+# such as part-1 publishes them. A pull request only builds them.
+name: release
+
+on:
+  push:
+    tags: ["part-[0-9]"]
+  pull_request:
+    branches: [main]
+    paths: [tools/release.py, targets/build.py, .github/workflows/release.yml]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PART: ${{ github.ref_type == 'tag' && github.ref_name || 'part-2' }}
+  # The stage of docker/Dockerfile that can build every target of the part.
+  IMAGE: ${{ github.ref_name == 'part-4' && 'languages' || github.ref_name == 'part-5' && 'firmware' || 'lab' }}
+
+jobs:
+  pack:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, ubuntu-24.04-arm, macos-15, macos-15-intel, windows-2025, windows-11-arm]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ilammy/msvc-dev-cmd@0b201ec74fa43914dc39ae48a89fd1d8cb592756 # v1.13.0
+        if: runner.os == 'Windows'
+        with:
+          arch: ${{ matrix.os == 'windows-11-arm' && 'arm64' || 'x64' }}
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+        if: runner.os == 'Linux'
+      - uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+        if: runner.os == 'Linux'
+        env:
+          DOCKER_BUILD_RECORD_UPLOAD: false
+          DOCKER_BUILD_SUMMARY: false
+        with:
+          context: docker
+          target: ${{ env.IMAGE }}
+          load: true
+          tags: inside-the-machine:${{ env.IMAGE }}
+          cache-from: type=gha,scope=${{ env.IMAGE }}-${{ matrix.os }}
+      - name: Build and pack
+        run: |
+          if [ "$RUNNER_OS" = Linux ]; then
+            mkdir out && sudo chown 1000:1000 out
+            docker run --rm --network none --cap-drop ALL -v "$PWD:/book" -w /book \
+              -e PYTHONDONTWRITEBYTECODE=1 "inside-the-machine:$IMAGE" \
+              python3 tools/release.py "$PART" out
+          else
+            py=$(command -v python3 || command -v python)
+            "$py" tools/release.py "$PART" out
+          fi
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: programs-${{ matrix.os }}
+          path: out
+          if-no-files-found: ignore
+
+  publish:
+    needs: pack
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Get the packed programs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download "$GITHUB_RUN_ID" -R "$GITHUB_REPOSITORY" -p 'programs-*' -D got
+          mkdir out && cp got/*/* out && cd out && sha256sum * > SHA256SUMS && cat SHA256SUMS
+          for f in *.tar.gz; do tar xzf "$f"; done
+          for d in */; do (cd "$d" && sha256sum -c --quiet SHA256SUMS); done
+          ls "$PART"-{x86_64,aarch64}-linux.tar.gz
+      - name: Publish the release
+        if: github.ref_type == 'tag'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat > notes <<'EOF'
+          The stripped programs of this part of the book, one archive for each system and processor. They are harmless programs written for the book, and their source is under `targets/` in this repository.
+
+          `SHA256SUMS` has the sums of the archives. Each archive has a file with the sums of its programs. To build the programs yourself, use `make lab`, as the README describes.
+          EOF
+          gh release create "$PART" -R "$GITHUB_REPOSITORY" --verify-tag \
+            --title "Programs of ${PART/-/ }" --notes-file notes \
+            $(ls -d out/*.tar.gz out/*.zip out/SHA256SUMS 2>/dev/null || true)

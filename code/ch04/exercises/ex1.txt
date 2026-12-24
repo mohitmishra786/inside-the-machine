@@ -1,0 +1,14 @@
+# Lab 4.1: which function is which listing? The functions are in
+# targets/medley/src/medley.c. Print the listings with
+#   python3 code/ch04/listings.py
+# and put a name behind each letter. Run: make exercise CH=04 N=1
+A ?
+B ?
+C ?
+D ?
+E ?
+F ?
+G ?
+H ?
+I ?
+J ?

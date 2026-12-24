@@ -1,0 +1,7 @@
+  4b01ea:  mov    $0xa,%eax
+  4b01ef:  mov    0x2a(%rip),%rdi        # 0x4b0220
+  4b01f6:  mov    $0x5,%edx
+  4b01fb:  mov    0x26(%rip),%rsi        # 0x4b0228
+  4b0202:  syscall
+  4b0204:  mov    0x25(%rip),%rax        # 0x4b0230
+  4b020b:  ret

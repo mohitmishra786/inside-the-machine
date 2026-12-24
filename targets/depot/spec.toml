@@ -1,0 +1,63 @@
+# depot, the target of chapter 5: a stock ledger with a sealed file.
+
+chapters = ["05"]
+
+[build]
+systems = ["linux", "macos", "windows"]
+sources = ["depot.c", "store.c", "mix.c"]
+no_unwind_sources = ["mix.c"]
+no_unwind = ["-fno-asynchronous-unwind-tables", "-fno-unwind-tables"]
+
+[[build.variant]]
+name = ""
+
+[[build.variant]]
+name = "-static"
+link = ["-static"]
+systems = ["linux"]
+
+# What GCC 14.2 leaves of the source at -O2, on x86-64 and on Arm64.
+[facts]
+inlined = ["usage", "parse_count", "show", "parse_line"]
+no_unwind = ["seal_mix"]
+strings = ["seal broken: file says %08x, contents give %08x\n", "%s=%u;", "reseal"]
+constants = { offset_basis = 2166136261, prime = 16777619 }
+
+# Every call between functions of the program. main reaches the commands
+# through a table of pointers, and store_save passes by_name to qsort.
+[calls]
+main = ["cmd_list", "cmd_check", "cmd_add", "cmd_take", "cmd_reseal"]
+cmd_list = ["store_load"]
+cmd_check = ["store_load", "store_seal"]
+cmd_add = ["store_load", "store_find", "store_save", "fail"]
+cmd_take = ["store_load", "store_find", "store_save", "fail"]
+cmd_reseal = ["store_load", "store_save"]
+store_load = ["fail"]
+store_save = ["by_name", "seal_mix", "fail"]
+store_find = []
+store_seal = ["seal_mix"]
+seal_mix = []
+by_name = []
+fail = []
+
+[[run]]
+files = { "stock.txt" = "depot 1\nbolt 40\nnut 12\nseal 3409fba0\n" }
+args = ["check", "stock.txt"]
+output = "seal intact\n"
+status = 0
+
+[[run]]
+files = { "stock.txt" = "depot 1\nbolt 90\nnut 12\nseal 3409fba0\n" }
+args = ["check", "stock.txt"]
+status = 1
+
+[[run]]
+args = ["list"]
+status = 2
+
+# What the tables of the other systems leave out, for the end of chapter 5.
+[tables]
+aarch64-macos = []
+x86_64-macos = []
+x86_64-windows = ["__local_stdio_printf_options", "__local_stdio_scanf_options", "by_name", "seal_mix"]
+aarch64-windows = ["__local_stdio_printf_options", "__local_stdio_scanf_options", "by_name", "seal_mix", "store_find"]

@@ -1,0 +1,10 @@
+0000000000000a40 <accepts>:
+ a40:  stp  x29, x30, [sp, #-16]!
+ a44:  adrp  x1, 0 <_init-0x760>
+ a48:  add  x1, x1, #0xac8
+ a4c:  mov  x29, sp
+ a50:  bl  7f0 <strcmp@plt>
+ a54:  cmp  w0, #0x0
+ a58:  cset  w0, eq  // eq = none
+ a5c:  ldp  x29, x30, [sp], #16
+ a60:  ret

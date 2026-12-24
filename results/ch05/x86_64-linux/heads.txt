@@ -1,0 +1,14 @@
+    1430:  push   %rbx
+    1431:  sub    $0x710,%rsp
+    1438:  mov    (%rdi),%rsi
+    143b:  mov    %rsp,%rdi
+
+    1960:  push   %r13
+    1962:  push   %r12
+    1964:  push   %rbp
+    1965:  push   %rbx
+
+    15d0:  sub    $0x8,%rsp
+    15d4:  mov    %rdi,%rdx
+    15d7:  mov    0x2ac2(%rip),%rdi        # 40a0
+    15de:  xor    %eax,%eax

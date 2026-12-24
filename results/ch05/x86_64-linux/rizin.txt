@@ -1,0 +1,4 @@
+found 10, right 10, missed 8, wrong 0
+missed: main register_tm_clones cmd_reseal cmd_add cmd_check cmd_list
+  cmd_take by_name
+found 583, right 583, missed 583, wrong 0

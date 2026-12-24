@@ -1,0 +1,38 @@
+00000000000011e0 t plant(int, int)
+00000000000012d0 W Pear::fruit() const
+0000000000001280 W Tree::fruit() const
+0000000000001290 W Apple::fruit() const
+00000000000012b0 W Cherry::fruit() const
+0000000000003da8 V vtable for Pear
+0000000000003d30 V vtable for Tree
+0000000000003d58 V vtable for Apple
+0000000000003d80 V vtable for Cherry
+set
+offset size  access        at  instruction
+   0x0    2  write       12e3  mov %si,(%rdi)
+   0x2    2  write       12ed  mov %r8w,0x2(%rdi)
+   0x4    8  write       12f2  movlps %xmm0,0x4(%rdi)
+  0x18    8  write       12e6  mov %rdx,0x18(%rdi)
+  0x28    1  write       12ea  mov %cl,0x28(%rdi)
+settle
+offset size  access        at  instruction
+  0x10    8  change      1304  add %rdx,0x10(%rdi)
+depth
+offset size  access        at  instruction
+  0x10    8  read        1310  mov 0x10(%rdi),%rax
+show
+offset size  access        at  instruction
+   0x0    2  read        1373  movzwl (%rbx),%esi
+   0x2    2  read        134b  movswl 0x2(%rdi),%r13d
+   0x4    4  read        135e  cvtss2sd 0x4(%rdi),%xmm0
+   0x8    4  read        1359  cvtss2sd 0x8(%rdi),%xmm1
+  0x18    8  read        1355  mov 0x18(%rdi),%rbp
+  0x20    8  read        1347  mov 0x20(%rdi),%r14
+  0x28    1  read        1350  movzbl 0x28(%rdi),%r12d
+grow
+offset size  access        at  instruction
+   0x0    8  read        13dd  mov (%rbx),%rdi
+   0x0    8  write       13e5  mov %rax,(%rbx)
+   0x8    4  read        13c3  cmp %eax,0x8(%rdi)
+   0xc    4  read        13c0  mov 0xc(%rdi),%eax
+   0xc    4  write       13da  mov %eax,0xc(%rbx)

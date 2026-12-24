@@ -1,0 +1,6 @@
+$ python3 scan.py first.yar
+keeper.packed        match
+keeper.plain         match
+other-keeper.packed  match
+other-keeper.plain   match
+500 other files      30 match

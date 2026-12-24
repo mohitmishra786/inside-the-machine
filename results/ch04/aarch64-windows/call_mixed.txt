@@ -1,0 +1,21 @@
+  str     lr,[sp,#-0x10]!
+  sub     sp,sp,#0x10
+  mov     w8,#9
+  fmov    d0,#0.5
+  strb    w8,[sp,#8]
+  mov     w8,#8
+  strb    w8,[sp]
+  adrp    x8,??_C@_04CIMGMMMG@text@
+  add     x1,x8,??_C@_04CIMGMMMG@text@
+  mov     w7,#7
+  mov     w6,#6
+  mov     w5,#5
+  mov     w4,#4
+  mov     x3,#3
+  mov     w2,#2
+  mov     w0,#1
+  bl      mixed
+  add     w0,w0,#1
+  add     sp,sp,#0x10
+  ldr     lr,[sp],#0x10
+  ret

@@ -1,0 +1,9 @@
+CPU       Neoverse-V3
+cores     4
+system    "Debian GNU/Linux 13 (trixie)", kernel 7.0.0-1020-azure
+gcc       gcc (Debian 14.2.0-19) 14.2.0
+binutils  GNU objdump (GNU Binutils for Debian) 2.44
+libc      2.41-12+deb13u6
+flags     see spec.toml of each target
+commit    2433aec80553cf198dd45339d6410c59fb385154
+date      2026-12-23T23:44Z

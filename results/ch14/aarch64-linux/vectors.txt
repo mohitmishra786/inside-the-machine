@@ -1,0 +1,18 @@
+$ python3 vectors.py lamp.bin
+   0  stack            0x20020000
+   1  reset            0x080083c1
+   2  NMI              0x080083ad
+   3  hard fault       0x080083ad
+   4  memory fault     0x080083ad
+   5  bus fault        0x080083ad
+   6  usage fault      0x080083ad
+   7  reserved
+   8  reserved
+   9  reserved
+  10  reserved
+  11  supervisor call  0x080083ad
+  12  debug monitor    0x080083ad
+  13  reserved
+  14  PendSV           0x080083ad
+  15  SysTick          0x080083b1
+      82 interrupts    0x080083ad

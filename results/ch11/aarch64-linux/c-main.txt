@@ -1,0 +1,12 @@
+    74b4:  adrp  x8, 7000
+    74b8:  add  x8, x8, #0x1dc
+    74bc:  mov  x3, x1
+    74c0:  sxtw  x2, w0
+    74c4:  stp  x30, x8, [sp, #-16]!
+    74c8:  adrp  x1, 6c000
+    74cc:  add  x1, x1, #0xe80
+    74d0:  add  x0, sp, #0x8
+    74d4:  mov  w4, wzr
+    74d8:  bl  2387c
+    74dc:  ldr  x30, [sp], #16
+    74e0:  ret

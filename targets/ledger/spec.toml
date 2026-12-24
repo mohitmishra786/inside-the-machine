@@ -1,0 +1,18 @@
+# ledger, the Rust program of chapter 11.
+
+chapters = ["11"]
+
+[build]
+systems = ["linux"]
+
+[[run]]
+args = []
+input = "in 50\nnote rent\nout 20\n"
+output = "# rent\nbalance 30\n"
+status = 0
+
+[[run]]
+args = []
+input = "lost 5\n"
+output = ""
+status = 101

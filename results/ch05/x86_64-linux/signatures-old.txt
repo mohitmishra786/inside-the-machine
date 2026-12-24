@@ -1,0 +1,5 @@
+4052 signatures, 1169 function starts
+177 starts have one name, 66 have several, 926 have none
+2 starts have only wrong names
+  0x43ed30 is __gconv_cache_freemem, matched free_mem
+  0x441250 is __intl_freemem, matched free_mem

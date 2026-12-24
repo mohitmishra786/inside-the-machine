@@ -1,0 +1,12 @@
+    11e0:  xor    %ebp,%ebp
+    11e2:  mov    %rdx,%r9
+    11e5:  pop    %rsi
+    11e6:  mov    %rsp,%rdx
+    11e9:  and    $0xfffffffffffffff0,%rsp
+    11ed:  push   %rax
+    11ee:  push   %rsp
+    11ef:  xor    %r8d,%r8d
+    11f2:  xor    %ecx,%ecx
+    11f4:  lea    -0xbb(%rip),%rdi        # 1140
+    11fb:  call   *0x2db7(%rip)        # 3fb8
+    1201:  hlt

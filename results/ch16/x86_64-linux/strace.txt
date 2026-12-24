@@ -1,0 +1,5 @@
+$ strace -a 1 -e trace=openat,connect ./keeper
+openat(AT_FDCWD, "keeper.cfg", O_RDONLY) = 3
+connect(3, {sa_family=AF_INET, sin_port=htons(7117), 
+sin_addr=inet_addr("127.0.0.1")}, 16) = -1 ECONNREFUSED (Connection 
+refused)

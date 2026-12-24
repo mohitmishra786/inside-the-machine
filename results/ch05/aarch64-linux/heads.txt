@@ -1,0 +1,14 @@
+     fc0:  sub  sp, sp, #0x730
+     fc4:  stp  x29, x30, [sp]
+     fc8:  mov  x29, sp
+     fcc:  ldr  x1, [x0]
+
+    1528:  stp  x29, x30, [sp, #-48]!
+    152c:  mov  x29, sp
+    1530:  stp  x19, x20, [sp, #16]
+    1534:  stp  x21, x22, [sp, #32]
+
+    11c4:  adrp  x4, 1f000
+    11c8:  ldr  x4, [x4, #4040]
+    11cc:  stp  x29, x30, [sp, #-16]!
+    11d0:  mov  x2, x0

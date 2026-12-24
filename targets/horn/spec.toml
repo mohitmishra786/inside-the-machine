@@ -1,0 +1,10 @@
+# horn, the firmware for the labs of chapter 14. It has its own build.py.
+
+chapters = ["14"]
+
+[build]
+systems = ["linux"]
+
+[[build.variant]]
+name = ""
+run = false

@@ -1,0 +1,28 @@
+# bakery, one source built in three ways for the first half of chapter 10.
+
+chapters = ["10"]
+
+[build]
+systems = ["linux"]
+sources = ["main.c", "shop.c", "delivery.c"]
+
+[[build.variant]]
+name = ""
+
+[[build.variant]]
+name = ".plain"
+flags = ["-O0"]
+
+[[build.variant]]
+name = ".lto"
+flags = ["-O2", "-flto"]
+
+[[run]]
+args = ["2", "1"]
+output = "36 pieces\n84 minutes on foot\n1555 cents\n"
+status = 0
+
+[[run]]
+args = ["1"]
+output = "12 pieces\n84 minutes on foot\n860 cents\n"
+status = 0

@@ -1,0 +1,4 @@
+$ python3 devices.py lamp.bin
+0x40011000  USART1
+0x40020c00  GPIOD
+0x40023000  CRC

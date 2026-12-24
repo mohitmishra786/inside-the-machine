@@ -1,0 +1,8 @@
+$ ./headers tally
+ELF, machine 0x3e, entry 0x11d0 (address)
+range            file at      size     memory at        size  may
+LOAD                   0     0x6e0             0       0x6e0  r--
+LOAD              0x1000     0x2c5        0x1000       0x2c5  r-x
+LOAD              0x2000     0x138        0x2000       0x138  r--
+LOAD              0x2db0     0x274        0x3db0     0x102f0  rw-
+needs libc.so.6

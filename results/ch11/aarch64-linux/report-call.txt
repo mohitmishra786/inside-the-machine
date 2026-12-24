@@ -1,0 +1,4 @@
+   a14b4:  adrp  x0, 0xd2000
+   a14b8:  add  x0, x0, #0xf2e
+   a14bc:  mov  x1, #0xd
+   a14c0:  bl  0xa1350

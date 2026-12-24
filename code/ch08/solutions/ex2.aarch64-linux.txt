@@ -1,0 +1,13 @@
+# Lab 8.2, solution for Arm64.
+#
+# Why it works: harbour prints the depth, so the field is what it passes to
+# printf. A watchpoint on it stops at each write, and the address where the
+# program stops lies in the function we look for. A breakpoint on the function
+# of lab 8.1 counts the calls up to that moment.
+#
+# The common wrong answer takes the first function that contains a write to
+# the field. Three functions have one, each behind a condition, and which of
+# them runs depends on the port.
+8 4 0x9a8
+12 9 0x9e0
+36 10 0xa00

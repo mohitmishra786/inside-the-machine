@@ -1,0 +1,9 @@
+# Lab 1.1, solution for aarch64.
+#
+# Why it works: locker decodes its password into memory and hands it to
+# strcmp. The breakpoint of this chapter prints it. The code of accepts
+# loads the address of the stored bytes before its loop.
+# The common wrong answer for the address is the buffer on the stack that
+# the breakpoint shows. That is where the decoded text goes.
+password heron.on.ice
+stored 0x20060

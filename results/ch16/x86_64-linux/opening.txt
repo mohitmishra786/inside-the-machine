@@ -1,0 +1,13 @@
+$ ls -l keeper keeper.cfg | awk '{print $5, $9}'
+438866 keeper
+55 keeper.cfg
+$ file keeper
+keeper: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), 
+statically linked, no section header
+$ strings keeper.cfg | head -3
+KPR2M
+yiput
+"Y]_'LT 7
+$ ./keeper
+keeper: a harmless program from the book Inside the Machine
+keeper: no server on 127.0.0.1 port 7117

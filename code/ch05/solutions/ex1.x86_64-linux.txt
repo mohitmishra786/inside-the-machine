@@ -1,0 +1,7 @@
+# Lab 5.1, solution for x86_64.
+#
+# Why it works: main is the first argument of __libc_start_main, and
+# _start puts the address of main in rdi with one lea.
+# The common wrong answer is the entry point itself. That is _start, which
+# comes from the C library and not from the program.
+main 0x1140

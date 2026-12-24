@@ -1,0 +1,15 @@
+# stowaway, the target of lab 3.2. This file holds the answer.
+
+chapters = ["03"]
+
+[build]
+systems = ["linux"]
+sources = ["stowaway.c"]
+
+[facts]
+import = "gethostname"
+
+[[run]]
+args = []
+output = "This machine has a name of one or more characters.\n"
+status = 0

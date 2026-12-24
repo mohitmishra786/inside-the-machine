@@ -1,0 +1,16 @@
+# hermit, the target of lab 13.1, with three checks.
+
+chapters = ["13"]
+
+[build]
+systems = ["linux"]
+
+[[build.variant]]
+name = ""
+
+[[build.variant]]
+name = ".stripped"
+
+[[run]]
+args = ["1"]
+status = 0

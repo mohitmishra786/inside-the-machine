@@ -1,0 +1,2 @@
+same kernel in both
+memory limit: max

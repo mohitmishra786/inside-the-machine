@@ -1,0 +1,9 @@
+# Lab 1.2, solution for x86_64.
+#
+# Why it works: the loop keeps a value that starts at 7. Each round
+# multiplies it by 5, adds one character and compares the low byte with the
+# stored one. So each character is stored[i] - 5 * stored[i - 1], modulo 256,
+# and the first one is stored[0] - 35.
+# The common wrong answer decodes each byte on its own, as in latch.
+password saffron19
+stored 0x2038

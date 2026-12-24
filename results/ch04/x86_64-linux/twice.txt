@@ -1,0 +1,15 @@
+    14b0:  push   %r12
+    14b2:  mov    %rdi,%r12
+    14b5:  mov    %esi,%edi
+    14b7:  push   %rbp
+    14b8:  push   %rbx
+    14b9:  mov    %esi,%ebx
+    14bb:  call   *%r12
+    14be:  lea    0x1(%rbx),%edi
+    14c1:  mov    %eax,%ebp
+    14c3:  call   *%r12
+    14c6:  pop    %rbx
+    14c7:  add    %ebp,%eax
+    14c9:  pop    %rbp
+    14ca:  pop    %r12
+    14cc:  ret

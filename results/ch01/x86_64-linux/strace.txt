@@ -1,0 +1,14 @@
+$ strace -o log ./gate < guess.txt
+password: Wrong password.
+$ tail -6 log
+write(1, "password: ", 10)              = 10
+fstat(0, {st_mode=S_IFREG|0644, st_size=5, ...}) = 0
+read(0, "rose\n", 4096)                 = 5
+write(1, "Wrong password.\n", 16)       = 16
+exit_group(1)                           = ?
++++ exited with 1 +++
+$ grep -c socket log
+0
+$ grep openat log | grep -o '"/.*"'
+"/etc/ld.so.cache"
+"/lib/x86_64-linux-gnu/libc.so.6"

@@ -1,0 +1,7 @@
+# Lab 14.1: the load address of horn.bin
+#
+# horn.bin is the firmware of a fog horn, for the same board as lamp. Write
+# the address where its first byte belongs, such as 0x08010000. The checker
+# starts the image there in QEMU and sends it a signal.
+#
+# Check it with: make exercise CH=14 N=1

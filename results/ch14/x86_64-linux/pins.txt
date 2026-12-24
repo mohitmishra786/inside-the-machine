@@ -1,0 +1,10 @@
+$ python3 talk.py lamp.bin 0x8008000 A '!' -- -d unimp -D log
+lamp 2.1 ready
+A: .-
+lamp stops
+$ grep GPIOD log | grep -o 'offset.*value.*' | head -5
+offset 0x000, value 0x01000000)
+offset 0x018, value 0x00001000)
+offset 0x018, value 0x10000000)
+offset 0x018, value 0x00001000)
+offset 0x018, value 0x10000000)

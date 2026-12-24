@@ -1,0 +1,4 @@
+$ python3 unpack.py crate unpacked
+entry point 0x400640, wrote 596292 bytes
+$ ./unpacked 3
+crate 3 holds tin

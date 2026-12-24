@@ -1,0 +1,9 @@
+# Lab 8.2: harbour prints the depth of the water at the start and at the end.
+# In between something changes it. For the ports 8, 12 and 36 write
+#   PORT CALL FUNCTION
+# where CALL counts the calls of the function of lab 8.1 up to the first
+# change, and FUNCTION is the address of the function that makes the change,
+# such as 0x1234. Run: make exercise CH=08 N=2
+8 ? ?
+12 ? ?
+36 ? ?

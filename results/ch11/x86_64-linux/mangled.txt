@@ -1,0 +1,10 @@
+$ nm ledger | grep 6ledger
+0000000000008f00 t _ZN6ledger4main17hec0d5983dee46abbE
+0000000000008b50 t _ZN6ledger5apply17hd321ce25925a8a7eE
+0000000000008c10 t _ZN6ledger5parse17h560a642dc43f6f71E
+0000000000008ba0 t _ZN6ledger7comment17h7ec7eb95d23a6191E
+$ nm ledger | grep 6ledger | c++filt
+0000000000008f00 t ledger::main::hec0d5983dee46abb
+0000000000008b50 t ledger::apply::hd321ce25925a8a7e
+0000000000008c10 t ledger::parse::h560a642dc43f6f71
+0000000000008ba0 t ledger::comment::h7ec7eb95d23a6191

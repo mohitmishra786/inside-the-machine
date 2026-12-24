@@ -1,0 +1,8 @@
+$ strace -s 16 -o log -e openat,read,write ./kiosk < orders.txt > bill
+$ grep -vE 'CLOEXEC|ELF' log | fold -sw 70
+openat(AT_FDCWD, "kiosk.cfg", O_RDONLY) = -1 ENOENT (No such file or 
+directory)
+read(0, "opera 2 0\ncircus"..., 4096)   = 78
+read(0, "", 4096)                       = 0
+write(1, " 1  opera   2 at"..., 248)    = 248
++++ exited with 0 +++

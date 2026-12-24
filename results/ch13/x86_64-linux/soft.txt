@@ -1,0 +1,4 @@
+$ TOLL=0x1280 gdb -q -batch -x watched.py --args sentry sum
+sum    somebody is watching
+toll   190
+we stopped at 0x1280

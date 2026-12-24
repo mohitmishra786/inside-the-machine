@@ -1,0 +1,7 @@
+$ python3 base.py lamp.bin 0x8008000 | tail -6
+0x0800822c '-..-'
+0x08008234 '-.--'
+0x0800823c '--..'
+0x08008188 'lamp 2.1 ready\n'
+0x080081a0 'lamp stops\n'
+0x080084ec 'SOS'

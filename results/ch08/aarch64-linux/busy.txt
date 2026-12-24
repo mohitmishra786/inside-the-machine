@@ -1,0 +1,12 @@
+ c80:  ldp  w1, w2, [x0, #16]
+ c84:  cmp  w1, w2, lsl #1
+ c88:  b.ge  cac  // b.tcont
+ c8c:  ldr  w2, [x0, #12]
+ c90:  mov  w1, #0x6667
+ c94:  movk  w1, #0x6666, lsl #16
+ c98:  smull  x1, w2, w1
+ c9c:  asr  x1, x1, #34
+ ca0:  sub  w1, w1, w2, asr #31
+ ca4:  add  w1, w1, w2
+ ca8:  str  w1, [x0, #12]
+ cac:  ret

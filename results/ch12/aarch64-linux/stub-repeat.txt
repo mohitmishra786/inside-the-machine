@@ -1,0 +1,15 @@
+  4b0208:  ldurh  w4, [x1, #1]
+  4b020c:  mov  w6, w2
+  4b0210:  add  x1, x1, #0x3
+  4b0214:  mov  x7, x0
+  4b0218:  neg  w4, w4
+  4b021c:  sxtw  x4, w4
+  4b0220:  ldrb  w8, [x7, x4]
+  4b0224:  sub  w6, w6, #0x1
+  4b0228:  strb  w8, [x7], #1
+  4b022c:  cmp  w6, #0x7c
+  4b0230:  b.ne  0x4b0220  // b.any
+  4b0234:  sub  w2, w2, #0x7d
+  4b0238:  add  x0, x0, #0x1
+  4b023c:  add  x0, x2, x0
+  4b0240:  b  0x4b0180

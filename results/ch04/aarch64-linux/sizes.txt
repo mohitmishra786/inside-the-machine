@@ -1,0 +1,9 @@
+function     -O0   -O2
+clamp         12     3
+refill        19     7
+count         27    14
+price         40     8
+apply         65    34
+worth         22     8
+count_of      14     4
+twice         17    15

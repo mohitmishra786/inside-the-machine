@@ -1,0 +1,22 @@
+   0:  sub  sp, sp, #0x20
+   4:  mov  w0, #0x9
+   8:  mov  w1, #0x8
+   c:  fmov  d0, #5.000000000000000000e-01
+  10:  mov  w7, #0x7
+  14:  mov  w6, #0x6
+  18:  stp  x29, x30, [sp, #16]
+  1c:  add  x29, sp, #0x10
+  20:  mov  w5, #0x5
+  24:  mov  w4, #0x4
+  28:  mov  x3, #0x3
+  2c:  strb  w1, [sp]
+  30:  mov  w2, #0x2
+  34:  strb  w0, [sp, #8]
+  38:  adrp  x1, 0 <call_mixed>
+  3c:  mov  w0, #0x1
+  40:  add  x1, x1, #0x0
+  44:  bl  0 <mixed>
+  48:  add  w0, w0, #0x1
+  4c:  ldp  x29, x30, [sp, #16]
+  50:  add  sp, sp, #0x20
+  54:  ret

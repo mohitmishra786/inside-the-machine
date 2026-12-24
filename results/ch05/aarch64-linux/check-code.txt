@@ -1,0 +1,30 @@
+     fc0:  sub  sp, sp, #0x730
+     fc4:  stp  x29, x30, [sp]
+     fc8:  mov  x29, sp
+     fcc:  ldr  x1, [x0]
+     fd0:  str  x19, [sp, #16]
+     fd4:  add  x19, sp, #0x20
+     fd8:  mov  x0, x19
+     fdc:  bl  1200
+     fe0:  mov  x0, x19
+     fe4:  bl  15a0
+     fe8:  ldr  w1, [sp, #1832]
+     fec:  cmp  w1, w0
+     ff0:  b.eq  1018  // b.none
+     ff4:  mov  w2, w0
+     ff8:  adrp  x0, 1000
+     ffc:  add  x0, x0, #0x6f0
+    1000:  bl  bf0
+    1004:  ldr  x19, [sp, #16]
+    1008:  mov  w0, #0x1
+    100c:  ldp  x29, x30, [sp]
+    1010:  add  sp, sp, #0x730
+    1014:  ret
+    1018:  adrp  x0, 1000
+    101c:  add  x0, x0, #0x728
+    1020:  bl  b90
+    1024:  ldr  x19, [sp, #16]
+    1028:  mov  w0, #0x0
+    102c:  ldp  x29, x30, [sp]
+    1030:  add  sp, sp, #0x730
+    1034:  ret

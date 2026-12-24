@@ -1,0 +1,20 @@
+ 8a0:  bl  820 <strcspn@plt>
+ 8a4:  mov  x1, x0
+ 8a8:  mov  x0, x19
+ 8ac:  strb  wzr, [x19, x1]
+ 8b0:  bl  a40 <accepts>
+ 8b4:  cbz  w0, 8d4 <main+0x94>
+ 8b8:  adrp  x0, 0 <_init-0x760>
+ 8bc:  add  x0, x0, #0xab0
+ 8c0:  bl  7e0 <puts@plt>
+ 8c4:  mov  w0, #0x0  // #0
+ 8c8:  ldr  x19, [sp, #16]
+ 8cc:  ldp  x29, x30, [sp], #96
+ 8d0:  ret
+ 8d4:  adrp  x0, 0 <_init-0x760>
+ 8d8:  add  x0, x0, #0xaa0
+ 8dc:  bl  7e0 <puts@plt>
+ 8e0:  mov  w0, #0x1  // #1
+ 8e4:  b  8c8 <main+0x88>
+ 8e8:  mov  w0, #0x2  // #2
+ 8ec:  b  8c8 <main+0x88>

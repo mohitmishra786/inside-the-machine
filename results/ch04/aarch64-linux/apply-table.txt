@@ -1,0 +1,13 @@
+case    entry   target  first instruction
+   0        0    0xa28  add x0, x1, x2
+   1        2    0xa30  sub x0, x1, x2
+   2        4    0xa38  mul x0, x1, x2
+   3        6    0xa40  and x0, x1, x2
+   4        8    0xa48  orr x0, x1, x2
+   5       10    0xa50  eor x0, x1, x2
+   6       12    0xa58  mvn x0, x1
+   7       -8    0xa08  mov x0, #0x0
+   8       14    0xa60  neg x0, x1
+   9       16    0xa68  cmp x1, x2
+  10       19    0xa74  cmp x1, x2
+  11       22    0xa80  add x0, x2, x1, lsl #3

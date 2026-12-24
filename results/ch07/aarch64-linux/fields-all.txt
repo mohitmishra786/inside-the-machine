@@ -1,0 +1,9 @@
+$ python3 fields.py roster 0xd64 0xda8
+offset size  access        at  instruction
+  0x14    2  read         d70  ldrh w2, [x0, #20]
+  0x14    2  write        d8c  strh w3, [x0, #20]
+  0x16    1  write        da0  strb w1, [x0, #22]
+  0x18    8  read         da8  ldp d30, d31, [x0, #24]
+  0x20    8  read         da8  ldp d30, d31, [x0, #24]
+  0x28    8  read         d64  ldr d30, [x0, #40]
+  0x28    8  write        d90  str d0, [x0, #40]

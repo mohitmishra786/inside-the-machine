@@ -1,0 +1,26 @@
+# latch, the second program of chapter 1: an encoded password.
+
+chapters = ["01"]
+
+[build]
+systems = ["linux", "macos", "windows"]
+sources = ["../../gate/src/main.c", "check.c"]
+
+[facts]
+password = "marigold-72"
+
+[[run]]
+args = []
+input = "marigold-72\n"
+output = "password: The gate is open.\n"
+status = 0
+
+[[run]]
+args = []
+input = "rose\n"
+output = "password: Wrong password.\n"
+status = 1
+
+[[run]]
+args = []
+status = 2

@@ -1,0 +1,5 @@
+$ ./skylog 3.sky | head -4
+2026-04-30 00:30  Quarry     -8.5 C  wind 22  cloud 1
+2026-04-30 02:00  Mill       -5.0 C  wind 27  cloud 6
+2026-04-30 03:20  Ridge       2.7 C  wind 11  cloud 7
+2026-04-30 04:35  Lookout    26.0 C  wind 12  cloud 2

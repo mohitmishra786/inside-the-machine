@@ -1,0 +1,2 @@
+$ python3 prove.py vault.stripped 0x400880
+equal for every one of the 4,294,967,296 inputs

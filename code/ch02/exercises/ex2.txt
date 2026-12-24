@@ -1,0 +1,8 @@
+# Lab 2.2: write the options for "docker run --rm ... inside-the-machine:lab".
+# The program inside may
+#   - use no network,
+#   - have no capabilities and gain no new privileges,
+#   - read the project at /book, but not write to it,
+#   - start 256 processes at most and use 512 MB of memory at most.
+# These options give it far too much. Run: make exercise CH=02 N=2
+-v "$PWD:/book"

@@ -1,0 +1,9 @@
+$ nm -u tally.mac
+nm: tally.mac: file format not recognized
+$ strings tally.mac | grep -E '^(_fread|_printf|/usr)'
+/usr/lib/dyld
+/usr/lib/libSystem.B.dylib
+_fread
+_printf
+_fread
+_printf

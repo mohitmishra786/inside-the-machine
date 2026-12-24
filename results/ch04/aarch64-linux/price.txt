@@ -1,0 +1,8 @@
+ 9e0:  cmp  w0, #0x4
+ 9e4:  b.hi  9f8 <price+0x18>
+ 9e8:  adrp  x1, 0 <_init-0x5d0>
+ 9ec:  add  x1, x1, #0xb68
+ 9f0:  ldr  w0, [x1, w0, uxtw #2]
+ 9f4:  ret
+ 9f8:  mov  w0, #0x0
+ 9fc:  ret

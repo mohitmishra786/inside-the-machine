@@ -1,0 +1,9 @@
+    1660:  ldrb  w2, [x1]
+    1664:  cbz  w2, 1680
+    1668:  mov  w3, #0x193
+    166c:  movk  w3, #0x100, lsl #16
+    1670:  eor  w0, w2, w0
+    1674:  ldrb  w2, [x1, #1]!
+    1678:  mul  w0, w0, w3
+    167c:  cbnz  w2, 1670
+    1680:  ret

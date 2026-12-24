@@ -1,0 +1,3 @@
+  4b0160:  call   0x4b0169
+  4b0165:  xor    %edx,%edx
+  4b0167:  jmp    *%rax

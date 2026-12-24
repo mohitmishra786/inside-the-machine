@@ -1,0 +1,24 @@
+    1194:  push   %rbp
+    1195:  mov    %rsp,%rbp
+    1198:  mov    %rdi,-0x18(%rbp)
+    119c:  mov    %esi,%eax
+    119e:  mov    %edx,-0x20(%rbp)
+    11a1:  mov    %al,-0x1c(%rbp)
+    11a4:  movl   $0x0,-0x4(%rbp)
+    11ab:  movl   $0x0,-0x8(%rbp)
+    11b2:  jmp    11d1 <count+0x3d>
+    11b4:  mov    -0x8(%rbp),%eax
+    11b7:  movslq %eax,%rdx
+    11ba:  mov    -0x18(%rbp),%rax
+    11be:  add    %rdx,%rax
+    11c1:  movzbl (%rax),%eax
+    11c4:  cmp    %al,-0x1c(%rbp)
+    11c7:  jne    11cd <count+0x39>
+    11c9:  addl   $0x1,-0x4(%rbp)
+    11cd:  addl   $0x1,-0x8(%rbp)
+    11d1:  mov    -0x8(%rbp),%eax
+    11d4:  cmp    -0x20(%rbp),%eax
+    11d7:  jl     11b4 <count+0x20>
+    11d9:  mov    -0x4(%rbp),%eax
+    11dc:  pop    %rbp
+    11dd:  ret

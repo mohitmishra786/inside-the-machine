@@ -1,0 +1,6 @@
+$ ./crate 3
+crate 3 holds tin
+$ ls -l crate | awk '{print $5}'
+434671
+$ objdump -d crate | grep -c call
+0

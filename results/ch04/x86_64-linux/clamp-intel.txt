@@ -1,0 +1,4 @@
+    1320:  cmp    edi,esi
+    1322:  mov    eax,esi
+    1324:  cmovle eax,edi
+    1327:  ret

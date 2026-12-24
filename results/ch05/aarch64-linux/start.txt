@@ -1,0 +1,13 @@
+     d00:  bti  c
+     d04:  mov  x29, #0x0
+     d08:  mov  x30, #0x0
+     d0c:  mov  x5, x0
+     d10:  ldr  x1, [sp]
+     d14:  add  x2, sp, #0x8
+     d18:  mov  x6, sp
+     d1c:  adrp  x0, 1f000
+     d20:  ldr  x0, [x0, #4056]
+     d24:  mov  x3, #0x0
+     d28:  mov  x4, #0x0
+     d2c:  bl  b00
+     d30:  bl  b80

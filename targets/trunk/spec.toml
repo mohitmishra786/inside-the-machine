@@ -1,0 +1,22 @@
+# trunk, the packed program of the labs of chapter 12.
+
+chapters = ["12"]
+
+[build]
+systems = ["linux"]
+
+[[build.variant]]
+name = ""
+
+[[build.variant]]
+name = ".packed"
+
+[[run]]
+args = ["3"]
+output = "trunk 3 holds a clock\n"
+status = 0
+
+[[run]]
+args = []
+output = ""
+status = 2

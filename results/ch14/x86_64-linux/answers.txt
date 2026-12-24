@@ -1,0 +1,19 @@
+080082ac T blink
+080082ec T main
+080083ac T stuck
+080083b0 T tick
+080083c0 T reset
+0800842c T start_board
+08008480 T send
+08008490 T say
+080084ac T receive
+080084c0 T wait
+080084dc T restart
+080084ec D load_start
+20000000 D data_start
+20000000 d word
+20000014 D data_end
+0x0800c600  15 words point to a text
+0x40011000  USART1
+0x40020800  GPIOC
+0x40023000  CRC

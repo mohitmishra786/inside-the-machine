@@ -1,0 +1,12 @@
+ bc0:  ldrb  w1, [x0]
+ bc4:  mov  x2, x0
+ bc8:  mov  w0, #0x9dc5
+ bcc:  movk  w0, #0x811c, lsl #16
+ bd0:  cbz  w1, bf0
+ bd4:  mov  w3, #0x193
+ bd8:  movk  w3, #0x100, lsl #16
+ be0:  eor  w0, w1, w0
+ be4:  ldrb  w1, [x2, #1]!
+ be8:  mul  w0, w0, w3
+ bec:  cbnz  w1, be0
+ bf0:  ret

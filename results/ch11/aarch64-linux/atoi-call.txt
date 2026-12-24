@@ -1,0 +1,4 @@
+   a1484:  bl  0x82bd0
+   a1488:  cbnz  x1, 0xa14a4
+   a148c:  mov  x1, x0
+   a1490:  add  x0, sp, #0x30

@@ -1,0 +1,8 @@
+    126c:  cvtsi2sdl 0xc(%r13),%xmm0
+    1272:  divsd  0xdde(%rip),%xmm0        # 2058
+    127a:  call   1050
+    127f:  mov    0x18(%rsp),%eax
+    1283:  mov    %r13,%rdi
+    1286:  add    %eax,0x14(%r13)
+    128a:  call   *0x18(%r13)
+    128e:  jmp    1215

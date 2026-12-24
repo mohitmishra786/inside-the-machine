@@ -1,0 +1,24 @@
+    1430:  push   %rbx
+    1431:  sub    $0x710,%rsp
+    1438:  mov    (%rdi),%rsi
+    143b:  mov    %rsp,%rdi
+    143e:  call   1600
+    1443:  mov    %rsp,%rdi
+    1446:  call   19c0
+    144b:  mov    0x708(%rsp),%esi
+    1452:  cmp    %eax,%esi
+    1454:  je     1478
+    1456:  mov    %eax,%edx
+    1458:  lea    0xcc9(%rip),%rdi        # 2128
+    145f:  xor    %eax,%eax
+    1461:  call   1080
+    1466:  add    $0x710,%rsp
+    146d:  mov    $0x1,%eax
+    1472:  pop    %rbx
+    1473:  ret
+    1478:  lea    0xbb9(%rip),%rdi        # 2038
+    147f:  call   1040
+    1484:  add    $0x710,%rsp
+    148b:  xor    %eax,%eax
+    148d:  pop    %rbx
+    148e:  ret

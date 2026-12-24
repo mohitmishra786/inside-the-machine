@@ -1,0 +1,12 @@
+$ nm -D --undefined-only gate
+                 w _ITM_deregisterTMCloneTable
+                 w _ITM_registerTMCloneTable
+                 w __cxa_finalize@GLIBC_2.2.5
+                 w __gmon_start__
+                 U __libc_start_main@GLIBC_2.34
+                 U fflush@GLIBC_2.2.5
+                 U fgets@GLIBC_2.2.5
+                 U fwrite@GLIBC_2.2.5
+                 U puts@GLIBC_2.2.5
+                 U strcmp@GLIBC_2.2.5
+                 U strcspn@GLIBC_2.2.5

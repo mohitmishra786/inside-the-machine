@@ -1,0 +1,9 @@
+ 880:  cmp  w0, #0xf
+ 884:  b.gt  89c <first+0x1c>
+ 888:  adrp  x1, 0 <_init-0x610>
+ 88c:  add  x1, x1, #0x910
+ 890:  add  x0, x1, w0, sxtw
+ 894:  ldrb  w0, [x0, #4]
+ 898:  ret
+ 89c:  mov  w0, #0x0
+ 8a0:  ret

@@ -1,0 +1,10 @@
+ a00:  cmp  w0, #0xb
+ a04:  b.ls  a10 <apply+0x10>
+ a08:  mov  x0, #0x0
+ a0c:  ret
+ a10:  adrp  x3, 0 <_init-0x5d0>
+ a14:  add  x3, x3, #0xb58
+ a18:  ldrb  w3, [x3, w0, uxtw]
+ a1c:  adr  x0, a28 <apply+0x28>
+ a20:  add  x3, x0, w3, sxtb #2
+ a24:  br  x3

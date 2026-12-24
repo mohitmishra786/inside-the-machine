@@ -1,0 +1,7 @@
+$ readelf -d tally | grep NEEDED
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+$ nm -D --undefined-only tally | grep GLIBC
+                 w __cxa_finalize@GLIBC_2.2.5
+                 U __libc_start_main@GLIBC_2.34
+                 U fread@GLIBC_2.2.5
+                 U printf@GLIBC_2.2.5

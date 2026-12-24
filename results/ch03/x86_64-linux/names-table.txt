@@ -1,0 +1,8 @@
+$ nm tally | grep -w names
+0000000000003dc0 d names
+$ objdump -s -j .data.rel.ro tally | tail -2
+ 3dc0 0d200000 00000000 13200000 00000000  . ....... ......
+ 3dd0 19200000 00000000                    . ......        
+$ objdump -s -j .rodata tally | tail -2
+ 2000 01000200 252d2a73 256c750a 006c696e  ....%-*s%lu..lin
+ 2010 65730077 6f726473 00627974 657300    es.words.bytes. 

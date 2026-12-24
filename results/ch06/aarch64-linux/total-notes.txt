@@ -1,0 +1,26 @@
+/* Every seventh day is one seventh cheaper. */
+
+uint total(reading *first)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+  
+  uVar2 = 0;
+  for (; first != (reading *)0x0; first = first->next) {
+    uVar1 = first->end - first->start;
+    uVar3 = (rates[(int)(first->kind & 3)] * uVar1) / 10;
+    uVar4 = uVar3 + uVar1 * -3 + 3000;
+    if (uVar1 < 0x3e9) {
+      uVar4 = uVar3;
+    }
+    if ((ushort)(first->day * 0x6db7) < 0x2493) {
+      uVar4 = uVar4 - uVar4 / 7;
+    }
+    first->cents = uVar4;
+    uVar2 = uVar2 + uVar4;
+  }
+  return uVar2;
+}

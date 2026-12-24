@@ -1,0 +1,48 @@
+  4b0160:  call   0x4b0169
+  4b0165:  xor    %edx,%edx
+  4b0167:  jmp    *%rax
+  4b0169:  mov    0xa0(%rip),%rax        # 0x4b0210
+  4b0170:  mov    0xa1(%rip),%r9        # 0x4b0218
+  4b0177:  lea    0xba(%rip),%rdx        # 0x4b0238
+  4b017e:  add    %rax,%r9
+  4b0181:  cmp    %r9,%rax
+  4b0184:  jae    0x4b01ea
+  4b0186:  movzbl (%rdx),%r8d
+  4b018a:  mov    %r8,%rcx
+  4b018d:  test   %r8b,%r8b
+  4b0190:  js     0x4b01ae
+  4b0192:  lea    0x1(%rdx),%rdi
+  4b0196:  xor    %esi,%esi
+  4b0198:  mov    0x1(%rdx,%rsi,1),%r8b
+  4b019d:  mov    %r8b,(%rax,%rsi,1)
+  4b01a1:  mov    %rsi,%r8
+  4b01a4:  inc    %rsi
+  4b01a7:  cmp    %rcx,%r8
+  4b01aa:  jne    0x4b0198
+  4b01ac:  jmp    0x4b01de
+  4b01ae:  movzwl 0x1(%rdx),%ecx
+  4b01b2:  mov    %r8d,%edi
+  4b01b5:  add    $0x3,%rdx
+  4b01b9:  mov    %rax,%rsi
+  4b01bc:  neg    %ecx
+  4b01be:  movslq %ecx,%rcx
+  4b01c1:  mov    (%rsi,%rcx,1),%r10b
+  4b01c5:  dec    %edi
+  4b01c7:  inc    %rsi
+  4b01ca:  mov    %r10b,-0x1(%rsi)
+  4b01ce:  cmp    $0x7c,%edi
+  4b01d1:  jne    0x4b01c1
+  4b01d3:  lea    -0x7d(%r8),%ecx
+  4b01d7:  lea    0x1(%rax,%rcx,1),%rax
+  4b01dc:  jmp    0x4b0181
+  4b01de:  lea    0x1(%rax,%rcx,1),%rax
+  4b01e3:  lea    0x1(%rdi,%rcx,1),%rdx
+  4b01e8:  jmp    0x4b0181
+  4b01ea:  mov    $0xa,%eax
+  4b01ef:  mov    0x2a(%rip),%rdi        # 0x4b0220
+  4b01f6:  mov    $0x5,%edx
+  4b01fb:  mov    0x26(%rip),%rsi        # 0x4b0228
+  4b0202:  syscall
+  4b0204:  mov    0x25(%rip),%rax        # 0x4b0230
+  4b020b:  ret
+  4b020c:  nopl   0x0(%rax)

@@ -1,0 +1,2 @@
+$ python3 signs.py sentry
+sentry: reads its status, calls ptrace, reads its code

@@ -1,0 +1,29 @@
+int FUN_00101470(long param_1)
+
+{
+  int iVar1;
+  ulong uVar2;
+  uint uVar3;
+  int iVar4;
+  int iVar5;
+  
+  iVar4 = 0;
+  for (; param_1 != 0; param_1 = *(long *)(param_1 + 0x20)) {
+    uVar3 = *(int *)(param_1 + 0x10) - *(int *)(param_1 + 0xc);
+    uVar2 = (ulong)(*(ushort *)
+                     (&DAT_001020a8 +
+                     (ulong)(*(ushort *)(param_1 + 0x14) & 3) * 2) *
+                   uVar3) / 10;
+    if (1000 < uVar3) {
+      uVar2 = (ulong)((int)uVar2 + uVar3 * -3 + 3000);
+    }
+    iVar1 = (int)uVar2;
+    if ((ushort)(*(short *)(param_1 + 0x16) * 0x6db7) < 0x2493) {
+      iVar5 = (int)(uVar2 * 0x24924925 >> 0x20);
+      iVar1 = iVar1 - (((uint)(iVar1 - iVar5) >> 1) + iVar5 >> 2);
+    }
+    *(int *)(param_1 + 0x18) = iVar1;
+    iVar4 = iVar4 + iVar1;
+  }
+  return iVar4;
+}

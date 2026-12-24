@@ -1,0 +1,3 @@
+$ gdb -q -batch -ex run ./postcard 2>&1 | grep random | fold -sw70
+warning: Error disabling address space randomization: Operation not 
+permitted

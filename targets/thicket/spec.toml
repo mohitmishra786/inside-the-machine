@@ -1,0 +1,27 @@
+# thicket, the checker of chapter 15 that makes the paths explode.
+
+chapters = ["15"]
+
+[build]
+systems = ["linux"]
+sources = ["thicket.c"]
+
+[[build.variant]]
+name = ""
+# Without the last two options GCC may replace the branch by a conditional
+# move, and then there is only one path.
+flags = ["-O1", "-no-pie", "-fno-pic", "-fno-if-conversion", "-fno-if-conversion2"]
+
+[[run]]
+args = ["00000000"]
+output = "the charm holds\n"
+status = 0
+
+[[run]]
+args = ["11111111"]
+output = "the charm fades\n"
+status = 1
+
+[[run]]
+args = []
+status = 2

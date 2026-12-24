@@ -1,0 +1,11 @@
+    9240:  push   %rax
+    9241:  mov    %rsi,%rcx
+    9244:  movslq %edi,%rdx
+    9247:  lea    -0x34e(%rip),%rax        # 8f00
+    924e:  mov    %rax,(%rsp)
+    9252:  lea    0x5453f(%rip),%rsi        # 5d798
+    9259:  mov    %rsp,%rdi
+    925c:  xor    %r8d,%r8d
+    925f:  call   *0x57b0b(%rip)        # 60d70
+    9265:  pop    %rcx
+    9266:  ret

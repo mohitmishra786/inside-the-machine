@@ -1,0 +1,66 @@
+  4b0160:  bl  0x4b0170
+  4b0164:  mov  x16, x0
+  4b0168:  mov  x0, xzr
+  4b016c:  br  x16
+  4b0170:  adr  x3, 0x4b0268
+  4b0174:  adr  x1, 0x4b0290
+  4b0178:  ldp  x0, x5, [x3]
+  4b017c:  add  x5, x0, x5
+  4b0180:  cmp  x5, x0
+  4b0184:  b.hi  0x4b01cc  // b.pmore
+  4b0188:  ldp  x6, x5, [x3, #16]
+  4b018c:  mov  x2, #0x5
+  4b0190:  mov  x8, #0xe2
+  4b0194:  mov  x4, #0x0
+  4b0198:  mov  x0, x6
+  4b019c:  mov  x1, x5
+  4b01a0:  cmp  x5, x4
+  4b01a4:  b.hi  0x4b0244  // b.pmore
+  4b01a8:  dsb  ish
+  4b01ac:  mov  x4, #0x0
+  4b01b0:  cmp  x5, x4
+  4b01b4:  b.hi  0x4b0254  // b.pmore
+  4b01b8:  dsb  ish
+  4b01bc:  isb
+  4b01c0:  svc  #0x0
+  4b01c4:  ldr  x0, [x3, #32]
+  4b01c8:  ret
+  4b01cc:  ldrb  w2, [x1]
+  4b01d0:  cmp  w2, #0x7f
+  4b01d4:  b.hi  0x4b0208  // b.pmore
+  4b01d8:  add  x1, x1, #0x1
+  4b01dc:  mov  x4, #0x0
+  4b01e0:  ldrb  w6, [x1, x4]
+  4b01e4:  cmp  x4, x2
+  4b01e8:  strb  w6, [x0, x4]
+  4b01ec:  add  x4, x4, #0x1
+  4b01f0:  b.ne  0x4b01e0  // b.any
+  4b01f4:  add  x0, x0, #0x1
+  4b01f8:  add  x1, x1, x2
+  4b01fc:  add  x0, x0, x2
+  4b0200:  add  x1, x1, #0x1
+  4b0204:  b  0x4b0180
+  4b0208:  ldurh  w4, [x1, #1]
+  4b020c:  mov  w6, w2
+  4b0210:  add  x1, x1, #0x3
+  4b0214:  mov  x7, x0
+  4b0218:  neg  w4, w4
+  4b021c:  sxtw  x4, w4
+  4b0220:  ldrb  w8, [x7, x4]
+  4b0224:  sub  w6, w6, #0x1
+  4b0228:  strb  w8, [x7], #1
+  4b022c:  cmp  w6, #0x7c
+  4b0230:  b.ne  0x4b0220  // b.any
+  4b0234:  sub  w2, w2, #0x7d
+  4b0238:  add  x0, x0, #0x1
+  4b023c:  add  x0, x2, x0
+  4b0240:  b  0x4b0180
+  4b0244:  add  x7, x6, x4
+  4b0248:  dc  cvau, x7
+  4b024c:  add  x4, x4, #0x10
+  4b0250:  b  0x4b01a0
+  4b0254:  add  x7, x6, x4
+  4b0258:  ic  ivau, x7
+  4b025c:  add  x4, x4, #0x10
+  4b0260:  b  0x4b01b0
+  4b0264:  udf  #0

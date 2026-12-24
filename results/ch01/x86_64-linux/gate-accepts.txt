@@ -1,0 +1,9 @@
+0000000000001230 <accepts>:
+    1230:  sub    $0x8,%rsp
+    1234:  lea    0xdf9(%rip),%rsi  # 2034 <_IO_stdin_used+0x34>
+    123b:  call   1060 <strcmp@plt>
+    1240:  test   %eax,%eax
+    1242:  sete   %al
+    1245:  add    $0x8,%rsp
+    1249:  movzbl %al,%eax
+    124c:  ret

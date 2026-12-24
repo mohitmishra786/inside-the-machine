@@ -1,0 +1,3 @@
+4447 signatures, 1002 function starts
+105 starts have one name, 23 have several, 874 have none
+0 starts have only wrong names

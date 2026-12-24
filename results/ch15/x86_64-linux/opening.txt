@@ -1,0 +1,6 @@
+$ ./vault.stripped sesame
+the vault stays shut
+$ strings vault.stripped | grep -E 'vault|CODE'
+usage: vault CODE
+the vault opens
+the vault stays shut

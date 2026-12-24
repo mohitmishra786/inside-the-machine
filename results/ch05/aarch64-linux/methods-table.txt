@@ -1,0 +1,6 @@
+method      found  right  missed  wrong
+prologues       7      5      14      2
+calls           8      8      11      0
+unwind         17     17       2      0
+pointers        9      9      10      0
+combined       19     19       0      0

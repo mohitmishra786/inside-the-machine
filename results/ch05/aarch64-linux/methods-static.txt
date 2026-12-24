@@ -1,0 +1,8 @@
+1002 functions in .text
+
+method      found  right  missed  wrong
+prologues     513      5     997    508
+calls         621    621     381      0
+unwind        999    999       3      0
+pointers       80     80     922      0
+combined     1002   1002       0      0

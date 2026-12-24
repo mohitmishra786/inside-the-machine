@@ -1,0 +1,4 @@
+$ python3 gofuncs.py ferry main.
+0xa1270  line 17   main.(*deck).load
+0xa1350  line 29   main.report
+0xa13f0  line 34   main.main

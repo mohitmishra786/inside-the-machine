@@ -1,0 +1,10 @@
+$ cat stock.txt
+depot 1
+bolt 40
+nut 12
+seal 3409fba0
+$ sed -i 's/^bolt 40/bolt 90/' stock.txt
+$ ./depot check stock.txt
+seal broken: file says 3409fba0, contents give b7c42255
+$ gdb -q -batch -ex 'break main' ./depot
+Function "main" not defined.

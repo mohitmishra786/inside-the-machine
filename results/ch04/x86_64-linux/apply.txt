@@ -1,0 +1,42 @@
+    13a0:  cmp    $0xb,%edi
+    13a3:  ja     1460 <apply+0xc0>
+    13a9:  lea    0xc60(%rip),%rcx        # 2010 <_IO_stdin_used+0x10>
+    13b0:  mov    %edi,%edi
+    13b2:  movslq (%rcx,%rdi,4),%rax
+    13b6:  add    %rcx,%rax
+    13b9:  jmp    *%rax
+    13c0:  lea    (%rdx,%rsi,8),%rax
+    13c4:  ret
+    13c8:  lea    (%rsi,%rdx,1),%rax
+    13cc:  ret
+    13d0:  mov    %rsi,%rax
+    13d3:  sub    %rdx,%rax
+    13d6:  ret
+    13e0:  mov    %rsi,%rax
+    13e3:  imul   %rdx,%rax
+    13e7:  ret
+    13f0:  mov    %rsi,%rax
+    13f3:  and    %rdx,%rax
+    13f6:  ret
+    1400:  mov    %rsi,%rax
+    1403:  or     %rdx,%rax
+    1406:  ret
+    1410:  mov    %rsi,%rax
+    1413:  xor    %rdx,%rax
+    1416:  ret
+    1420:  mov    %rsi,%rax
+    1423:  not    %rax
+    1426:  ret
+    1430:  mov    %rsi,%rax
+    1433:  neg    %rax
+    1436:  ret
+    1440:  xor    %eax,%eax
+    1442:  cmp    %rdx,%rsi
+    1445:  setg   %al
+    1448:  ret
+    1450:  xor    %eax,%eax
+    1452:  cmp    %rdx,%rsi
+    1455:  sete   %al
+    1458:  ret
+    1460:  xor    %eax,%eax
+    1462:  ret

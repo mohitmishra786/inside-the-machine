@@ -1,0 +1,7 @@
+    1380:  xor    %eax,%eax
+    1382:  cmp    $0x4,%edi
+    1385:  ja     1393 <price+0x13>
+    1387:  mov    %edi,%edi
+    1389:  lea    0xcb0(%rip),%rax        # 2040 <CSWTCH.4>
+    1390:  mov    (%rax,%rdi,4),%eax
+    1393:  ret

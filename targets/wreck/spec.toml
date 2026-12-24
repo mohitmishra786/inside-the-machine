@@ -1,0 +1,7 @@
+# wreck, the target of lab 3.1: tally with a damaged ELF header.
+# build.py holds the answer.
+
+chapters = ["03"]
+
+[build]
+systems = ["linux"]

@@ -1,0 +1,6 @@
+CPU       Apple M1 (Virtual)
+system    macOS 15.8.3
+compiler  Apple clang version 17.0.0 (clang-1700.0.13.5)
+flags     see spec.toml of each target
+commit    22ba9844667a13b7fbf83c0e70f41b9bba68b352
+date      2026-12-23T23:29Z

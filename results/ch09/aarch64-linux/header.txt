@@ -1,0 +1,40 @@
+ 8c0:  stp  x29, x30, [sp, #-144]!
+ 8c4:  mov  x29, sp
+ 8c8:  cmp  w0, #0x2
+ 8cc:  b.ne  b48  // b.any
+ 8d0:  stp  x21, x22, [sp, #32]
+ 8d4:  ldr  x0, [x1, #8]
+ 8d8:  adrp  x1, 0
+ 8dc:  add  x1, x1, #0xd38
+ 8e0:  bl  820
+ 8e4:  stp  x19, x20, [sp, #16]
+ 8e8:  mov  x21, x0
+ 8ec:  cbz  x0, b30
+ 8f0:  mov  x3, x21
+ 8f4:  adrp  x19, 20000
+ 8f8:  mov  x2, #0x10000
+ 8fc:  add  x20, x19, #0x80
+ 900:  mov  x1, #0x1
+ 904:  mov  x0, x20
+ 908:  stp  x27, x28, [sp, #80]
+ 90c:  bl  860
+ 910:  mov  x27, x0
+ 914:  mov  x0, x21
+ 918:  bl  810
+ 91c:  cmp  x27, #0x13
+ 920:  b.ls  b1c  // b.plast
+ 924:  ldr  w1, [x19, #128]
+ 928:  mov  w0, #0x4b53
+ 92c:  movk  w0, #0x3159, lsl #16
+ 930:  cmp  w1, w0
+ 934:  b.ne  b1c  // b.any
+ 938:  ldrh  w0, [x20, #4]
+ 93c:  ldr  w6, [x20, #8]
+ 940:  ldrh  w21, [x20, #6]
+ 944:  lsl  w0, w0, #3
+ 948:  add  w0, w0, #0x14
+ 94c:  cmp  w6, w0
+ 950:  b.ne  b08  // b.any
+ 954:  mov  w6, w6
+ 958:  cmp  x27, x6
+ 95c:  b.cc  b08  // b.lo, b.ul, b.last

@@ -1,0 +1,16 @@
+$ objcopy --strip-section-headers tally bare
+$ echo one two | ./bare
+lines   1
+words   2
+bytes   8
+$ readelf -S bare
+
+There are no sections in this file.
+$ objdump -d bare
+
+bare:     file format elf64-x86-64
+
+$ ./headers bare | head -3
+ELF, machine 0x3e, entry 0x11d0 (address)
+range            file at      size     memory at        size  may
+LOAD                   0     0x6e0             0       0x6e0  r--

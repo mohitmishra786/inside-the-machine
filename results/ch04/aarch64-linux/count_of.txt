@@ -1,0 +1,4 @@
+ ac0:  mov  w2, #0x18
+ ac4:  smaddl  x1, w1, w2, x0
+ ac8:  ldr  w0, [x1, #4]
+ acc:  ret

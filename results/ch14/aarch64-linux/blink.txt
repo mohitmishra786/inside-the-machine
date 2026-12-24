@@ -1,0 +1,25 @@
+ 80082ac:  push  {r3, r4, r5, r6, r7, lr}
+ 80082ae:  ldrb  r3, [r0, #0]
+ 80082b0:  cbz  r3, 0x80082e4
+ 80082b2:  ldr  r5, [pc, #52]  @ (0x80082e8)
+ 80082b4:  mov  r4, r0
+ 80082b6:  mov.w  r7, #4096  @ 0x1000
+ 80082ba:  mov.w  r6, #268435456  @ 0x10000000
+ 80082be:  str  r7, [r5, #24]
+ 80082c0:  ldrb  r3, [r4, #0]
+ 80082c2:  cmp  r3, #45  @ 0x2d
+ 80082c4:  ite  ne
+ 80082c6:  movne  r0, #3
+ 80082c8:  moveq  r0, #9
+ 80082ca:  bl  0x80084c0
+ 80082ce:  movs  r0, #3
+ 80082d0:  str  r6, [r5, #24]
+ 80082d2:  bl  0x80084c0
+ 80082d6:  ldrb  r0, [r4, #0]
+ 80082d8:  bl  0x8008480
+ 80082dc:  ldrb.w  r3, [r4, #1]!
+ 80082e0:  cmp  r3, #0
+ 80082e2:  bne.n  0x80082be
+ 80082e4:  pop  {r3, r4, r5, r6, r7, pc}
+ 80082e8:  lsrs  r0, r0, #16
+ 80082ea:  ands  r2, r0

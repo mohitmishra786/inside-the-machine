@@ -1,0 +1,6 @@
+$ ./wide tulip-4471
+open
+$ strings wide | grep -c tulip
+0
+$ strings -e l wide
+tulip-4471

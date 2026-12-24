@@ -1,0 +1,3 @@
+      iVar3 = __isoc99_fscanf(pFVar5,"%11s %hu %hu %u %u",pvVar6,
+                              (long)pvVar6 + 0x14,(long)pvVar6 + 0x16,
+                              (long)pvVar6 + 0xc);

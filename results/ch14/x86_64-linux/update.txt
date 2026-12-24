@@ -1,0 +1,5 @@
+$ file lamp.update
+lamp.update: data
+$ xxd -e -g 4 -l 32 lamp.update
+00000000: 4450554c 00000201 00000040 00000500  LUPD....@.......
+00000010: de671043 00001000 00001000 5a635e51  C.g.........Q^cZ

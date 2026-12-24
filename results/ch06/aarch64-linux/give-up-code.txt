@@ -1,0 +1,4 @@
+ c24:  adrp  x1, 20000
+ c28:  mov  w0, #0x2
+ c2c:  ldr  x1, [x1, #104]
+ c30:  blr  x1

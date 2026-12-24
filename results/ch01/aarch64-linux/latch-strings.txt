@@ -1,0 +1,7 @@
+$ strings latch | grep -A3 -B1 'password: '
+#h`8!
+password: 
+Wrong password.
+The gate is open.
+7:.490
+$ sh tryall.sh latch

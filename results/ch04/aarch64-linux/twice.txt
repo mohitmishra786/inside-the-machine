@@ -1,0 +1,15 @@
+ ad0:  stp  x29, x30, [sp, #-32]!
+ ad4:  mov  x29, sp
+ ad8:  stp  x19, x20, [sp, #16]
+ adc:  mov  w20, w1
+ ae0:  mov  x19, x0
+ ae4:  mov  w0, w1
+ ae8:  blr  x19
+ aec:  mov  w1, w0
+ af0:  add  w0, w20, #0x1
+ af4:  mov  w20, w1
+ af8:  blr  x19
+ afc:  add  w0, w20, w0
+ b00:  ldp  x19, x20, [sp, #16]
+ b04:  ldp  x29, x30, [sp], #32
+ b08:  ret

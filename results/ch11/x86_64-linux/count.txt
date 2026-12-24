@@ -1,0 +1,2 @@
+$ python3 gofuncs.py ferry | wc -l
+1794

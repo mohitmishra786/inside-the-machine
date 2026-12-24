@@ -1,0 +1,7 @@
+void FUN_00101340(char *param_1)
+
+{
+  fprintf(stderr,"tariff: %s\n",param_1);
+  (*(code *)PTR_exit_00104040)(2);
+  return;
+}

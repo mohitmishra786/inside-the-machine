@@ -1,0 +1,8 @@
+$ python3 listen.py 7117 '4b 02 00 04 00 00 00 00 02' &
+$ ./keeper
+in  4b 01 00 0a 6e 6f 72 74 68 20 70 69 65 72 fc K...north pier.
+out 4b 02 00 04 00 00 00 00 02
+in  4b 03 00 09 04 74 69 64 65 00 00 10 73 30 K....tide...s0
+keeper: a harmless program from the book Inside the Machine
+keeper: writes only to /tmp/keeper-??????/readings.log
+keeper: the server makes no sense

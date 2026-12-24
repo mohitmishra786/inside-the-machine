@@ -1,0 +1,9 @@
+# Lab 2.1, solution. strace -f -e trace=openat,connect,sendto ./parcel
+#
+# Why it works: a child process writes the file and sends the datagram, and
+# -f makes strace follow it.
+# The common wrong answer comes from strace without -f. It shows only the
+# parent, which prints one line and waits. A second one is to look only for
+# connect. A datagram needs no connection, so the call is sendto.
+file /tmp/parcel/label.txt
+port 28960

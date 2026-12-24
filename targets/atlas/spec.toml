@@ -1,0 +1,17 @@
+# atlas, the target of lab 7.1: a header file to write.
+
+chapters = ["07"]
+
+[build]
+systems = ["linux"]
+sources = ["atlas.c"]
+
+[[run]]
+args = []
+output = """
+1 island kind 3, 0 m, 54.5 -3.2, 12 people
+2   hill kind 2, 978 m, 54.2 -3.0, 0 people
+3     village kind 1, 90 m, 54.2 -3.5, 640 people
+652 people in 3 places
+"""
+status = 0

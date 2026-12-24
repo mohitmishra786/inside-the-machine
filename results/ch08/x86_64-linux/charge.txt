@@ -1,0 +1,13 @@
+    13b0:  mov    0xc(%rdi),%eax
+    13b3:  imul   %esi,%eax
+    13b6:  test   %edx,%edx
+    13b8:  je     13d8
+    13ba:  mov    0x2ca0(%rip),%edx        # 4060
+    13c0:  imul   %eax,%edx
+    13c3:  movslq %edx,%rcx
+    13c6:  sar    $0x1f,%edx
+    13c9:  imul   $0x51eb851f,%rcx,%rcx
+    13d0:  sar    $0x25,%rcx
+    13d4:  sub    %ecx,%edx
+    13d6:  add    %edx,%eax
+    13d8:  ret

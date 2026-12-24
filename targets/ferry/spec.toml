@@ -1,0 +1,11 @@
+# ferry, the Go program of chapter 11.
+
+chapters = ["11"]
+
+[build]
+systems = ["linux"]
+
+[[run]]
+args = ["5", "4", "9", "3", "2"]
+output = "cars on board 4\ncars that wait 1\nmetres left 0\n"
+status = 0

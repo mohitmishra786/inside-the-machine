@@ -1,0 +1,9 @@
+CPU       AMD EPYC 7763 64-Core Processor
+cores     4
+system    "Debian GNU/Linux 13 (trixie)", kernel 7.0.0-1020-azure
+gcc       gcc (Debian 14.2.0-19) 14.2.0
+binutils  GNU objdump (GNU Binutils for Debian) 2.44
+libc      2.41-12+deb13u6
+flags     see spec.toml of each target
+commit    22b7055ce49ee88afd4319e5554c1441212d4e91
+date      2026-12-24T13:59Z

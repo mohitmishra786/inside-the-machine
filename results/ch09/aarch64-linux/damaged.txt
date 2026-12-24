@@ -1,0 +1,4 @@
+$ cp 3.sky bad.sky
+$ printf '\x99' | dd of=bad.sky bs=1 seek=24 conv=notrunc status=none
+$ ./skylog bad.sky
+skylog: wrong checksum

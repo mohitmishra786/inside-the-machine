@@ -1,0 +1,9 @@
+  sub     rsp,28h
+  movsd   xmm2,mmword ptr [__real@3fe0000000000000]
+  lea     rcx,[??_C@_06IMOLFEOG@?$CFd?5?$CFf?6@]
+  movq    r8,xmm2
+  mov     edx,7
+  call    printf
+  inc     eax
+  add     rsp,28h
+  ret

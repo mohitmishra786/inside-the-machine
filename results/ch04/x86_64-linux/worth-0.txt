@@ -1,0 +1,20 @@
+    1302:  push   %rbp
+    1303:  mov    %rsp,%rbp
+    1306:  mov    %rdi,-0x18(%rbp)
+    130a:  movq   $0x0,-0x8(%rbp)
+    1312:  jmp    133a <worth+0x38>
+    1314:  mov    -0x18(%rbp),%rax
+    1318:  mov    0x4(%rax),%eax
+    131b:  movslq %eax,%rdx
+    131e:  mov    -0x18(%rbp),%rax
+    1322:  mov    0x8(%rax),%rax
+    1326:  imul   %rdx,%rax
+    132a:  add    %rax,-0x8(%rbp)
+    132e:  mov    -0x18(%rbp),%rax
+    1332:  mov    0x10(%rax),%rax
+    1336:  mov    %rax,-0x18(%rbp)
+    133a:  cmpq   $0x0,-0x18(%rbp)
+    133f:  jne    1314 <worth+0x12>
+    1341:  mov    -0x8(%rbp),%rax
+    1345:  pop    %rbp
+    1346:  ret
